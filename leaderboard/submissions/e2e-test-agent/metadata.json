@@ -1,0 +1,14 @@
+{
+  "name": "E2E Test Agent",
+  "model": "e2e-test-model",
+  "agent": "OpenHands",
+  "org": "",
+  "trajectories_url": "https://github.com/priyamsahoo/agentlens-submission-test/releases/download/agentlens-e2e-test-agent/e2e-test-agent-trajectories.tar.gz",
+  "format": "trace",
+  "reference_version": "v1",
+  "leaderboard_version": "v1.1",
+  "date": "2026-12-16",
+  "trajectories_sha256": "e3b74f3ef23d846b530032c02dd3ba31651dfc8c2f5df2ebc256acecf06d0202",
+  "evaluation_logs_url": "",
+  "runs": 235
+}
