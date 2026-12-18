@@ -104,8 +104,10 @@ python leaderboard/submit.py run --attempts 5 -- python my_agent.py --instance {
 ```
 
 It fills in `{task_id}`, `{output_dir}` and `{attempt}` for each run; the same values are also set as the environment variables `AGENTLENS_TASK_ID`, `AGENTLENS_OUTPUT_DIR` and `AGENTLENS_ATTEMPT`. Your command saves two files in `{output_dir}`:
-- `trajectory.json`: OpenHands or ATIF format
+- the trajectory: `trajectory.json` in OpenHands or ATIF format, or `events.jsonl` from a GitHub Copilot CLI or Copilot SDK session
 - `patch.diff`: the patch, empty if none
+
+**GitHub Copilot CLI.** Copilot keeps each session's log in `$COPILOT_HOME/session-state/<session id>/events.jsonl`. Run Copilot with `COPILOT_HOME` set to a folder inside `{output_dir}`, one session per run, and `run` finds the `events.jsonl` there. The [SDK README](../sdk/README.md#copilot-cli-sessions) describes how Copilot's tools become AgentLens steps.
 
 ### 3. Publish
 

@@ -49,7 +49,7 @@ VERSIONS = json.loads((HERE / "versions.json").read_text(encoding="utf-8"))
 CURRENT = VERSIONS["current"]
 BENCH = protocol.ROOT / "agentlens-bench"
 REFERENCES = HERE / "references" / f"{protocol.VERSION}.json"
-FORMATS = ("openhands", "atif", "trace")
+FORMATS = ("openhands", "atif", "copilot", "trace")   # trajectory formats accepted (swe_trace_sdk.adapters names)
 TRUE = {"1", "true", "yes", "pass", "passed", "resolved"}
 FALSE = {"0", "false", "no", "fail", "failed", "unresolved"}
 SCORE_FIELDS = ["trajectory_id", "task_id", "passed", "draw", "quality_score"]

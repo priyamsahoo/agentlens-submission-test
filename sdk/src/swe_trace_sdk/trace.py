@@ -15,12 +15,11 @@ Examples
 from __future__ import annotations
 
 import logging
-from copy import deepcopy
 from typing import Dict, List, Optional
 
-from .models import State, Transition, Trace
 from .equivalence import StateEquivalence
 from .intent import label_trace_intents as _label_trace
+from .models import State, Trace, Transition
 
 logger = logging.getLogger(__name__)
 
@@ -31,23 +30,26 @@ __all__ = ["load", "merge"]
 # load
 # ---------------------------------------------------------------------------
 
-def load(filename: str, *, format: str) -> Trace:
+def load(filename: str, *, format: str, **options) -> Trace:
     """Load a single-run trace.
 
-    *filename* can be either:
-
-    * a raw trajectory file (e.g. ``chat-export-logs.json`` for
-      the evaluation platform format), or
-    * a previously-saved :class:`~swe_trace_sdk.models.Trace` JSON
-      (use ``format="trace"``).
+    *filename* can be a raw trajectory in any registered format, or a
+    previously-saved :class:`~swe_trace_sdk.models.Trace` JSON (``format="trace"``).
 
     Parameters
     ----------
     filename : str
-        Path to the trajectory or trace file.
+        Path to the trajectory or trace file (or a Copilot session folder).
     format : str
-        ``"chatlog"`` — parse a raw evaluation platform trajectory.
-        ``"trace"`` — load a Trace JSON previously saved by the SDK.
+        ``"chatlog"`` — a VS Code Copilot Chat ``chat-export-logs.json``.
+        ``"openhands"`` — an OpenHands trajectory.
+        ``"atif"`` — an ATIF ``trajectory.json``.
+        ``"copilot"`` — a Copilot CLI / SDK session ``events.jsonl``.
+        ``"trace"`` — a Trace JSON previously saved by the SDK.
+        ``"auto"`` — detect the format from the file.
+        Further formats can be added as adapters (:mod:`swe_trace_sdk.adapters`).
+    **options
+        Passed to the format's adapter, e.g. ``inline_subagents=False``.
 
     Returns
     -------
@@ -55,7 +57,7 @@ def load(filename: str, *, format: str) -> Trace:
     """
     from .io import load_trajectory  # deferred to avoid circular
 
-    return load_trajectory(filename, format=format)
+    return load_trajectory(filename, format=format, **options)
 
 
 # ---------------------------------------------------------------------------

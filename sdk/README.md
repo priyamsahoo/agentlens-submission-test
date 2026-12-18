@@ -6,8 +6,9 @@ The SDK loads per-run traces from agent trajectory files, merges
 multiple successful runs into a ground-truth model, matches a candidate run
 against that ground truth, and returns explainable coverage metrics.
 
-The `format` parameter is required when loading traces (e.g. `"chatlog"` for
-``chat-export-logs.json``, or `"trace"` for SDK-saved Trace JSON).
+The `format` parameter is required when loading traces: a format name such as
+`"openhands"`, `"copilot"` or `"chatlog"`, `"trace"` for SDK-saved Trace JSON, or
+`"auto"` to detect it from the file (see [Trajectory formats](#trajectory-formats)).
 
 ## Installation
 
@@ -84,11 +85,126 @@ Then run any sample:
 | `batch_compare.py` | Compare all 4 runs against a shared ground truth and print a coverage table. |
 | `inspect_trace.py` | Load a single trace, print a summary (states, tools, files touched), export graph/list/text visualisations, and round-trip save/reload. |
 
+## Trajectory formats
+
+Each harness's logs are read by an adapter, which turns them into a `Trace`. Everything
+after that (intent labels, merging, matching, scoring) works the same for every format.
+
+| Format | Reads | Usual file |
+|--------|-------|------------|
+| `openhands` | OpenHands trajectories (V0 events, V1 event histories, `output.jsonl` records) | `trajectory_openhands.json`, `trajectory.json` |
+| `copilot` | GitHub Copilot CLI and Copilot SDK sessions | `events.jsonl` |
+| `atif` | ATIF, Harbor's Agent Trajectory Interchange Format | `trajectory.json` |
+| `chatlog` | VS Code Copilot Chat exports | `chat-export-logs.json` |
+| `trace` | Traces saved by the SDK (`Trace.save`) | any `.json` |
+
+```python
+from swe_trace_sdk import adapters, trace
+
+adapters.detect("runs/task-1/events.jsonl")        # "copilot"
+t = trace.load("runs/task-1/events.jsonl", format="auto")
+adapters.find_trajectories("runs/")                # [(path, format), ...]
+```
+
+### Copilot CLI sessions
+
+Copilot writes each session to `$COPILOT_HOME/session-state/<session id>/events.jsonl`
+(`~/.copilot` by default). For scripted runs, give each run its own `COPILOT_HOME`:
+
+```bash
+COPILOT_HOME=$PWD/run-1/copilot copilot -p "<task>" --allow-all --no-ask-user
+cp run-1/copilot/session-state/*/events.jsonl run-1/events.jsonl
+```
+
+The stream printed by `copilot -p ... --output-format json` is read too, but it has no
+input-token counts, so keep the journal when you can.
+
+- **Steps.** Each tool call becomes a step in the order the calls started, mapped to the SDK's
+  canonical tools (`view` to `read_file`, `bash` to `run_in_terminal`, `rg` to `grep_search`, ...).
+- **Patches.** An `apply_patch` call becomes one step per file operation: one
+  `replace_string_in_file` per hunk, `create_file` for an added file, `delete_file` for a deleted
+  one. So an edit can be located in the function it changed, as for other harnesses.
+- **Background shells.** Output read later with `read_bash` is attached to the command that
+  produced it. `write_bash` (input to a running process) is a step of its own.
+- **Sub-agents.** Their tool calls are part of the same journal and are included where they
+  happened (`inline_subagents=False` leaves them out); each step records which agent took it.
+- **Skipped.** Orchestration tools (`task`, `report_intent`, `sql`, ...), MCP tools and
+  calls the user ran themselves are not steps; `trace.metadata["skipped_tools"]` counts them.
+- **Paths.** File paths become relative to the repository. As in the OpenHands reader, the
+  repository directory in shell commands is written as `/testbed`.
+- **Tokens.** Each model call's token counts go to the first step it produced.
+  `trace.metadata` has the session totals.
+
+The module docstring of `swe_trace_sdk.adapters.copilot` gives the full rules. It was checked
+against GPT-model sessions from Copilot CLI 1.0.128 (the fixtures in `tests/fixtures/copilot`).
+Claude-model sessions, which edit with `edit` and `create` instead of `apply_patch`, PowerShell,
+rotated journals and rewinds follow the published event schema but have not been checked against
+real sessions.
+
+### Writing an adapter
+
+To read another harness, subclass `adapters.TrajectoryAdapter` and register it. Nothing else in
+the SDK changes.
+
+```python
+from swe_trace_sdk import adapters
+from swe_trace_sdk.models import LogEntry
+
+class MyHarness(adapters.TrajectoryAdapter):
+    name = "myharness"                  # trace.load(path, format="myharness")
+    filenames = ("run.log.jsonl",)      # used to find runs in a folder
+
+    def sniff(self, doc):               # is this file mine? (used by format="auto")
+        return doc.head.startswith('{"harness": "myharness"')
+
+    def load(self, path, **options):
+        entries = [LogEntry(id=..., kind="toolCall", raw_data={}, index=i,
+                            tool="read_file", args={"filePath": "/pkg/a.py"}, response="...")
+                   for i, ... in enumerate(...)]
+        return adapters.build_trace(entries, {"source_format": self.name})
+
+adapters.register(MyHarness)
+```
+
+A package can also declare it, so it is available as soon as the package is installed:
+
+```toml
+[project.entry-points."swe_trace_sdk.adapters"]
+myharness = "my_package.adapter:MyHarness"
+```
+
+An adapter's entries use the canonical tools and argument keys:
+
+| Tool | Arguments | For |
+|------|-----------|-----|
+| `read_file` | `filePath`, `startLine`, `endLine` | reading a file |
+| `list_dir` | `filePath` | listing a directory |
+| `create_file` | `filePath`, `content` | creating or overwriting a file |
+| `replace_string_in_file` | `filePath`, `oldString`, `newString` | editing one contiguous region |
+| `delete_file` | `filePath` | deleting a file |
+| `run_in_terminal` | `command` (`is_input` for input to a running process) | a shell command |
+| `grep_search` | `query`, `includePattern` | searching file contents |
+| `file_search` | `query` | finding files by name or glob |
+| `semantic_search` | `query` | semantic code search |
+| `fetch_webpage` | `url` | fetching a URL |
+
+Conventions:
+
+- **File paths** are relative to the repository with a leading `/`. A path outside the repository
+  stays absolute.
+- **Edit responses** start with `The file was edited successfully` when the edit was applied.
+- **Per-step metadata**, returned by `build_trace`'s `state_metadata`, uses the keys
+  `input_tokens`, `output_tokens`, `timestamp` and `model`.
+- **Skipped tools** are not steps. Count them in `metadata["skipped_tools"]`.
+- **Patches** in the `*** Begin Patch` or unified-diff format can be split with
+  `adapters.patches.parse_patch`.
+
 ## Modules
 
 | Module | Purpose |
 |--------|---------|
 | `swe_trace_sdk.trace` | `load()` and `merge()` — the main entry points |
+| `swe_trace_sdk.adapters` | Trajectory adapters: the registry, format detection and one adapter per harness |
 | `swe_trace_sdk.match` | `run()` — compare candidate vs ground truth |
 | `swe_trace_sdk.models` | Core types: `Trace`, `State`, `Transition`, `LogEntry` |
 | `swe_trace_sdk.equivalence` | Pluggable 3-tier state equivalence (exact → heuristic → LLM) |
@@ -98,13 +214,17 @@ Then run any sample:
 
 ## API reference
 
-### `trace.load(filename, *, format) → Trace`
+### `trace.load(filename, *, format, **options) → Trace`
 
 Load a single-run trace from a trajectory file or a previously saved trace
 JSON.  The `format` parameter is **required** and selects the input type:
 
-- `"chatlog"` — parse a raw evaluation platform `chat-export-logs.json`.
+- `"openhands"`, `"copilot"`, `"atif"`, `"chatlog"` — parse that harness's trajectory
+  (see [Trajectory formats](#trajectory-formats)).
 - `"trace"` — load a Trace JSON previously saved by the SDK.
+- `"auto"` — detect the format from the file.
+
+`options` go to the format's adapter, e.g. `inline_subagents=False` for `"copilot"` and `"atif"`.
 
 ### `trace.merge(traces, equivalence="default", use_llm=False) → Trace`
 

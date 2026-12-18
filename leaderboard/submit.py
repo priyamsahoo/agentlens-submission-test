@@ -17,7 +17,8 @@ and {attempt} in it are filled in for each run (they are also set as the
 environment variables AGENTLENS_TASK_ID, AGENTLENS_OUTPUT_DIR and
 AGENTLENS_ATTEMPT). The command writes two files to {output_dir}:
 
-    trajectory.json     the run's trajectory (OpenHands or ATIF)
+    trajectory.json     the run's trajectory (OpenHands or ATIF), or
+    events.jsonl        a Copilot CLI / Copilot SDK session's event journal
     patch.diff          the patch it produced (empty if none)
 
 run keeps them under runs/attempt-<n>/<task_id>/, skips runs that already
@@ -73,7 +74,7 @@ OPENHANDS_REPO = "https://github.com/OpenHands/benchmarks"
 OPENHANDS_COMMIT = "07f0e162072b71f43379d46d603bce9786fa07c8"   # OpenHands/benchmarks main, 2026-11-24
 OPENHANDS_DATASET = "princeton-nlp/SWE-bench_Verified"
 MAX_ITERATIONS = 100   # the step budget the reference runs had
-TRAJECTORY_NAMES = ("trajectory_openhands.json", "trajectory.json")
+TRAJECTORY_NAMES = ("trajectory_openhands.json", "trajectory.json", "events.jsonl")
 
 
 @dataclass
@@ -112,18 +113,16 @@ def bench_hashes() -> set[str]:
 # ── Finding runs ──────────────────────────────────────────────────────────
 
 def detect_format(path: Path) -> str:
-    """openhands (a list of events), atif (schema_version + steps) or trace (states + transitions)."""
+    """The trajectory's format, detected by the SDK's adapters; one of the formats the leaderboard accepts."""
+    from swe_trace_sdk import adapters
+
     try:
-        data = json.loads(path.read_text(encoding="utf-8"))
+        fmt = adapters.detect(path)
     except (OSError, ValueError) as e:
-        raise ValueError(f"{path}: not readable JSON ({e})") from e
-    if isinstance(data, list):
-        return "openhands"
-    if isinstance(data, dict) and "steps" in data and "schema_version" in data:
-        return "atif"
-    if isinstance(data, dict) and "states" in data and "transitions" in data:
-        return "trace"
-    raise ValueError(f"{path}: not an OpenHands, ATIF or AgentLens trace trajectory")
+        raise ValueError(f"{path}: not a trajectory in a format the leaderboard accepts ({', '.join(sc.FORMATS)}): {e}") from e
+    if fmt not in sc.FORMATS:
+        raise ValueError(f"{path}: {fmt} trajectories are not accepted; use one of {', '.join(sc.FORMATS)}")
+    return fmt
 
 
 def read_report(path: Path) -> set[str] | None:
@@ -162,9 +161,10 @@ def _find_patch(attempt: Path, task: str) -> Path | None:
 def _find_trajectory(attempt: Path, task: str) -> Path | None:
     if not attempt.is_dir():
         return None
-    direct = attempt / f"{task}.json"
-    if direct.is_file():
-        return direct
+    for ext in (".json", ".jsonl"):
+        direct = attempt / f"{task}{ext}"
+        if direct.is_file():
+            return direct
     for folder in _task_dirs(attempt, task):
         for name in TRAJECTORY_NAMES:
             hits = sorted(folder.rglob(name))
@@ -575,6 +575,13 @@ def check_runs(source: Path, fmt: str = "auto", tasks: set[str] | None = None, l
             continue
         if len(t.states) < 2:
             res.warnings.append(f"{r['run_id']}: trajectory has no tool calls")
+        journals = t.metadata.get("journal_files") or []
+        if t.metadata.get("journal_incomplete") or len(journals) > 1:
+            # The archive holds one file per run, so a session log split over several files would be
+            # scored differently by CI. Copilot only splits it when COPILOT_SESSION_EVENT_LOG_ROTATION_BYTES is set.
+            res.errors.append(f"{r['run_id']}: the Copilot session log is split over several files ({', '.join(journals)})"
+                              + (" and an earlier one is missing" if t.metadata.get("journal_incomplete") else "")
+                              + "; rerun without COPILOT_SESSION_EVENT_LOG_ROTATION_BYTES")
     return res, runs
 
 
@@ -585,7 +592,8 @@ def build_archive(runs: list[dict], archive: Path) -> str:
     entries, counters = [], Counter()
     for r in runs:
         counters[r["task_id"]] += 1
-        name = f"trajectories/{r['task_id']}/run{counters[r['task_id']]}.json"
+        ext = ".jsonl" if Path(r["trajectory"]).suffix == ".jsonl" else ".json"
+        name = f"trajectories/{r['task_id']}/run{counters[r['task_id']]}{ext}"
         entries.append((name, Path(r["trajectory"]), r))
 
     csv_buf = io.StringIO()

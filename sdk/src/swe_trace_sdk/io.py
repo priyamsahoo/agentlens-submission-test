@@ -6,7 +6,11 @@ converting them into :class:`~swe_trace_sdk.models.Trace` objects.
 The evaluation platform format uses ``chat-export-logs.json`` as its trajectory filename.
 The openhands format uses ``trajectory_openhands.json``.
 The atif format uses ``trajectory.json`` inside an ``atif/<agent>/`` directory.
-Other formats may use different filenames or non-JSON files.
+The copilot format uses ``events.jsonl`` inside a Copilot session folder.
+
+Each format is read by an adapter (:mod:`swe_trace_sdk.adapters`); :func:`load_trajectory`
+dispatches to it by name, and the ``find_*`` helpers below are kept for existing callers.
+:func:`swe_trace_sdk.adapters.find_trajectories` finds every supported trajectory in a folder.
 """
 
 from __future__ import annotations
@@ -179,54 +183,36 @@ def load_saved_trace(path: str | Path) -> Trace:
         raise ValueError(f"Cannot parse {path} as a Trace: {exc}") from exc
 
 
-def load_trajectory(path: str | Path, *, format: str) -> Trace:
+def load_trajectory(path: str | Path, *, format: str, **options) -> Trace:
     """Load a trajectory file and return a :class:`Trace`.
 
     Parameters
     ----------
     path : str | Path
-        Path to the file.
+        Path to the file (or, for formats that accept one, a folder such as a
+        Copilot session folder).
     format : str
-        ``"chatlog"``   — parse a raw evaluation platform ``chat-export-logs.json``.
-        ``"openhands"``  — parse an OpenHands ``trajectory_openhands.json``.
-        ``"atif"``       — parse an ATIF v1.6 ``trajectory.json``.
-        ``"trace"``      — load a Trace JSON previously saved by the SDK.
+        A registered format name (see :func:`swe_trace_sdk.adapters.names`):
+
+        ``"chatlog"``    — a VS Code Copilot Chat ``chat-export-logs.json``.
+        ``"openhands"``  — an OpenHands trajectory (V0 or V1 events).
+        ``"atif"``       — an ATIF ``trajectory.json``.
+        ``"copilot"``    — a Copilot CLI / SDK session (``events.jsonl``).
+        ``"trace"``      — a Trace JSON previously saved by the SDK.
+        ``"auto"``       — detect the format from the file's contents.
+    **options
+        Options for the format's adapter (for example ``inline_subagents=False``
+        for ``"atif"`` and ``"copilot"``).
 
     Raises
     ------
     ValueError
-        If *format* is not supported.
+        If *format* is not supported, or ``"auto"`` cannot recognise the file.
     """
-    _SUPPORTED_FORMATS = {"chatlog", "openhands", "atif", "trace"}
-    if format not in _SUPPORTED_FORMATS:
-        raise ValueError(
-            f"Unsupported trajectory format: {format!r}. "
-            f"Supported formats: {', '.join(sorted(_SUPPORTED_FORMATS))}"
-        )
+    from . import adapters
 
-    path = Path(path)
-
-    if format == "trace":
-        logger.debug("Loading saved Trace: %s", path)
-        return load_saved_trace(path)
-
-    if format == "atif":
-        from ._generator_atif import ATIFTraceGenerator
-
-        logger.debug("Generating Trace from ATIF trajectory: %s", path)
-        gen = ATIFTraceGenerator()
-        return gen.generate(str(path))
-
-    if format == "openhands":
-        from ._generator_openhands import OpenHandsTraceGenerator
-
-        logger.debug("Generating Trace from OpenHands trajectory: %s", path)
-        gen = OpenHandsTraceGenerator()
-        return gen.generate(str(path))
-
-    # format == "chatlog"
-    from ._generator import TraceGenerator
-
-    logger.debug("Generating Trace from evaluation platform trajectory: %s", path)
-    gen = TraceGenerator()
-    return gen.generate(str(path))
+    if format == "auto":
+        format = adapters.detect(path)
+    adapter = adapters.get(format)
+    logger.debug("Loading %s trajectory: %s", format, path)
+    return adapter.load(Path(path), **options)

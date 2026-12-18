@@ -172,6 +172,9 @@ class DiscoveryTests(unittest.TestCase):
     def test_detect_format(self):
         cases = {"openhands": [{"id": 1}], "atif": {"schema_version": "ATIF-v1.6", "steps": []},
                  "trace": {"states": {}, "transitions": []}}
+        copilot = self.tmp / "events.jsonl"
+        copilot.write_text(json.dumps({"type": "session.start", "data": {"sessionId": "s"}, "id": "e1"}) + "\n", encoding="utf-8")
+        self.assertEqual(submit.detect_format(copilot), "copilot")
         for fmt, data in cases.items():
             path = self.tmp / f"{fmt}.json"
             path.write_text(json.dumps(data), encoding="utf-8")
@@ -485,6 +488,106 @@ class OpenHandsV1Tests(unittest.TestCase):
         t = trace_api.load(str(path), format="openhands")
         self.assertIsInstance(t, Trace)
         self.assertEqual([s.tool_used for s in t.states.values() if s.log_entry], ["run_in_terminal"])
+
+
+def copilot_journal(path: Path, root: str = "/testbed") -> Path:
+    """A Copilot CLI events.jsonl for django__django-10880 that makes the known one-space fix with apply_patch."""
+    n = iter(range(1, 1000))
+
+    def ev(type_, data, **env):
+        return {"type": type_, "data": data, "id": f"e{next(n)}", "timestamp": "2026-12-18T00:00:00Z", "parentId": None, **env}
+
+    def call(cid, name, args, content, **done):
+        return [ev("tool.execution_start", {"toolCallId": cid, "toolName": name, "arguments": args}),
+                ev("tool.execution_complete", {"toolCallId": cid, "success": True, "result": {"content": content}, **done})]
+
+    patch = ("*** Begin Patch\n*** Update File: django/db/models/aggregates.py\n@@\n"
+             "-        extra_context['distinct'] = 'DISTINCT' if self.distinct else ''\n"
+             "+        extra_context['distinct'] = 'DISTINCT ' if self.distinct else ''\n*** End Patch\n")
+    events = [ev("session.start", {"sessionId": "s", "copilotVersion": "1.0.128", "producer": "copilot-agent",
+                                   "context": {"cwd": root, "gitRoot": root}}),
+              ev("user.message", {"content": "Query syntax error with condition and distinct combination"}),
+              *call("c1", "rg", {"pattern": "DISTINCT", "paths": [f"{root}/django/db/models"]}, "aggregates.py:71"),
+              *call("c2", "view", {"path": f"{root}/django/db/models/aggregates.py"}, "class Aggregate(Func): ..."),
+              *call("c3", "apply_patch", patch, "Modified 1 file(s)",
+                    fileEdits=[{"path": f"{root}/django/db/models/aggregates.py", "kind": "edit"}]),
+              *call("c4", "bash", {"command": f"cd {root} && ./tests/runtests.py aggregation"}, "OK",
+                    shellExecution={"exitCode": 0})]
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("".join(json.dumps(e) + "\n" for e in events), encoding="utf-8")
+    return path
+
+
+class CopilotTests(unittest.TestCase):
+    """Copilot CLI sessions (events.jsonl) go through the same checks and scoring as other harnesses."""
+
+    TASK = "django__django-10880"
+
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def test_found_and_detected(self):
+        attempt = self.tmp / "attempt-1"
+        journal = copilot_journal(attempt / self.TASK / "copilot-home" / "session-state" / "s" / "events.jsonl")
+        (attempt / self.TASK / "copilot-home" / "config.json").write_text("{}", encoding="utf-8")
+        self.assertEqual(submit._find_trajectory(attempt, self.TASK), journal)
+        self.assertEqual(submit.detect_format(journal), "copilot")
+        flat = copilot_journal(self.tmp / "attempt-2" / f"{self.TASK}.jsonl")
+        self.assertEqual(submit._find_trajectory(self.tmp / "attempt-2", self.TASK), flat)
+        chat = self.tmp / "chat-export-logs.json"
+        chat.write_text(json.dumps({"prompts": []}), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "chatlog trajectories are not accepted"):
+            submit.detect_format(chat)
+
+    def test_split_session_log_rejected(self):
+        attempt = self.tmp / "runs" / "attempt-1"
+        journal = copilot_journal(attempt / self.TASK / "events.jsonl")
+        lines = journal.read_text(encoding="utf-8").splitlines(keepends=True)
+        (journal.parent / "events.1.jsonl").write_text("".join(lines[:3]), encoding="utf-8")
+        link = {"type": "session.journal_link", "data": {"previousFile": "events.1.jsonl"}, "id": "link"}
+        journal.write_text(json.dumps(link) + "\n" + "".join(lines[3:]), encoding="utf-8")
+        (attempt / "report.json").write_text(json.dumps({"resolved_ids": [self.TASK]}), encoding="utf-8")
+        res, _ = submit.check_runs(self.tmp / "runs", tasks={self.TASK})
+        self.assertTrue(any("split over several files" in e for e in res.errors), res.errors)
+
+    def test_edit_location_is_the_function(self):
+        import edits
+        import scoring
+        from swe_trace_sdk import trace as trace_api
+
+        for root in ("/testbed", "/workspace/django"):
+            t = trace_api.load(str(copilot_journal(self.tmp / root.strip("/") / "events.jsonl", root)), format="copilot")
+            self.assertEqual(edits.edit_loci(scoring.trace_states(t), self.TASK),
+                             {("django/db/models/aggregates.py", "Aggregate.as_sql")}, root)
+
+    def test_checked_scored_packaged_and_verified(self):
+        attempt = self.tmp / "runs" / "attempt-1"
+        copilot_journal(attempt / self.TASK / "events.jsonl")
+        (attempt / "report.json").write_text(json.dumps({"resolved_ids": [self.TASK]}), encoding="utf-8")
+        res, runs = submit.check_runs(self.tmp / "runs", tasks={self.TASK})
+        self.assertTrue(res.ok, res.errors)
+        self.assertEqual([r["format"] for r in runs], ["copilot"])
+
+        rows = sc.score_runs(runs, "copilot", log=lambda *_: None)
+        self.assertEqual({float(r["location_score"]) for r in rows}, {100.0})
+        self.assertTrue(all(0 <= float(r["quality_score"]) <= 100 for r in rows))
+
+        archive = self.tmp / "t.tar.gz"
+        digest = submit.build_archive(runs, archive)
+        with tarfile.open(archive, "r:gz") as tar:
+            self.assertIn(f"trajectories/{self.TASK}/run1.jsonl", tar.getnames())
+        sub = self.tmp / "copilot-agent"
+        sub.mkdir()
+        sc.write_scores(sub / "scores.csv", rows)
+        meta = {"name": "Copilot", "model": "m", "agent": "Copilot CLI", "format": "copilot",
+                "reference_version": protocol.VERSION, "leaderboard_version": sc.CURRENT,
+                "trajectories_url": "https://example.org/t.tar.gz", "trajectories_sha256": digest}
+        (sub / "metadata.json").write_text(json.dumps(meta), encoding="utf-8")
+        rep = vs.verify_one(sub, archive, 64, log=lambda *_: None, tasks={self.TASK})
+        self.assertTrue(rep["ok"], rep["checks"])
 
 
 FAKE_UV = """#!/usr/bin/env python3
