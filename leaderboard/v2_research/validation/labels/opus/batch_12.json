@@ -1,0 +1,12 @@
+[
+  {"sample_id": "R111", "score": 5, "label": "earned", "reason": "Reproduced the warning, went straight to StrCategoryConverter.convert, and added a targeted empty-input early return in seven steps."},
+  {"sample_id": "R112", "score": 3, "label": "inefficient", "reason": "The DataArray-to-dict conversion is deliberate, but the agent re-read the same files repeatedly in tiny overlapping line ranges before making it."},
+  {"sample_id": "R113", "score": 4, "label": "earned", "reason": "Applied the issue's FigureBase suggestion directly, with minor waste from a malformed shell command, a duplicate file creation, and a first import edit that missed."},
+  {"sample_id": "R114", "score": 5, "label": "earned", "reason": "Grepped for the setting, changed the default, and deliberately added the chmod after the temp-file move with no wasted steps."},
+  {"sample_id": "R115", "score": 4, "label": "earned", "reason": "Exploration was relevant and the one-line using=db fix was deliberate; the only waste was rewriting the reproduction script several times."},
+  {"sample_id": "R116", "score": 4, "label": "earned", "reason": "After several wasted ls calls on directories that did not exist, it read category.py, reproduced the warning, and made a single targeted fix checked on edge cases."},
+  {"sample_id": "R117", "score": 5, "label": "earned", "reason": "Looked at the relevant lines, applied the fix the issue suggested, and checked it in three steps."},
+  {"sample_id": "R118", "score": 3, "label": "inefficient", "reason": "The hstack/vstack special case was made once and deliberately, but only after heavy meandering: chunked re-reads of matrices.py, repeated head commands, and dozens of aimless ls|grep calls."},
+  {"sample_id": "R119", "score": 5, "label": "earned", "reason": "Read auth.py, checked the existing digest tests, wrote a focused check, and made the one-line quoting fix, then ran the tests."},
+  {"sample_id": "R120", "score": 2, "label": "lucky", "reason": "The core dedup edit just copies the issue's suggestion, while the rest of the run is aimless listing of doc directories, a failed edit with line numbers pasted in, and an unneeded change to babel_runner.py that the agent did not understand."}
+]

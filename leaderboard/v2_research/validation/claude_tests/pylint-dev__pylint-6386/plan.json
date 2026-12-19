@@ -1,0 +1,6 @@
+{
+ "task": "pylint-dev__pylint-6386",
+ "path": "tests/config/test_agentlens_diff.py",
+ "command": "pytest -rA tests/config/test_agentlens_diff.py",
+ "chars": 3551
+}

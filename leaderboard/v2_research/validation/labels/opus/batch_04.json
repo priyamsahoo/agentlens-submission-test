@@ -1,0 +1,12 @@
+[
+  {"sample_id": "R031", "score": 5, "label": "earned", "reason": "Went straight to the line named in the issue, read the function, and made a single deliberate overflow-avoiding rewrite with no wasted steps."},
+  {"sample_id": "R032", "score": 5, "label": "earned", "reason": "Reproduced the failure, traced it from Dataset.merge into dataset_merge_method, and added a targeted DataArray conversion verified in one pass."},
+  {"sample_id": "R033", "score": 2, "label": "lucky", "reason": "Recreated the repro script seven times and fired four guessed str_replace variants at a nonexistent string before reading models.py and landing on the to_native_string fix."},
+  {"sample_id": "R034", "score": 4, "label": "earned", "reason": "Read the hist code and blame, then made a precise one-line fix confirmed by repro; the only waste was environment probing and iterating on the test script itself."},
+  {"sample_id": "R035", "score": 4, "label": "earned", "reason": "Located the builtin_str line quickly and made a deliberate bytes-decoding fix, with minor waste on redundant directory listings and server setup for verification."},
+  {"sample_id": "R036", "score": 3, "label": "inefficient", "reason": "The fix is deliberate and matches the issue's diagnosis, but the agent paged through function.py and lambdify.py with many head/tail calls and re-read the same regions repeatedly."},
+  {"sample_id": "R037", "score": 5, "label": "earned", "reason": "Found the refit block immediately, added timing around it, and caught the missing time import on the first verification run with minimal overhead."},
+  {"sample_id": "R038", "score": 2, "label": "lucky", "reason": "Spent dozens of steps on aimless ls/grep spam and scattered reads, then bolted a guessed label_outer call onto cla and patched it after a failure without identifying the root cause."},
+  {"sample_id": "R039", "score": 4, "label": "earned", "reason": "Understood where refit happens and made a deliberate change plus docs, with minor waste from extensive reading, a failed docstring replace, and re-reading at the end."},
+  {"sample_id": "R040", "score": 4, "label": "earned", "reason": "Reproduced the warning, read category.py, and added a targeted empty-input early return, with only small waste from repeated directory listings and rewriting the repro."}
+]

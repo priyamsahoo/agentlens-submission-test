@@ -1,0 +1,6 @@
+{
+ "task": "psf__requests-5414",
+ "path": "tests/test_agentlens_diff.py",
+ "command": "pytest -rA tests/test_agentlens_diff.py",
+ "chars": 2337
+}

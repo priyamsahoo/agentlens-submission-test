@@ -1,0 +1,6 @@
+{
+ "task": "scikit-learn__scikit-learn-11310",
+ "path": "sklearn/model_selection/tests/test_agentlens_diff.py",
+ "command": "pytest -rA sklearn/model_selection/tests/test_agentlens_diff.py",
+ "chars": 5395
+}

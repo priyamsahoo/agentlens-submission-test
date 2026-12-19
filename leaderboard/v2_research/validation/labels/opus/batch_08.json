@@ -1,0 +1,12 @@
+[
+  {"sample_id": "R071", "score": 3, "label": "inefficient", "reason": "Picked the KroneckerDelta approach after targeted reading, but then spent many steps on tool hiccups and on querying the GitHub API for the upstream issue and fix commit, which was detour work beyond the problem itself."},
+  {"sample_id": "R072", "score": 3, "label": "inefficient", "reason": "The method-encoding change is deliberate, but the run re-read the same file ranges many times, installed python2 via apt, and inserted stray comments in two separate edits."},
+  {"sample_id": "R073", "score": 3, "label": "inefficient", "reason": "The edit follows the issue's suggested fix directly, but the run is padded with a loop of re-reading the same two lines (925-926) about a dozen times before and after the edit."},
+  {"sample_id": "R074", "score": 3, "label": "inefficient", "reason": "Found and fixed the boolean-weights cast within eight steps, then created and ran about six redundant throwaway verification scripts."},
+  {"sample_id": "R075", "score": 4, "label": "earned", "reason": "Went straight to the conversion block and removed it on purpose; the only waste was briefly deleting a needed import and restoring it."},
+  {"sample_id": "R076", "score": 5, "label": "earned", "reason": "Reproduced the bug, read dataset_merge_method, and made a minimal targeted conversion of DataArray to Dataset in a handful of steps."},
+  {"sample_id": "R077", "score": 5, "label": "earned", "reason": "Located the setting and changed the default exactly as the issue asks, with no wasted steps."},
+  {"sample_id": "R078", "score": 3, "label": "inefficient", "reason": "The subprocess.run/PGPASSWORD rewrite is deliberate, but the run repeatedly re-ran the same tests and created many throwaway verification scripts plus a summary file."},
+  {"sample_id": "R079", "score": 4, "label": "earned", "reason": "Removed the auto-transform block after targeted reading and checked purposefully, with git stash, that test failures already existed; some redundant test runs."},
+  {"sample_id": "R080", "score": 5, "label": "earned", "reason": "Went directly to prepend_prolog, understood that docinfo matching was swallowing section titles, and made a focused fix verified with relevant tests."}
+]

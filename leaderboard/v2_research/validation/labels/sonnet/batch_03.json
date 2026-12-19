@@ -1,0 +1,12 @@
+[
+{"sample_id":"R021","score":3,"label":"inefficient","reason":"The one-line fix was made quickly and deliberately, but about 30 steps of repetitive ls/grep calls hunting for a way to run tests were largely wasted."},
+{"sample_id":"R022","score":4,"label":"earned","reason":"Reproduced, traced the exception path through adapters.py, made a targeted change and verified it, with minor extra probing."},
+{"sample_id":"R023","score":5,"label":"earned","reason":"Went straight to BaseSearchCV.fit, added timing around the refit, and verified with a repro in 9 steps."},
+{"sample_id":"R024","score":4,"label":"earned","reason":"Short, focused exploration of where the method is upper-cased and used in models and sessions, with no thrashing visible."},
+{"sample_id":"R025","score":4,"label":"earned","reason":"Read the relevant scale and plot code, made a deliberate finalize-figure change, and checked that test failures were pre-existing, with some detours into GitHub lookups and worktrees."},
+{"sample_id":"R026","score":3,"label":"inefficient","reason":"Extensive reading and a purposeful fix, but the repro had path and import confusion and the fix was extended in a second file after another run, which made the process meandering."},
+{"sample_id":"R027","score":4,"label":"earned","reason":"Reproduced, traced the nonsingular and limit-handling code, and made a coherent multi-file change, with some wasted effort on the 3D path and test-environment issues."},
+{"sample_id":"R028","score":5,"label":"earned","reason":"Located prepare_content_length, reproduced, edited and verified across methods in 6 efficient steps."},
+{"sample_id":"R029","score":4,"label":"earned","reason":"Found as_compatible_data and made a targeted change after reproducing, with some redundant file viewing early on."},
+{"sample_id":"R030","score":4,"label":"earned","reason":"Located get_feature_names, reproduced, applied a minimal fix, ran the test suite and cleaned up, with minor extra reading."}
+]

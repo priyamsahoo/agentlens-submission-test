@@ -1,0 +1,12 @@
+[
+  {"sample_id": "R051", "score": 2, "label": "lucky", "reason": "The one-line fix landed early at step 5, but most of the run is a degenerate loop of about 70 identical failing replace calls on the repro script, which is pure thrashing."},
+  {"sample_id": "R052", "score": 5, "label": "earned", "reason": "Grepped the setting, wrote a repro, read global_settings and storage, changed the default to 0o644 and verified, all in 7 purposeful steps."},
+  {"sample_id": "R053", "score": 3, "label": "inefficient", "reason": "Reached a working change only after long exploration, three rewrites of the same cla block, many throwaway test scripts and git-history digging, though each change had a reasoned basis."},
+  {"sample_id": "R054", "score": 5, "label": "earned", "reason": "Read storage.py, reproduced, made one deliberate edit to the permissions default and verified, with almost no wasted effort."},
+  {"sample_id": "R055", "score": 5, "label": "earned", "reason": "Went straight to the refit block in _search.py, wrapped it with timing to add refit_time_, and verified with a short script."},
+  {"sample_id": "R056", "score": 4, "label": "earned", "reason": "Short and targeted: it grepped straight for method.upper() and set up a Python 2 repro, but the edit itself does not appear in the trace, so the process is only partly visible."},
+  {"sample_id": "R057", "score": 3, "label": "inefficient", "reason": "The fix is a simple deliberate check, but the run fumbles with tools (Python pasted into the shell, repro files created in several places, an interrupt, cat run twice) and tries an edit in scaffold.py before blueprints.py."},
+  {"sample_id": "R058", "score": 5, "label": "earned", "reason": "Found hist, read the relevant code, reproduced, fixed the overwritten hist_kwargs dict with one line, and checked edge cases."},
+  {"sample_id": "R059", "score": 3, "label": "inefficient", "reason": "The early-return fix is deliberate, but the run is padded with many redundant repro scripts, repeated pytest runs, and create-then-delete summary and demo files."},
+  {"sample_id": "R060", "score": 3, "label": "inefficient", "reason": "The core one-line fix shows understanding, but it comes after aimless exploration (repeated head/tail reads of the same region, ls on single files, reading requirements files) and a guessed extra range edit that was then revised."}
+]

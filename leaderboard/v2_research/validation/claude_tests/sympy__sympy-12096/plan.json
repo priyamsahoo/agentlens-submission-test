@@ -1,0 +1,6 @@
+{
+ "task": "sympy__sympy-12096",
+ "path": "sympy/utilities/tests/test_agentlens_diff.py",
+ "command": "PYTHONWARNINGS='ignore::UserWarning,ignore::SyntaxWarning' bin/test -C --verbose sympy/utilities/tests/test_agentlens_diff.py",
+ "chars": 1838
+}

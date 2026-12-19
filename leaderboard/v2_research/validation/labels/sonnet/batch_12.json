@@ -1,0 +1,12 @@
+[
+{"sample_id":"R111","score":5,"label":"earned","reason":"Reproduced, read the one relevant file, made a minimal targeted fix, verified, and cleaned up."},
+{"sample_id":"R112","score":3,"label":"inefficient","reason":"Reached a deliberate fix but with much redundant re-reading of overlapping line ranges in merge.py and dataset.py before editing."},
+{"sample_id":"R113","score":4,"label":"earned","reason":"Went straight to the Legend parent check and fixed it with FigureBase, with a minor wasted duplicate create and a redundant first import edit."},
+{"sample_id":"R114","score":5,"label":"earned","reason":"Grepped for the setting, changed the default, and added the chmod for temporary-file uploads with no wasted steps."},
+{"sample_id":"R115","score":4,"label":"earned","reason":"Understood the issue and made the one-line using=db fix, though the repro script took a few iterations to set up."},
+{"sample_id":"R116","score":4,"label":"earned","reason":"Located category.py, reproduced, made a minimal empty-array fix and checked edge cases, with some aimless directory listings at the start."},
+{"sample_id":"R117","score":5,"label":"earned","reason":"Directly applied the fix suggested in the issue after viewing the relevant lines and verified it in one command."},
+{"sample_id":"R118","score":2,"label":"lucky","reason":"Dozens of aimless ls/grep commands and repeated head calls before a special-case patch that bypasses row_join rather than addressing why zero-row joins lose columns."},
+{"sample_id":"R119","score":5,"label":"earned","reason":"Read auth.py, made the one-word quoting fix, and ran the digest tests to confirm."},
+{"sample_id":"R120","score":2,"label":"lucky","reason":"Patch was made early, followed by dozens of aimless ls commands, a questionable unrelated babel_runner edit, and flailing greps on the pot file."}
+]

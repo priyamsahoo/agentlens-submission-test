@@ -1,0 +1,6 @@
+{
+ "task": "sympy__sympy-12419",
+ "path": "sympy/matrices/expressions/tests/test_agentlens_diff.py",
+ "command": "PYTHONWARNINGS='ignore::UserWarning,ignore::SyntaxWarning' bin/test -C --verbose sympy/matrices/expressions/tests/test_agentlens_diff.py",
+ "chars": 2492
+}

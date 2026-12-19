@@ -1,0 +1,12 @@
+[
+{"sample_id":"R011","score":3,"label":"inefficient","reason":"The final str(method) fix is deliberate, but the run wasted many steps rewriting the reproducer repeatedly and trying to install python2.7."},
+{"sample_id":"R012","score":5,"label":"earned","reason":"Reproduced, grepped to the histogram code, read the relevant section, made a targeted one-line fix and verified it."},
+{"sample_id":"R013","score":1,"label":"lucky","reason":"34 steps of aimless head/ls calls (repeating the same ls four times) with no edit and no patch, so the pass looks accidental."},
+{"sample_id":"R014","score":3,"label":"inefficient","reason":"The correct one-line fix was made at step 5, but the following 80+ steps repeated the same debugging commands on a reproduction script without progress."},
+{"sample_id":"R015","score":5,"label":"earned","reason":"Went straight to the offending line, made a targeted replacement and checked the import and behavior."},
+{"sample_id":"R016","score":5,"label":"earned","reason":"Located the Permutation constructor, read it, reproduced, made a deliberate change and tested several cases."},
+{"sample_id":"R017","score":5,"label":"earned","reason":"Efficient grep, targeted read, reproduction, a focused fix and verification with multiple cases."},
+{"sample_id":"R018","score":5,"label":"earned","reason":"Grepped to the DISTINCT line and fixed the missing space directly with minimal effort."},
+{"sample_id":"R019","score":4,"label":"earned","reason":"Methodically traced to the log locator's nonsingular and made a deliberate swap-preserving fix, with some extra exploration."},
+{"sample_id":"R020","score":5,"label":"earned","reason":"Read the weighted code, reproduced, applied a targeted fix to the weights and re-ran to confirm."}
+]

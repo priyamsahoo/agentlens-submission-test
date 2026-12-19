@@ -1,0 +1,12 @@
+[
+  {"sample_id": "R121", "score": 4, "label": "earned", "reason": "Traced the warning to _is_natively_supported, made a targeted fix and refined it once after checking the existing empty-array test, with only some repeated reproduce-script rewrites."},
+  {"sample_id": "R122", "score": 3, "label": "inefficient", "reason": "The issue named the exact function, yet the agent paged through function.py and lambdify.py in many overlapping chunks, including the whole file twice, before making one deliberate edit."},
+  {"sample_id": "R123", "score": 5, "label": "earned", "reason": "Went straight to fowlkes_mallows_score, reproduced the overflow, and applied a single deliberate reformulation in nine steps."},
+  {"sample_id": "R124", "score": 4, "label": "earned", "reason": "Reproduced quickly, located Identity._entry, and deliberately switched it to KroneckerDelta, with one extra step to fix the import insertion."},
+  {"sample_id": "R125", "score": 2, "label": "lucky", "reason": "A run of fumbling string replacements around 'import time' and indentation left a duplicated fit call and timing on only one branch, which suggests edit-and-patch thrashing rather than understanding."},
+  {"sample_id": "R126", "score": 4, "label": "earned", "reason": "Found get_feature_names and _validate_vocabulary, made a focused fix, and verified it with tests, plus a few unneeded reads at the end."},
+  {"sample_id": "R127", "score": 4, "label": "earned", "reason": "Followed set_ylim through limit_range_for_scale to LogLocator.nonsingular, which reorders the limits, and fixed it there in one edit, with minor detours listing workspace directories."},
+  {"sample_id": "R128", "score": 3, "label": "inefficient", "reason": "The fix is deliberate, but the agent re-read the same file headers and ranges of dataset.py, dataarray.py and merge.py many times before editing."},
+  {"sample_id": "R129", "score": 5, "label": "earned", "reason": "Located the refit block right away, wrapped both branches with timing, added the import, and verified it in seven steps."},
+  {"sample_id": "R130", "score": 3, "label": "inefficient", "reason": "Made an early speculative edit to set_ylim, explored further, then rewrote both set_xlim and set_ylim to restore the inversion; it got there, but with meandering and several rounds of edits."}
+]

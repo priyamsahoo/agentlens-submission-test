@@ -1,0 +1,6 @@
+{
+ "task": "mwaskom__seaborn-3069",
+ "path": "tests/_core/test_agentlens_diff.py",
+ "command": "pytest --no-header -rA tests/_core/test_agentlens_diff.py",
+ "chars": 3813
+}

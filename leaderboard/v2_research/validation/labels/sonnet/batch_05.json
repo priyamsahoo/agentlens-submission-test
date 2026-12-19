@@ -1,0 +1,12 @@
+[
+{"sample_id":"R041","score":5,"label":"earned","reason":"Short, direct path: grep, repro, read the URL-prep code, one targeted edit, verify."},
+{"sample_id":"R042","score":4,"label":"earned","reason":"Located typehints code through grep and reading, reproduced, made a focused change and re-ran; a few stray ls commands."},
+{"sample_id":"R043","score":4,"label":"earned","reason":"Traced merge_setting in sessions.py, reproduced, made a deliberate one-spot fix and checked override cases; some extra greps."},
+{"sample_id":"R044","score":3,"label":"inefficient","reason":"The edit was made quickly and deliberately, but about 30 later steps were aimless ls/head hunting for tests and tox setup."},
+{"sample_id":"R045","score":5,"label":"earned","reason":"Found Blueprint, reproduced, added the check, verified and cleaned up with almost no waste."},
+{"sample_id":"R046","score":5,"label":"earned","reason":"Grepped for DISTINCT and fixed the missing space in one precise edit."},
+{"sample_id":"R047","score":4,"label":"earned","reason":"Went straight to gettext.py and applied the dedupe suggested in the issue, though without any verification."},
+{"sample_id":"R048","score":3,"label":"inefficient","reason":"The final fix (reordering the filters) was deliberate, but the run took many detours into docutils internals, GitHub API lookups, the full test suite and baseline worktrees."},
+{"sample_id":"R049","score":4,"label":"earned","reason":"Some git-history digging, but it found the SparseMatrix cause, made a targeted fix and checked it with relevant tests."},
+{"sample_id":"R050","score":3,"label":"inefficient","reason":"The fix was understood, but the run created many throwaway test scripts, a summary file and repeated test runs across 77 steps."}
+]

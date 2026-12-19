@@ -1,0 +1,12 @@
+[
+{"sample_id":"R131","score":4,"label":"earned","reason":"Located the relevant code, compared design options, made a narrow fix and verified with reproduction and tests, with some extra git-history digging."},
+{"sample_id":"R132","score":5,"label":"earned","reason":"Grepped for qop and made the one-line quoting fix directly."},
+{"sample_id":"R133","score":5,"label":"earned","reason":"Found the refit code, added timing and the missing import, and verified with a quick run."},
+{"sample_id":"R134","score":3,"label":"inefficient","reason":"Dozens of tiny head/awk/ls reads and repeated views of the same files before a deliberate, correct cast-to-int fix."},
+{"sample_id":"R135","score":3,"label":"inefficient","reason":"Meandering exploration with many ad hoc probes and git archaeology, though the final early-return change was deliberate."},
+{"sample_id":"R136","score":4,"label":"earned","reason":"Grepped the warning to its source, edited the directive and adapter deliberately, and checked with a small test project."},
+{"sample_id":"R137","score":5,"label":"earned","reason":"Inspected the isinstance check, swapped Figure for FigureBase in the import and the check, and verified with the issue's repro."},
+{"sample_id":"R138","score":3,"label":"inefficient","reason":"Heavy exploration, GitHub API lookups of the upstream fix, and a clumsy repro with environment problems, before a minimal deliberate fix."},
+{"sample_id":"R139","score":3,"label":"inefficient","reason":"The fix was clear from the issue, but the agent spent most steps thrashing on a repro and Django settings setup and left stray files."},
+{"sample_id":"R140","score":3,"label":"inefficient","reason":"Many repetitive head/tail slices of the same files before a sensible prepare_headers fix."}
+]

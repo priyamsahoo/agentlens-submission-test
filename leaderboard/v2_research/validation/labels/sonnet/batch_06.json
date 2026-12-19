@@ -1,0 +1,12 @@
+[
+{"sample_id":"R051","score":1,"label":"lucky","reason":"The one-line fix was made at step 5, then the agent spent 85 steps repeating the same no-op str_replace on its own repro script, which is aimless looping."},
+{"sample_id":"R052","score":5,"label":"earned","reason":"Grepped for the setting, inspected storage code, changed the default to 0o644 and verified with a repro in 7 steps."},
+{"sample_id":"R053","score":2,"label":"lucky","reason":"A hundred steps of many scratch test scripts, repeated edits to _base.py and a git-history dig, ending in a sprawling patch that overrides tick kw in both axes classes, which looks like guess-and-check."},
+{"sample_id":"R054","score":4,"label":"earned","reason":"Read the storage code, made a direct one-line change to the default and checked it with a repro, with only a minor empty final step."},
+{"sample_id":"R055","score":5,"label":"earned","reason":"Located the refit code via grep, timed the refit directly and added refit_time_, then verified, with no wasted steps."},
+{"sample_id":"R056","score":4,"label":"earned","reason":"Short focused run that grepped for method.upper() and wrote a repro; the final patch is unavailable but the process was directed."},
+{"sample_id":"R057","score":4,"label":"earned","reason":"Understood the task and added the empty-name check in the right place, with some minor waste from duplicate repro files and a hung terminal."},
+{"sample_id":"R058","score":5,"label":"earned","reason":"Read hist code, reproduced the bug, made a one-line targeted fix and checked edge cases efficiently."},
+{"sample_id":"R059","score":3,"label":"inefficient","reason":"The final fix is a deliberate min_lines==0 early return, but the run took 95 steps with many scratch test scripts, API-fiddling and repeated verification."},
+{"sample_id":"R060","score":3,"label":"inefficient","reason":"The agent understood the bug and made a deliberate fix, but wasted about 40 steps on aimless ls and head listing of requirements files and repeated file windows before editing, then iterated the patch a few times."}
+]

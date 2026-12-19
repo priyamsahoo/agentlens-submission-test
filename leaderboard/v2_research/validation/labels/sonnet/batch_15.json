@@ -1,0 +1,12 @@
+[
+{"sample_id":"R141","score":5,"label":"earned","reason":"Grepped for the warning, read the relevant directive and adapter code, made targeted edits in both places, then ran tests and an end-to-end build."},
+{"sample_id":"R142","score":5,"label":"earned","reason":"Reproduced the error, located the reprec/imprec code, added the else-raise suggested by the issue, and verified."},
+{"sample_id":"R143","score":5,"label":"earned","reason":"Found the similarity checker via grep, read the run/close code, and made a minimal deliberate fix in both entry points."},
+{"sample_id":"R144","score":4,"label":"earned","reason":"Long but purposeful code tracing through limit handling to LogLocator.nonsingular, then one deliberate edit verified with repro and edge cases."},
+{"sample_id":"R145","score":4,"label":"earned","reason":"Read auth.py, made the one-line quoting fix, and verified with a script and the test suite, with minor extra test-script churn."},
+{"sample_id":"R146","score":3,"label":"inefficient","reason":"Reached a sensible fix in the sparse row_join/col_join conditions, but only after many repeated probing commands and an initial patch that was rewritten."},
+{"sample_id":"R147","score":3,"label":"inefficient","reason":"Made the right settings edit early, then spent dozens of aimless ls/grep and file reads before running the tests."},
+{"sample_id":"R148","score":5,"label":"earned","reason":"Went straight to the refit code, added timing and the import, and verified quickly."},
+{"sample_id":"R149","score":5,"label":"earned","reason":"Reproduced, read the exact lines, applied the else-raise fix, re-ran the repro and cleaned up."},
+{"sample_id":"R150","score":4,"label":"earned","reason":"Read blueprints.py, reproduced, and added the name check, then refined it to strip whitespace, though the edit left a stray duplicate raise line."}
+]

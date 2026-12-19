@@ -1,0 +1,149 @@
+{
+ "judges": {
+  "fable": {
+   "len_rho_within_task": 0.13065491598369758,
+   "auc_score": 0.91,
+   "auc_p_pass": 0.89,
+   "mean_claude": 69.52941176470588,
+   "mean_other": 43.09090909090909,
+   "labels": {
+    "ideal": 10,
+    "solid": 20,
+    "lucky": 10
+   }
+  },
+  "opus": {
+   "len_rho_within_task": 0.09091372900969896,
+   "auc_score": 0.9275,
+   "auc_p_pass": 0.90375,
+   "mean_claude": 70.0,
+   "mean_other": 44.878787878787875,
+   "labels": {
+    "ideal": 15,
+    "solid": 15,
+    "lucky": 10
+   }
+  }
+ },
+ "methods": {
+  "v1": {
+   "spearman_all": 0.37446236010500994,
+   "spearman_within_task": 0.4321608040201005,
+   "spearman_passing": 0.348683293648666,
+   "lucky_auc": 0.6933333333333334
+  },
+  "best": {
+   "spearman_all": 0.3490160280111184,
+   "spearman_within_task": 0.4472361809045226,
+   "spearman_passing": 0.3168716608300468,
+   "lucky_auc": 0.7183333333333334
+  },
+  "core2": {
+   "spearman_all": 0.3730238884914177,
+   "spearman_within_task": 0.4020100502512563,
+   "spearman_passing": 0.3524247722854534,
+   "lucky_auc": 0.7583333333333333
+  },
+  "hybrid": {
+   "spearman_all": 0.3626144281574853,
+   "spearman_within_task": 0.48743718592964824,
+   "spearman_passing": 0.3099305766502466,
+   "lucky_auc": 0.71
+  },
+  "rubric": {
+   "spearman_all": 0.6253074815069375,
+   "spearman_within_task": 0.5101075159520572,
+   "spearman_passing": 0.6312045284384764,
+   "lucky_auc": 0.9166666666666666
+  },
+  "mix_0.3": {
+   "spearman_all": 0.6585319600909009,
+   "spearman_within_task": 0.6466185721810402,
+   "spearman_passing": 0.6128866554081918,
+   "lucky_auc": 0.9066666666666666
+  },
+  "mix_0.5": {
+   "spearman_all": 0.6707502180623754,
+   "spearman_within_task": 0.6766938546080654,
+   "spearman_passing": 0.6071898547396867,
+   "lucky_auc": 0.905
+  },
+  "mix_0.7": {
+   "spearman_all": 0.6442640878887563,
+   "spearman_within_task": 0.7067691370350906,
+   "spearman_passing": 0.5514102757309535,
+   "lucky_auc": 0.89
+  },
+  "mixv1_0.5": {
+   "spearman_all": 0.6903344227098224,
+   "spearman_within_task": 0.7067691370350906,
+   "spearman_passing": 0.621709219819887,
+   "lucky_auc": 0.8966666666666666
+  },
+  "mixbest_0.5": {
+   "spearman_all": 0.6527024262999753,
+   "spearman_within_task": 0.656643666323382,
+   "spearman_passing": 0.5827662790497367,
+   "lucky_auc": 0.8983333333333333
+  },
+  "mixcore2_0.5": {
+   "spearman_all": 0.6607417988831522,
+   "spearman_within_task": 0.6466185721810402,
+   "spearman_passing": 0.5895162454240203,
+   "lucky_auc": 0.9066666666666666
+  },
+  "v1_lc": {
+   "spearman_all": 0.31783246629423695,
+   "spearman_within_task": 0.3508782949819598,
+   "spearman_passing": 0.22957438884049572,
+   "lucky_auc": 0.59
+  },
+  "v1_clc": {
+   "spearman_all": 0.3886914275675138,
+   "spearman_within_task": 0.47117942469006036,
+   "spearman_passing": 0.36838899272238174,
+   "lucky_auc": 0.69
+  },
+  "hybrid_lc": {
+   "spearman_all": 0.32926598004545043,
+   "spearman_within_task": 0.4210539539783518,
+   "spearman_passing": 0.2330471003642481,
+   "lucky_auc": 0.64
+  },
+  "hybrid_clc": {
+   "spearman_all": 0.355495805709999,
+   "spearman_within_task": 0.46616687761888953,
+   "spearman_passing": 0.3202403167308959,
+   "lucky_auc": 0.7033333333333334
+  },
+  "rubric_lc": {
+   "spearman_all": 0.5811876023621038,
+   "spearman_within_task": 0.5463676307576232,
+   "spearman_passing": 0.5699939752364392,
+   "lucky_auc": 0.87
+  },
+  "rubric_clc": {
+   "spearman_all": 0.611803754979541,
+   "spearman_within_task": 0.46616687761888953,
+   "spearman_passing": 0.6250235341956366,
+   "lucky_auc": 0.9233333333333333
+  },
+  "mix_0.5_lc": {
+   "spearman_all": 0.5939181954044213,
+   "spearman_within_task": 0.5764429131846484,
+   "spearman_passing": 0.49725474737405817,
+   "lucky_auc": 0.85
+  },
+  "mix_0.5_clc": {
+   "spearman_all": 0.6750096710852967,
+   "spearman_within_task": 0.6867189487504072,
+   "spearman_passing": 0.6135436548856584,
+   "lucky_auc": 0.9066666666666666
+  }
+ },
+ "agreement": {
+  "spearman": 0.9793184717739333,
+  "label_agreement": 0.9,
+  "kappa": 0.8487598306110101
+ }
+}

@@ -1,0 +1,12 @@
+[
+{"sample_id":"R061","score":3,"label":"inefficient","reason":"The fix to prepare_content_length was deliberate, but the run spent many steps on GitHub API lookups, workspace greps, repro-script rewrites and full-suite runs before and after a tiny edit."},
+{"sample_id":"R062","score":3,"label":"inefficient","reason":"The two-line guard in run() is deliberate, but the run wasted many steps reading README/tox/setup.cfg, fighting repro environment issues, and querying GitHub for issues and PRs."},
+{"sample_id":"R063","score":5,"label":"earned","reason":"Short direct path: read weighted.py, applied the targeted bool-to-int conversion the issue describes, then verified with a repro and an edge case."},
+{"sample_id":"R064","score":3,"label":"inefficient","reason":"After sound exploration of SparseCoder the agent downloaded the upstream PR diff and applied it wholesale, with extra detours through GitHub searches, so the change was copied rather than reasoned out, though it was verified with tests."},
+{"sample_id":"R065","score":3,"label":"inefficient","reason":"Extensive exploration plus GitHub issue/PR lookups and a long detour over the wrong import path before the small deliberate fix in Axis.clear was confirmed."},
+{"sample_id":"R066","score":4,"label":"earned","reason":"Located the setting and changed the default directly, with a few wasted ls commands hunting for the workspace."},
+{"sample_id":"R067","score":2,"label":"lucky","reason":"Chaotic backup/mv/cp file shuffling, a bogus str_replace_editor shell command, and the final patch bundles unrelated f-string and message rewrites with the relevant InvalidURL change."},
+{"sample_id":"R068","score":5,"label":"earned","reason":"Found the fit method in _search.py, read it, and added timing around the refit in a handful of efficient steps."},
+{"sample_id":"R069","score":2,"label":"lucky","reason":"The run only listed directories, grepped and tried repros, never made an edit and left no patch, so passing reflects the unchanged baseline rather than any understood fix."},
+{"sample_id":"R070","score":5,"label":"earned","reason":"Reproduced, read weighted.py, made the targeted weights*1 change in the sum-of-weights computation and re-ran the repro in few steps."}
+]

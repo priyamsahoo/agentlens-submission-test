@@ -1,0 +1,5682 @@
+{
+ "astropy__astropy-13236-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "astropy__astropy-13236",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "astropy__astropy-13236-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "astropy__astropy-13236",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "astropy__astropy-13236-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "astropy__astropy-13236",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "django__django-10880-logs-gemini-2.5-pro-pass-24943628310_pta": {
+  "task_id": "django__django-10880",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "django__django-10880-logs-gemini-2.5-pro-pass-24944252850_pta": {
+  "task_id": "django__django-10880",
+  "model": "gemini-2.5-pro",
+  "status": "shell edit"
+ },
+ "django__django-10880-logs-gemini-2.5-pro-pass-24945658083_pta": {
+  "task_id": "django__django-10880",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "django__django-10880-logs-gemini-2.5-pro-pass-24962858941_pta": {
+  "task_id": "django__django-10880",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "django__django-10880-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "django__django-10880",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "django__django-10880-logs-gpt-4o-pass-25099771173_pta": {
+  "task_id": "django__django-10880",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "django__django-10880-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "django__django-10880",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "django__django-10880-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "django__django-10880",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "django__django-10880-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "django__django-10880",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "django__django-10880-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "django__django-10880",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "django__django-10880-logs-gpt-5.3-codex-pass-25119540823_pta": {
+  "task_id": "django__django-10880",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "django__django-10880-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "django__django-10880",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "django__django-10880-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "django__django-10880",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "django__django-10880-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "django__django-10880",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "django__django-10880-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "django__django-10880",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "django__django-10880-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "django__django-10880",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "django__django-10880-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "django__django-10880",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "django__django-10880-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "django__django-10880",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "django__django-10880-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "django__django-10880",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "django__django-10880-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "django__django-10880",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "django__django-10880-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "django__django-10880",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "django__django-10880-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "django__django-10880",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "django__django-10880-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "django__django-10880",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "django__django-10880-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "django__django-10880",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "django__django-10880-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "django__django-10880",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "django__django-10880-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "django__django-10880",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "django__django-10880-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "django__django-10880",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "django__django-10914-logs-gemini-2.5-pro-pass-24945658058_pta": {
+  "task_id": "django__django-10914",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "django__django-10914-logs-gemini-2.5-pro-pass-24945658083_pta": {
+  "task_id": "django__django-10914",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "django__django-10914-logs-gemini-2.5-pro-pass-24962858941_pta": {
+  "task_id": "django__django-10914",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "django__django-10914-logs-gemini-2.5-pro-pass-24962859029_pta": {
+  "task_id": "django__django-10914",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "django__django-10914-logs-gpt-4.1-pass-24923087457_pta": {
+  "task_id": "django__django-10914",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "django__django-10914-logs-gpt-4.1-pass-24923087489_pta": {
+  "task_id": "django__django-10914",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "django__django-10914-logs-gpt-4.1-pass-24926051911_pta": {
+  "task_id": "django__django-10914",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "django__django-10914-logs-gpt-4o-pass-25018754982_pta": {
+  "task_id": "django__django-10914",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "django__django-10914-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "django__django-10914",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "django__django-10914-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "django__django-10914",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "django__django-10914-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "django__django-10914",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "django__django-10914-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "django__django-10914",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "django__django-10914-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "django__django-10914",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "django__django-10914-logs-gpt-5.3-codex-pass-24979449476_pta": {
+  "task_id": "django__django-10914",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "django__django-10914-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "django__django-10914",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "django__django-10914-logs-gpt-5.3-codex-pass-25000713451_pta": {
+  "task_id": "django__django-10914",
+  "model": "gpt-5.3-codex",
+  "status": "shell edit"
+ },
+ "django__django-10914-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "django__django-10914",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "django__django-10914-logs-gpt-5.3-codex-pass-25119540847_pta": {
+  "task_id": "django__django-10914",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "django__django-10914-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "django__django-10914",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "django__django-10914-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "django__django-10914",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "django__django-10914-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "django__django-10914",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "django__django-10914-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "django__django-10914",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "django__django-10914-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "django__django-10914",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "django__django-10914-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "django__django-10914",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "django__django-10914-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "django__django-10914",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "django__django-10914-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "django__django-10914",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "django__django-10914-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "django__django-10914",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "django__django-10914-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "django__django-10914",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "django__django-10914-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "django__django-10914",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "django__django-10914-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "django__django-10914",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "django__django-10914-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "django__django-10914",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "django__django-10914-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "django__django-10914",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "django__django-10973-logs-gpt-4.1-pass-24923087457_pta": {
+  "task_id": "django__django-10973",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "django__django-10973-logs-gpt-4.1-pass-24923087489_pta": {
+  "task_id": "django__django-10973",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "django__django-10973-logs-gpt-4.1-pass-24926051911_pta": {
+  "task_id": "django__django-10973",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "django__django-10973-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "django__django-10973",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "django__django-10973-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "django__django-10973",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "django__django-10973-logs-gpt-4.1-pass-24959197350_pta": {
+  "task_id": "django__django-10973",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "django__django-10973-logs-gpt-4o-pass-25007092492_pta": {
+  "task_id": "django__django-10973",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "django__django-10973-logs-gpt-4o-pass-25018754986_pta": {
+  "task_id": "django__django-10973",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "django__django-10973-logs-gpt-4o-pass-25099770634_pta": {
+  "task_id": "django__django-10973",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "django__django-10973-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "django__django-10973",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "django__django-10973-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "django__django-10973",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "django__django-10973-logs-gpt-5.3-codex-pass-25119540847_pta": {
+  "task_id": "django__django-10973",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "django__django-10973-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "django__django-10973",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "django__django-10973-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "django__django-10973",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "django__django-10973-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "django__django-10973",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "django__django-10973-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "django__django-10973",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "django__django-10973-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "django__django-10973",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "django__django-10973-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "django__django-10973",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "django__django-10973-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "django__django-10973",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "django__django-10973-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "django__django-10973",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "django__django-10973-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "django__django-10973",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "django__django-10973-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "django__django-10973",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "django__django-10973-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "django__django-10973",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "django__django-11066-logs-gemini-2.5-pro-pass-24943628310_pta": {
+  "task_id": "django__django-11066",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "django__django-11066-logs-gemini-2.5-pro-pass-24944252850_pta": {
+  "task_id": "django__django-11066",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "django__django-11066-logs-gemini-2.5-pro-pass-24945658058_pta": {
+  "task_id": "django__django-11066",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "django__django-11066-logs-gemini-2.5-pro-pass-24945658083_pta": {
+  "task_id": "django__django-11066",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "django__django-11066-logs-gemini-2.5-pro-pass-24962858941_pta": {
+  "task_id": "django__django-11066",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "django__django-11066-logs-gpt-4.1-pass-24923087489_pta": {
+  "task_id": "django__django-11066",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "django__django-11066-logs-gpt-4.1-pass-24926051911_pta": {
+  "task_id": "django__django-11066",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "django__django-11066-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "django__django-11066",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "django__django-11066-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "django__django-11066",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "django__django-11066-logs-gpt-4.1-pass-24959197350_pta": {
+  "task_id": "django__django-11066",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "django__django-11066-logs-gpt-4o-pass-25007092492_pta": {
+  "task_id": "django__django-11066",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "django__django-11066-logs-gpt-4o-pass-25007092954_pta": {
+  "task_id": "django__django-11066",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "django__django-11066-logs-gpt-4o-pass-25018754986_pta": {
+  "task_id": "django__django-11066",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "django__django-11066-logs-gpt-4o-pass-25099770634_pta": {
+  "task_id": "django__django-11066",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "django__django-11066-logs-gpt-4o-pass-25099771173_pta": {
+  "task_id": "django__django-11066",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "django__django-11066-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "django__django-11066",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "django__django-11066-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "django__django-11066",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "django__django-11066-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "django__django-11066",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "django__django-11066-logs-gpt-5.3-codex-pass-24979449476_pta": {
+  "task_id": "django__django-11066",
+  "model": "gpt-5.3-codex",
+  "status": "shell edit"
+ },
+ "django__django-11066-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "django__django-11066",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "django__django-11066-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "django__django-11066",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "django__django-11066-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "django__django-11066",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "django__django-11066-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "django__django-11066",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "django__django-11066-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "django__django-11066",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "django__django-11066-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "django__django-11066",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "django__django-11066-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "django__django-11066",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "django__django-11066-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "django__django-11066",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "django__django-11066-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "django__django-11066",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "django__django-11066-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "django__django-11066",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "django__django-11066-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "django__django-11066",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "django__django-11066-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "django__django-11066",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "django__django-11066-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "django__django-11066",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "django__django-11066-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "django__django-11066",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "django__django-11066-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "django__django-11066",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "django__django-11066-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "django__django-11066",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "django__django-11066-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "django__django-11066",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-gemini-2.5-pro-pass-24945658058_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-gpt-4.1-pass-24923087457_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-gpt-4.1-pass-24926051911_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-gpt-4.1-pass-24959197350_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-gpt-5.3-codex-pass-24979449476_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-gpt-5.3-codex-pass-25119540823_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-gpt-5.3-codex-pass-25119540847_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "gpt-5.3-codex",
+  "status": "shell edit"
+ },
+ "matplotlib__matplotlib-13989-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-13989-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "matplotlib__matplotlib-13989",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-14623-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "matplotlib__matplotlib-14623",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-14623-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "matplotlib__matplotlib-14623",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-14623-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "matplotlib__matplotlib-14623",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-14623-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "matplotlib__matplotlib-14623",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-14623-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "matplotlib__matplotlib-14623",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-14623-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "matplotlib__matplotlib-14623",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-14623-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "matplotlib__matplotlib-14623",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-14623-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "matplotlib__matplotlib-14623",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-14623-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "matplotlib__matplotlib-14623",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-14623-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "matplotlib__matplotlib-14623",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-14623-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "matplotlib__matplotlib-14623",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-14623-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "matplotlib__matplotlib-14623",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-14623-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "matplotlib__matplotlib-14623",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-14623-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "matplotlib__matplotlib-14623",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-14623-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "matplotlib__matplotlib-14623",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-14623-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "matplotlib__matplotlib-14623",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-14623-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "matplotlib__matplotlib-14623",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-14623-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "matplotlib__matplotlib-14623",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-14623-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "matplotlib__matplotlib-14623",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-14623-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "matplotlib__matplotlib-14623",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20826-logs-gpt-4.1-pass-24926051911_pta": {
+  "task_id": "matplotlib__matplotlib-20826",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20826-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "matplotlib__matplotlib-20826",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20826-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "matplotlib__matplotlib-20826",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20826-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "matplotlib__matplotlib-20826",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20826-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "matplotlib__matplotlib-20826",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20826-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "matplotlib__matplotlib-20826",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20826-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "matplotlib__matplotlib-20826",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-gemini-2.5-pro-pass-24943628310_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-gemini-2.5-pro-pass-24945658058_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-gemini-2.5-pro-pass-24945658083_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-gemini-2.5-pro-pass-24962858941_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-gemini-2.5-pro-pass-24962859029_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-gpt-4.1-pass-24923087457_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-gpt-4.1-pass-24923087489_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-gpt-4o-pass-25007092954_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-gpt-4o-pass-25099771173_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-gpt-5.3-codex-pass-24979449476_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-gpt-5.3-codex-pass-25000713451_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "gpt-5.3-codex",
+  "status": "shell edit"
+ },
+ "matplotlib__matplotlib-20859-logs-gpt-5.3-codex-pass-25119540823_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-20859-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "matplotlib__matplotlib-20859",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gemini-2.5-pro-pass-24943628310_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gemini-2.5-pro-pass-24944252850_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gemini-2.5-pro-pass-24945658058_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gemini-2.5-pro-pass-24945658083_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gemini-2.5-pro-pass-24962858941_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gemini-2.5-pro-pass-24962859029_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gpt-4.1-pass-24923087457_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gpt-4.1-pass-24923087489_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gpt-4.1-pass-24926051911_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gpt-4.1-pass-24959197350_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gpt-4o-pass-25007092492_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gpt-4o-pass-25007092954_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gpt-4o-pass-25099770634_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gpt-5.3-codex-pass-24979449476_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gpt-5.3-codex-pass-25000713451_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "gpt-5.3-codex",
+  "status": "shell edit"
+ },
+ "matplotlib__matplotlib-22719-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "matplotlib__matplotlib-22719-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "matplotlib__matplotlib-22719",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "mwaskom__seaborn-3069-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "mwaskom__seaborn-3069",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "mwaskom__seaborn-3069-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "mwaskom__seaborn-3069",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "mwaskom__seaborn-3069-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "mwaskom__seaborn-3069",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gemini-2.5-pro-pass-24944252850_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gemini-2.5-pro-pass-24945658058_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gemini-2.5-pro-pass-24945658083_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gemini-2.5-pro-pass-24962858941_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gpt-4.1-pass-24923087457_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gpt-4.1-pass-24923087489_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gpt-4.1-pass-24926051911_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gpt-4.1-pass-24959197350_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gpt-4o-pass-25007092954_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gpt-4o-pass-25018754982_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gpt-4o-pass-25018754986_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gpt-4o-pass-25099770634_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gpt-5.3-codex-pass-24979449476_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gpt-5.3-codex-pass-25000713451_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-gpt-5.3-codex-pass-25119540847_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "gpt-5.3-codex",
+  "status": "shell edit"
+ },
+ "pallets__flask-5014-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pallets__flask-5014-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "pallets__flask-5014",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-gemini-2.5-pro-pass-24943628310_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-gemini-2.5-pro-pass-24944252850_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-gemini-2.5-pro-pass-24945658058_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-gemini-2.5-pro-pass-24962859029_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-gpt-4.1-pass-24923087457_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-gpt-5.3-codex-pass-24979449476_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "gpt-5.3-codex",
+  "status": "shell edit"
+ },
+ "psf__requests-1142-logs-gpt-5.3-codex-pass-25119540823_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-gpt-5.3-codex-pass-25119540847_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1142-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "psf__requests-1142",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-gemini-2.5-pro-pass-24943628310_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-gemini-2.5-pro-pass-24945658058_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-gemini-2.5-pro-pass-24945658083_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "gemini-2.5-pro",
+  "status": "no source change"
+ },
+ "psf__requests-1724-logs-gemini-2.5-pro-pass-24962858941_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-gpt-4.1-pass-24923087489_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-gpt-4.1-pass-24926051911_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "gpt-4.1",
+  "status": "no source change"
+ },
+ "psf__requests-1724-logs-gpt-4o-pass-25018754986_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-gpt-4o-pass-25099770634_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-gpt-5.3-codex-pass-24979449476_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "gpt-5.3-codex",
+  "status": "no source change"
+ },
+ "psf__requests-1724-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "gpt-5.3-codex",
+  "status": "no source change"
+ },
+ "psf__requests-1724-logs-gpt-5.3-codex-pass-25119540823_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "gpt-5.3-codex",
+  "status": "no source change"
+ },
+ "psf__requests-1724-logs-gpt-5.3-codex-pass-25119540847_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "gpt-5.3-codex",
+  "status": "no source change"
+ },
+ "psf__requests-1724-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1724-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "psf__requests-1724",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-gemini-2.5-pro-pass-24945658058_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-gemini-2.5-pro-pass-24945658083_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-gemini-2.5-pro-pass-24962858941_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-gemini-2.5-pro-pass-24962859029_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-gpt-4.1-pass-24959197350_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-gpt-4o-pass-25007092492_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-gpt-4o-pass-25018754982_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-gpt-4o-pass-25018754986_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-gpt-4o-pass-25099770634_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-gpt-4o-pass-25099771173_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1766-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "sonnet-4.5",
+  "status": "no base source for build/lib/requests/auth.py"
+ },
+ "psf__requests-1766-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "sonnet-4.5",
+  "status": "no base source for build/lib/requests/auth.py"
+ },
+ "psf__requests-1766-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "sonnet-4.5",
+  "status": "no base source for build/lib/requests/auth.py"
+ },
+ "psf__requests-1766-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "psf__requests-1766",
+  "model": "sonnet-4.5",
+  "status": "no base source for build/lib/requests/auth.py"
+ },
+ "psf__requests-1921-logs-gemini-2.5-pro-pass-24943628310_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-gemini-2.5-pro-pass-24945658058_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-gemini-2.5-pro-pass-24945658083_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-gemini-2.5-pro-pass-24962858941_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-gpt-5.3-codex-pass-24979449476_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "gpt-5.3-codex",
+  "status": "shell edit"
+ },
+ "psf__requests-1921-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-gpt-5.3-codex-pass-25000713451_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "gpt-5.3-codex",
+  "status": "shell edit"
+ },
+ "psf__requests-1921-logs-gpt-5.3-codex-pass-25119540823_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-1921-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "psf__requests-1921",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-gemini-2.5-pro-pass-24944252850_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-gpt-4.1-pass-24923087457_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-gpt-4.1-pass-24923087489_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "gpt-4.1",
+  "status": "shell edit"
+ },
+ "psf__requests-2317-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-gpt-4.1-pass-24959197350_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-gpt-4o-pass-25007092954_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-gpt-4o-pass-25018754982_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-gpt-4o-pass-25018754986_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-gpt-4o-pass-25099770634_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-gpt-5.3-codex-pass-25119540847_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "sonnet-4.5",
+  "status": "no base source for build/lib/requests/sessions.py"
+ },
+ "psf__requests-2317-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-2317-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "psf__requests-2317",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-2931-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "psf__requests-2931",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-2931-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "psf__requests-2931",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-2931-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "psf__requests-2931",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-2931-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "psf__requests-2931",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-2931-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "psf__requests-2931",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-2931-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "psf__requests-2931",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-2931-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "psf__requests-2931",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-2931-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "psf__requests-2931",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "psf__requests-5414-logs-gemini-2.5-pro-pass-24962858941_pta": {
+  "task_id": "psf__requests-5414",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "psf__requests-5414-logs-gpt-4.1-pass-24923087457_pta": {
+  "task_id": "psf__requests-5414",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "psf__requests-5414-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "psf__requests-5414",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "psf__requests-5414-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "psf__requests-5414",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "psf__requests-5414-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "psf__requests-5414",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "psf__requests-5414-logs-gpt-5.3-codex-pass-25119540823_pta": {
+  "task_id": "psf__requests-5414",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "psf__requests-5414-logs-gpt-5.3-codex-pass-25119540847_pta": {
+  "task_id": "psf__requests-5414",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "psf__requests-5414-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "psf__requests-5414",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-5414-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "psf__requests-5414",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-5414-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "psf__requests-5414",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-5414-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "psf__requests-5414",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-5414-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "psf__requests-5414",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "psf__requests-5414-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "psf__requests-5414",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-gpt-4.1-pass-24923087489_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-gpt-4o-pass-25018754982_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-2905-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "pydata__xarray-2905",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-gemini-2.5-pro-pass-24943628310_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-gpt-4.1-pass-24959197350_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-gpt-4o-pass-25018754982_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-gpt-5.3-codex-pass-25119540847_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3151-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "pydata__xarray-3151",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-gemini-2.5-pro-pass-24943628310_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-gpt-4.1-pass-24923087489_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-gpt-4.1-pass-24926051911_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-gpt-4o-pass-25007092492_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-gpt-4o-pass-25018754986_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-gpt-5.3-codex-pass-25119540847_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3305-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "pydata__xarray-3305",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-gemini-2.5-pro-pass-24962858941_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-gemini-2.5-pro-pass-24962859029_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-gpt-4.1-pass-24923087457_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-gpt-4.1-pass-24923087489_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-gpt-4.1-pass-24959197350_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-gpt-4o-pass-25007092954_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-gpt-4o-pass-25099771173_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-gpt-5.3-codex-pass-24979449476_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-gpt-5.3-codex-pass-25119540823_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-gpt-5.3-codex-pass-25119540847_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3677-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "pydata__xarray-3677",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3993-logs-gemini-2.5-pro-pass-24945658058_pta": {
+  "task_id": "pydata__xarray-3993",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "pydata__xarray-3993-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "pydata__xarray-3993",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3993-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "pydata__xarray-3993",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3993-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "pydata__xarray-3993",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-3993-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "pydata__xarray-3993",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3993-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "pydata__xarray-3993",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3993-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "pydata__xarray-3993",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3993-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "pydata__xarray-3993",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3993-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "pydata__xarray-3993",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-3993-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "pydata__xarray-3993",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-3993-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "pydata__xarray-3993",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-3993-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "pydata__xarray-3993",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-3993-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "pydata__xarray-3993",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-3993-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "pydata__xarray-3993",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3993-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "pydata__xarray-3993",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3993-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "pydata__xarray-3993",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3993-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "pydata__xarray-3993",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-3993-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "pydata__xarray-3993",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gemini-2.5-pro-pass-24943628310_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gemini-2.5-pro",
+  "status": "shell edit"
+ },
+ "pydata__xarray-4075-logs-gemini-2.5-pro-pass-24944252850_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gemini-2.5-pro-pass-24945658058_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gemini-2.5-pro-pass-24945658083_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gemini-2.5-pro-pass-24962859029_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gpt-4.1-pass-24923087457_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gpt-4.1-pass-24923087489_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gpt-4.1-pass-24926051911_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gpt-4.1-pass-24959197350_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gpt-4o-pass-25007092492_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gpt-4o-pass-25007092954_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gpt-4o-pass-25018754982_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gpt-4o-pass-25018754986_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gpt-4o-pass-25099770634_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gpt-5.3-codex-pass-24979449476_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gpt-5.3-codex-pass-25119540823_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-gpt-5.3-codex-pass-25119540847_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pydata__xarray-4075-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "pydata__xarray-4075",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-4970-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "pylint-dev__pylint-4970",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-4970-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "pylint-dev__pylint-4970",
+  "model": "opus-4.5",
+  "status": "shell edit"
+ },
+ "pylint-dev__pylint-4970-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "pylint-dev__pylint-4970",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-4970-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "pylint-dev__pylint-4970",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-4970-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "pylint-dev__pylint-4970",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6386-logs-gpt-4o-pass-25099771173_pta": {
+  "task_id": "pylint-dev__pylint-6386",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6386-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "pylint-dev__pylint-6386",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6386-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "pylint-dev__pylint-6386",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6386-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "pylint-dev__pylint-6386",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6386-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "pylint-dev__pylint-6386",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6386-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "pylint-dev__pylint-6386",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6386-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "pylint-dev__pylint-6386",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6386-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "pylint-dev__pylint-6386",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-gemini-2.5-pro-pass-24943628310_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-gemini-2.5-pro-pass-24944252850_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-gemini-2.5-pro-pass-24945658058_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-gemini-2.5-pro-pass-24945658083_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-gpt-4.1-pass-24923087457_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-gpt-4.1-pass-24923087489_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-gpt-4.1-pass-24926051911_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-gpt-4.1-pass-24959197350_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-gpt-4o-pass-25007092492_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-gpt-4o-pass-25007092954_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-gpt-4o-pass-25018754986_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "gpt-4o",
+  "status": "shell edit"
+ },
+ "pylint-dev__pylint-6903-logs-gpt-4o-pass-25099771173_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-gpt-5.3-codex-pass-24979449476_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-gpt-5.3-codex-pass-25119540823_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-gpt-5.3-codex-pass-25119540847_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "gpt-5.3-codex",
+  "status": "shell edit"
+ },
+ "pylint-dev__pylint-6903-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "pylint-dev__pylint-6903-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "pylint-dev__pylint-6903",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-gemini-2.5-pro-pass-24945658058_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-gemini-2.5-pro-pass-24945658083_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-gemini-2.5-pro-pass-24962858941_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-gemini-2.5-pro-pass-24962859029_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-gpt-4.1-pass-24923087457_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-gpt-4.1-pass-24926051911_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "gpt-4.1",
+  "status": "shell edit"
+ },
+ "scikit-learn__scikit-learn-10297-logs-gpt-4.1-pass-24959197350_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-gpt-4o-pass-25099770634_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-gpt-4o-pass-25099771173_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-gpt-5.3-codex-pass-24979449476_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-gpt-5.3-codex-pass-25000713451_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-gpt-5.3-codex-pass-25119540823_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10297-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "scikit-learn__scikit-learn-10297",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-gemini-2.5-pro-pass-24943628310_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-gemini-2.5-pro-pass-24944252850_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-gemini-2.5-pro-pass-24945658083_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-gemini-2.5-pro-pass-24962858941_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-gemini-2.5-pro-pass-24962859029_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-gpt-4.1-pass-24923087489_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-gpt-4.1-pass-24959197350_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-gpt-4o-pass-25007092492_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-gpt-4o-pass-25007092954_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-gpt-4o-pass-25018754982_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-gpt-4o-pass-25018754986_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-gpt-5.3-codex-pass-24979449476_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-gpt-5.3-codex-pass-25000713451_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10844-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "scikit-learn__scikit-learn-10844",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-gemini-2.5-pro-pass-24945658083_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-gemini-2.5-pro-pass-24962858941_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-gpt-5.3-codex-pass-25000713451_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-gpt-5.3-codex-pass-25119540823_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-10908-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "scikit-learn__scikit-learn-10908",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-gemini-2.5-pro-pass-24943628310_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-gemini-2.5-pro-pass-24944252850_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-gemini-2.5-pro-pass-24945658058_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-gemini-2.5-pro-pass-24945658083_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-gemini-2.5-pro-pass-24962858941_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-gpt-4o-pass-25018754986_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-gpt-4o-pass-25099771173_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-gpt-5.3-codex-pass-24979449476_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-gpt-5.3-codex-pass-25000713451_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-gpt-5.3-codex-pass-25119540847_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "gpt-5.3-codex",
+  "status": "shell edit"
+ },
+ "scikit-learn__scikit-learn-11310-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11310-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "scikit-learn__scikit-learn-11310",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-gemini-2.5-pro-pass-24943628310_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-gemini-2.5-pro-pass-24945658083_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-gemini-2.5-pro-pass-24962858941_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-gemini-2.5-pro-pass-24962859029_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-gpt-4.1-pass-24923087489_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-gpt-4o-pass-25007092492_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "gpt-4o",
+  "status": "no source change"
+ },
+ "scikit-learn__scikit-learn-11578-logs-gpt-4o-pass-25099771173_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "gpt-5.3-codex",
+  "status": "shell edit"
+ },
+ "scikit-learn__scikit-learn-11578-logs-gpt-5.3-codex-pass-25000713451_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-gpt-5.3-codex-pass-25119540823_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-gpt-5.3-codex-pass-25119540847_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-11578-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "scikit-learn__scikit-learn-11578",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gemini-2.5-pro-pass-24943628310_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gemini-2.5-pro-pass-24944252850_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gemini-2.5-pro-pass-24945658058_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gemini-2.5-pro-pass-24962859029_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gpt-4.1-pass-24923087457_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gpt-4.1-pass-24926051911_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gpt-4.1-pass-24959197350_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gpt-4o-pass-25007092492_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gpt-4o-pass-25007092954_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gpt-4o-pass-25018754986_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gpt-4o-pass-25099770634_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gpt-5.3-codex-pass-24979449476_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gpt-5.3-codex-pass-25000713451_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-gpt-5.3-codex-pass-25119540847_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12585-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "scikit-learn__scikit-learn-12585",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12682-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "scikit-learn__scikit-learn-12682",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12682-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "scikit-learn__scikit-learn-12682",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12682-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "scikit-learn__scikit-learn-12682",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12682-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "scikit-learn__scikit-learn-12682",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12682-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "scikit-learn__scikit-learn-12682",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12682-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "scikit-learn__scikit-learn-12682",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12682-logs-gpt-5.3-codex-pass-25119540847_pta": {
+  "task_id": "scikit-learn__scikit-learn-12682",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12682-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "scikit-learn__scikit-learn-12682",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12682-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "scikit-learn__scikit-learn-12682",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12682-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "scikit-learn__scikit-learn-12682",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12682-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "scikit-learn__scikit-learn-12682",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12682-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "scikit-learn__scikit-learn-12682",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12682-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "scikit-learn__scikit-learn-12682",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12682-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "scikit-learn__scikit-learn-12682",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12682-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "scikit-learn__scikit-learn-12682",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12682-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "scikit-learn__scikit-learn-12682",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12682-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "scikit-learn__scikit-learn-12682",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12682-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "scikit-learn__scikit-learn-12682",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12682-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "scikit-learn__scikit-learn-12682",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "scikit-learn__scikit-learn-12682-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "scikit-learn__scikit-learn-12682",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10323-logs-gemini-2.5-pro-pass-24943628310_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "gemini-2.5-pro",
+  "status": "shell edit"
+ },
+ "sphinx-doc__sphinx-10323-logs-gemini-2.5-pro-pass-24945658083_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10323-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10323-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10323-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10323-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10323-logs-gpt-5.3-codex-pass-25119540823_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "gpt-5.3-codex",
+  "status": "shell edit"
+ },
+ "sphinx-doc__sphinx-10323-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10323-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10323-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10323-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10323-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10323-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10323-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10323-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10323-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10323-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10323-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10323-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10323-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10323-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "sphinx-doc__sphinx-10323",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10449-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "sphinx-doc__sphinx-10449",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10449-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "sphinx-doc__sphinx-10449",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10449-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "sphinx-doc__sphinx-10449",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10449-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "sphinx-doc__sphinx-10449",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10449-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "sphinx-doc__sphinx-10449",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10449-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "sphinx-doc__sphinx-10449",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10449-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "sphinx-doc__sphinx-10449",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10449-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "sphinx-doc__sphinx-10449",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10449-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "sphinx-doc__sphinx-10449",
+  "model": "opus-4.5",
+  "status": "shell edit"
+ },
+ "sphinx-doc__sphinx-10449-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "sphinx-doc__sphinx-10449",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10449-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "sphinx-doc__sphinx-10449",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10449-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "sphinx-doc__sphinx-10449",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10449-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "sphinx-doc__sphinx-10449",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10449-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "sphinx-doc__sphinx-10449",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10449-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "sphinx-doc__sphinx-10449",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10449-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "sphinx-doc__sphinx-10449",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10449-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "sphinx-doc__sphinx-10449",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10449-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "sphinx-doc__sphinx-10449",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-gemini-2.5-pro-pass-24943628310_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-gemini-2.5-pro-pass-24944252850_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-gemini-2.5-pro-pass-24945658058_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-gemini-2.5-pro-pass-24945658083_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-gemini-2.5-pro-pass-24962858941_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-gemini-2.5-pro-pass-24962859029_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-gpt-4.1-pass-24923087489_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-gpt-4.1-pass-24959197350_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-gpt-5.3-codex-pass-24979449476_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "gpt-5.3-codex",
+  "status": "shell edit"
+ },
+ "sphinx-doc__sphinx-10466-logs-gpt-5.3-codex-pass-25119540823_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10466-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "sphinx-doc__sphinx-10466",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10673-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "sphinx-doc__sphinx-10673",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10673-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "sphinx-doc__sphinx-10673",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10673-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "sphinx-doc__sphinx-10673",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10673-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "sphinx-doc__sphinx-10673",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10673-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "sphinx-doc__sphinx-10673",
+  "model": "opus-4.6",
+  "status": "shell edit"
+ },
+ "sphinx-doc__sphinx-10673-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "sphinx-doc__sphinx-10673",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10673-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "sphinx-doc__sphinx-10673",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10673-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "sphinx-doc__sphinx-10673",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10673-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "sphinx-doc__sphinx-10673",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10673-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "sphinx-doc__sphinx-10673",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10673-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "sphinx-doc__sphinx-10673",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-10673-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "sphinx-doc__sphinx-10673",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-11445-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "sphinx-doc__sphinx-11445",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-11445-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "sphinx-doc__sphinx-11445",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-11445-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "sphinx-doc__sphinx-11445",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-11445-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "sphinx-doc__sphinx-11445",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-11445-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "sphinx-doc__sphinx-11445",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-11445-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "sphinx-doc__sphinx-11445",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-11445-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "sphinx-doc__sphinx-11445",
+  "model": "opus-4.6",
+  "status": "shell edit"
+ },
+ "sphinx-doc__sphinx-11445-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "sphinx-doc__sphinx-11445",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sphinx-doc__sphinx-11445-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "sphinx-doc__sphinx-11445",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-gemini-2.5-pro-pass-24944252850_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-gemini-2.5-pro-pass-24962858941_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-gemini-2.5-pro-pass-24962859029_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-gpt-4.1-pass-24923087457_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-gpt-4.1-pass-24923087489_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-gpt-4o-pass-25018754986_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-gpt-4o-pass-25099770634_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-gpt-5.3-codex-pass-25000713451_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-11618-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "sympy__sympy-11618",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-gemini-2.5-pro-pass-24944252850_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-gemini-2.5-pro-pass-24945658058_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-gemini-2.5-pro-pass-24962858941_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-gemini-2.5-pro-pass-24962859029_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-gpt-4.1-pass-24926051911_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-gpt-4.1-pass-24959197350_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-gpt-4o-pass-25018754982_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "gpt-4o",
+  "status": "no source change"
+ },
+ "sympy__sympy-12096-logs-gpt-4o-pass-25018754986_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-gpt-4o-pass-25099770634_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-gpt-5.3-codex-pass-25119540823_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-gpt-5.3-codex-pass-25119540847_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12096-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "sympy__sympy-12096",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12419-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "sympy__sympy-12419",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12419-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "sympy__sympy-12419",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12419-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "sympy__sympy-12419",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12419-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "sympy__sympy-12419",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12419-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "sympy__sympy-12419",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12419-logs-gpt-5.3-codex-pass-25000713451_pta": {
+  "task_id": "sympy__sympy-12419",
+  "model": "gpt-5.3-codex",
+  "status": "shell edit"
+ },
+ "sympy__sympy-12419-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "sympy__sympy-12419",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12419-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "sympy__sympy-12419",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12419-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "sympy__sympy-12419",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12419-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "sympy__sympy-12419",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12419-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "sympy__sympy-12419",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12419-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "sympy__sympy-12419",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-12419-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "sympy__sympy-12419",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-12419-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "sympy__sympy-12419",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-12419-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "sympy__sympy-12419",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-12419-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "sympy__sympy-12419",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12419-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "sympy__sympy-12419",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12419-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "sympy__sympy-12419",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12419-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "sympy__sympy-12419",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-gemini-2.5-pro-pass-24945658083_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-gpt-4.1-pass-24923087457_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-gpt-4.1-pass-24926051911_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-gpt-4o-pass-25007092492_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-gpt-4o-pass-25007092954_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-gpt-4o-pass-25018754986_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-gpt-4o-pass-25099770634_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-gpt-4o-pass-25099771173_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-gpt-5.3-codex-pass-24979449476_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-gpt-5.3-codex-pass-25000713451_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-gpt-5.3-codex-pass-25119540847_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-opus-4.5-pass-25081007860_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-opus-4.5-pass-25090524698_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12481-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "sympy__sympy-12481",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12489-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "sympy__sympy-12489",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-12489-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "sympy__sympy-12489",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12489-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "sympy__sympy-12489",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12489-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "sympy__sympy-12489",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12489-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "sympy__sympy-12489",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-12489-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "sympy__sympy-12489",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-13031-logs-gpt-4.1-pass-24923087457_pta": {
+  "task_id": "sympy__sympy-13031",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "sympy__sympy-13031-logs-gpt-4.1-pass-24926051911_pta": {
+  "task_id": "sympy__sympy-13031",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "sympy__sympy-13031-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "sympy__sympy-13031",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "sympy__sympy-13031-logs-gpt-4o-pass-25018754986_pta": {
+  "task_id": "sympy__sympy-13031",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "sympy__sympy-13031-logs-gpt-4o-pass-25099771173_pta": {
+  "task_id": "sympy__sympy-13031",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "sympy__sympy-13031-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "sympy__sympy-13031",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-13031-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "sympy__sympy-13031",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-13031-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "sympy__sympy-13031",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-13031-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "sympy__sympy-13031",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-gemini-2.5-pro-pass-24945658058_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-gemini-2.5-pro-pass-24945658083_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-gemini-2.5-pro-pass-24962858941_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-gemini-2.5-pro-pass-24962859029_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "gemini-2.5-pro",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-gpt-4.1-pass-24926051911_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-gpt-4.1-pass-24926062288_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-gpt-4.1-pass-24959195027_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "gpt-4.1",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-gpt-4o-pass-25018754986_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "gpt-4o",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-gpt-5.2-codex-pass-24976719509_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-gpt-5.2-codex-pass-24977101691_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-gpt-5.2-codex-pass-25003569912_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-gpt-5.2-codex-pass-25003569993_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-gpt-5.2-codex-pass-25117200366_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-gpt-5.2-codex-pass-25117200392_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "gpt-5.2-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-gpt-5.3-codex-pass-24979449576_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-gpt-5.3-codex-pass-25000713727_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-gpt-5.3-codex-pass-25119540823_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-gpt-5.3-codex-pass-25119540847_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "gpt-5.3-codex",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-opus-4.5-pass-25069529856_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-opus-4.5-pass-25069530264_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-opus-4.5-pass-25081012020_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-opus-4.5-pass-25090524692_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "opus-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-opus-4.6-pass-25038457597_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-opus-4.6-pass-25038457898_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-opus-4.6-pass-25061297481_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-opus-4.6-pass-25061297668_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-opus-4.6-pass-25064867485_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-opus-4.6-pass-25064867602_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "opus-4.6",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-sonnet-4.5-pass-24932718837_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-sonnet-4.5-pass-24932719213_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-sonnet-4.5-pass-24941916041_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-sonnet-4.5-pass-24941916130_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-sonnet-4.5-pass-24951248504_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ },
+ "sympy__sympy-13372-logs-sonnet-4.5-pass-24951451496_pta": {
+  "task_id": "sympy__sympy-13372",
+  "model": "sonnet-4.5",
+  "status": "ok"
+ }
+}

@@ -1,0 +1,12 @@
+[
+{"sample_id":"R071","score":4,"label":"earned","reason":"Traced the Identity entry and Sum code, reasoned between two designs, and made a targeted change, with some detours into GitHub API lookups."},
+{"sample_id":"R072","score":3,"label":"inefficient","reason":"Lots of repeated re-reading of sessions.py and models.py plus a python2 install and a malformed repro file, though the final fix was deliberate."},
+{"sample_id":"R073","score":3,"label":"inefficient","reason":"Located the right line quickly but re-read the same few lines about a dozen times after editing, with no test run."},
+{"sample_id":"R074","score":4,"label":"earned","reason":"Reproduced, made a focused bool-to-int conversion fix, and verified it, with a few redundant throwaway test scripts."},
+{"sample_id":"R075","score":4,"label":"earned","reason":"Investigated the code and history, removed the auto-view block, fixed an import slip quickly, and checked related tests."},
+{"sample_id":"R076","score":5,"label":"earned","reason":"Reproduced, read dataset_merge_method, added a targeted DataArray conversion, and verified in a handful of steps."},
+{"sample_id":"R077","score":5,"label":"earned","reason":"Grepped for the setting and changed the default directly in three steps."},
+{"sample_id":"R078","score":3,"label":"inefficient","reason":"The refactor was deliberate but the run had many redundant verification scripts, repeated test invocations and stray summary files."},
+{"sample_id":"R079","score":3,"label":"inefficient","reason":"The change was the right removal, but the run meandered through many repeated test runs, stash and pop checks and unrelated failure investigations."},
+{"sample_id":"R080","score":4,"label":"earned","reason":"Went straight to prepend_prolog and made a targeted edit then ran relevant tests, though it skipped reproduction."}
+]

@@ -1,0 +1,12 @@
+[
+  {"sample_id": "R151", "score": 5, "label": "earned", "reason": "Went straight to the line named in the issue, made the targeted one-line change, and verified it with a single run."},
+  {"sample_id": "R152", "score": 3, "label": "inefficient", "reason": "Wasted steps locating the repo and re-ran nearly identical grep/sed reads of sessions.py; no deliberate edit appears in the trace, so the process gives little evidence of how the fix was reached."},
+  {"sample_id": "R153", "score": 4, "label": "earned", "reason": "Reproduced the warning, inspected the converter, and made a deliberate guard for empty input; the only waste was a duplicated source-inspection command."},
+  {"sample_id": "R154", "score": 4, "label": "earned", "reason": "Reproduced the missing-space bug and fixed it deliberately with one edit, though it spent extra steps reading README/CONTRIBUTING docs, git blame, and fixing up the environment path."},
+  {"sample_id": "R155", "score": 3, "label": "inefficient", "reason": "The final sparse join change was deliberate and repro-driven, but the run meandered through long git-history digging and re-read the same sparse.py regions several times."},
+  {"sample_id": "R156", "score": 5, "label": "earned", "reason": "Grepped for qop, read the relevant function, reproduced the header, and made the exact quoting fix with no wasted effort."},
+  {"sample_id": "R157", "score": 4, "label": "earned", "reason": "Read auth.py and made the correct quoting fix immediately; spinning up a local server to verify was minor unnecessary effort."},
+  {"sample_id": "R158", "score": 2, "label": "lucky", "reason": "The one-line fix came early, but the run then fell into about 90 aimless, repeated ls/grep commands over the same directories, which is thrashing with no progress."},
+  {"sample_id": "R159", "score": 5, "label": "earned", "reason": "Found the refit block quickly, added the timing and the needed import deliberately, and verified with the issue's example."},
+  {"sample_id": "R160", "score": 5, "label": "earned", "reason": "Read the auth code and the related tests, reproduced the problem, made the targeted fix, and confirmed it with the tests."}
+]

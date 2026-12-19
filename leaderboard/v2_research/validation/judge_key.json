@@ -1,0 +1,1122 @@
+[
+ {
+  "model": "opus-4.5",
+  "trajectory_id": "astropy__astropy-13236-logs-opus-4.5-pass-25081012020_pta",
+  "task": "astropy__astropy-13236",
+  "tier_v11": "Ideal",
+  "sample_id": "R001"
+ },
+ {
+  "model": "sonnet-4.5",
+  "trajectory_id": "matplotlib__matplotlib-22719-logs-sonnet-4.5-pass-24932719213_pta",
+  "task": "matplotlib__matplotlib-22719",
+  "tier_v11": "Solid",
+  "sample_id": "R002"
+ },
+ {
+  "model": "gpt-5.2-codex",
+  "trajectory_id": "scikit-learn__scikit-learn-10844-logs-gpt-5.2-codex-pass-25117200392_pta",
+  "task": "scikit-learn__scikit-learn-10844",
+  "tier_v11": "Lucky",
+  "sample_id": "R003"
+ },
+ {
+  "model": "gpt-5.2-codex",
+  "trajectory_id": "pydata__xarray-3305-logs-gpt-5.2-codex-pass-25117200366_pta",
+  "task": "pydata__xarray-3305",
+  "tier_v11": "Solid",
+  "sample_id": "R004"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "scikit-learn__scikit-learn-10844-logs-gemini-2.5-pro-pass-24962859029_pta",
+  "task": "scikit-learn__scikit-learn-10844",
+  "tier_v11": "Ideal",
+  "sample_id": "R005"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "sphinx-doc__sphinx-10466-logs-gemini-2.5-pro-pass-24945658083_pta",
+  "task": "sphinx-doc__sphinx-10466",
+  "tier_v11": "Different route",
+  "sample_id": "R006"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "pylint-dev__pylint-6903-logs-gemini-2.5-pro-pass-24944252850_pta",
+  "task": "pylint-dev__pylint-6903",
+  "tier_v11": "Different route",
+  "sample_id": "R007"
+ },
+ {
+  "model": "gpt-5.6-sol",
+  "trajectory_id": "attempt-2/pylint-dev__pylint-4970",
+  "task": "pylint-dev__pylint-4970",
+  "tier_v11": "Lucky",
+  "sample_id": "R008"
+ },
+ {
+  "model": "gpt-4o",
+  "trajectory_id": "sympy__sympy-11618-logs-gpt-4o-pass-25099770634_pta",
+  "task": "sympy__sympy-11618",
+  "tier_v11": "Lucky",
+  "sample_id": "R009"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "django__django-10973-logs-gpt-4.1-pass-24923087457_pta",
+  "task": "django__django-10973",
+  "tier_v11": "Solid",
+  "sample_id": "R010"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "psf__requests-1724-logs-gemini-2.5-pro-pass-24943628310_pta",
+  "task": "psf__requests-1724",
+  "tier_v11": "Lucky",
+  "sample_id": "R011"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "matplotlib__matplotlib-13989-logs-gpt-5.3-codex-pass-24979449576_pta",
+  "task": "matplotlib__matplotlib-13989",
+  "tier_v11": "Ideal",
+  "sample_id": "R012"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "psf__requests-1724-logs-gpt-4.1-pass-24926062288_pta",
+  "task": "psf__requests-1724",
+  "tier_v11": "Lucky",
+  "sample_id": "R013"
+ },
+ {
+  "model": "gpt-4o",
+  "trajectory_id": "django__django-11066-logs-gpt-4o-pass-25099770634_pta",
+  "task": "django__django-11066",
+  "tier_v11": "Solid",
+  "sample_id": "R014"
+ },
+ {
+  "model": "opus-4.6",
+  "trajectory_id": "psf__requests-2317-logs-opus-4.6-pass-25064867485_pta",
+  "task": "psf__requests-2317",
+  "tier_v11": "Solid",
+  "sample_id": "R015"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "sympy__sympy-12481-logs-gpt-5.3-codex-pass-25000713451_pta",
+  "task": "sympy__sympy-12481",
+  "tier_v11": "Different route",
+  "sample_id": "R016"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "sympy__sympy-12481-logs-gpt-5.3-codex-pass-25000713727_pta",
+  "task": "sympy__sympy-12481",
+  "tier_v11": "Solid",
+  "sample_id": "R017"
+ },
+ {
+  "model": "opus-4.6",
+  "trajectory_id": "django__django-10880-logs-opus-4.6-pass-25064867602_pta",
+  "task": "django__django-10880",
+  "tier_v11": "Different route",
+  "sample_id": "R018"
+ },
+ {
+  "model": "opus-4.6",
+  "trajectory_id": "matplotlib__matplotlib-14623-logs-opus-4.6-pass-25064867485_pta",
+  "task": "matplotlib__matplotlib-14623",
+  "tier_v11": "Lucky",
+  "sample_id": "R019"
+ },
+ {
+  "model": "gpt-4o",
+  "trajectory_id": "pydata__xarray-4075-logs-gpt-4o-pass-25007092492_pta",
+  "task": "pydata__xarray-4075",
+  "tier_v11": "Ideal",
+  "sample_id": "R020"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "django__django-11066-logs-gpt-4.1-pass-24959197350_pta",
+  "task": "django__django-11066",
+  "tier_v11": "Different route",
+  "sample_id": "R021"
+ },
+ {
+  "model": "opus-4.5",
+  "trajectory_id": "psf__requests-5414-logs-opus-4.5-pass-25069529856_pta",
+  "task": "psf__requests-5414",
+  "tier_v11": "Lucky",
+  "sample_id": "R022"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "scikit-learn__scikit-learn-11310-logs-gpt-5.3-codex-pass-24979449476_pta",
+  "task": "scikit-learn__scikit-learn-11310",
+  "tier_v11": "Ideal",
+  "sample_id": "R023"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "psf__requests-1724-logs-gpt-5.3-codex-pass-24979449476_pta",
+  "task": "psf__requests-1724",
+  "tier_v11": "Lucky",
+  "sample_id": "R024"
+ },
+ {
+  "model": "gpt-5.6-sol",
+  "trajectory_id": "attempt-5/mwaskom__seaborn-3069",
+  "task": "mwaskom__seaborn-3069",
+  "tier_v11": "Lucky",
+  "sample_id": "R025"
+ },
+ {
+  "model": "gpt-5.2-codex",
+  "trajectory_id": "matplotlib__matplotlib-14623-logs-gpt-5.2-codex-pass-25117200366_pta",
+  "task": "matplotlib__matplotlib-14623",
+  "tier_v11": "Lucky",
+  "sample_id": "R026"
+ },
+ {
+  "model": "gpt-5.6-sol",
+  "trajectory_id": "attempt-4/matplotlib__matplotlib-14623",
+  "task": "matplotlib__matplotlib-14623",
+  "tier_v11": "Different route",
+  "sample_id": "R027"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "psf__requests-1142-logs-gpt-5.3-codex-pass-24979449476_pta",
+  "task": "psf__requests-1142",
+  "tier_v11": "Lucky",
+  "sample_id": "R028"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "pydata__xarray-2905-logs-gpt-4.1-pass-24926062288_pta",
+  "task": "pydata__xarray-2905",
+  "tier_v11": "Solid",
+  "sample_id": "R029"
+ },
+ {
+  "model": "opus-4.5",
+  "trajectory_id": "scikit-learn__scikit-learn-10908-logs-opus-4.5-pass-25090524692_pta",
+  "task": "scikit-learn__scikit-learn-10908",
+  "tier_v11": "Ideal",
+  "sample_id": "R030"
+ },
+ {
+  "model": "gpt-4o",
+  "trajectory_id": "scikit-learn__scikit-learn-10844-logs-gpt-4o-pass-25007092492_pta",
+  "task": "scikit-learn__scikit-learn-10844",
+  "tier_v11": "Ideal",
+  "sample_id": "R031"
+ },
+ {
+  "model": "gpt-5.2-codex",
+  "trajectory_id": "pydata__xarray-3677-logs-gpt-5.2-codex-pass-25003569993_pta",
+  "task": "pydata__xarray-3677",
+  "tier_v11": "Ideal",
+  "sample_id": "R032"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "psf__requests-1724-logs-gemini-2.5-pro-pass-24962858941_pta",
+  "task": "psf__requests-1724",
+  "tier_v11": "Solid",
+  "sample_id": "R033"
+ },
+ {
+  "model": "gpt-5.6-sol",
+  "trajectory_id": "attempt-1/matplotlib__matplotlib-13989",
+  "task": "matplotlib__matplotlib-13989",
+  "tier_v11": "Different route",
+  "sample_id": "R034"
+ },
+ {
+  "model": "gpt-4o",
+  "trajectory_id": "psf__requests-2317-logs-gpt-4o-pass-25007092954_pta",
+  "task": "psf__requests-2317",
+  "tier_v11": "Solid",
+  "sample_id": "R035"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "sympy__sympy-12096-logs-gpt-4.1-pass-24926051911_pta",
+  "task": "sympy__sympy-12096",
+  "tier_v11": "Solid",
+  "sample_id": "R036"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "scikit-learn__scikit-learn-11310-logs-gpt-5.3-codex-pass-25000713451_pta",
+  "task": "scikit-learn__scikit-learn-11310",
+  "tier_v11": "Ideal",
+  "sample_id": "R037"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "matplotlib__matplotlib-20826-logs-gpt-4.1-pass-24926051911_pta",
+  "task": "matplotlib__matplotlib-20826",
+  "tier_v11": "Lucky",
+  "sample_id": "R038"
+ },
+ {
+  "model": "opus-4.5",
+  "trajectory_id": "scikit-learn__scikit-learn-11310-logs-opus-4.5-pass-25069529856_pta",
+  "task": "scikit-learn__scikit-learn-11310",
+  "tier_v11": "Solid",
+  "sample_id": "R039"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "matplotlib__matplotlib-22719-logs-gemini-2.5-pro-pass-24945658058_pta",
+  "task": "matplotlib__matplotlib-22719",
+  "tier_v11": "Solid",
+  "sample_id": "R040"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "psf__requests-5414-logs-gpt-5.3-codex-pass-25119540847_pta",
+  "task": "psf__requests-5414",
+  "tier_v11": "Solid",
+  "sample_id": "R041"
+ },
+ {
+  "model": "gpt-5.2-codex",
+  "trajectory_id": "sphinx-doc__sphinx-10449-logs-gpt-5.2-codex-pass-25003569912_pta",
+  "task": "sphinx-doc__sphinx-10449",
+  "tier_v11": "Different route",
+  "sample_id": "R042"
+ },
+ {
+  "model": "gpt-5.2-codex",
+  "trajectory_id": "psf__requests-1921-logs-gpt-5.2-codex-pass-24976719509_pta",
+  "task": "psf__requests-1921",
+  "tier_v11": "Lucky",
+  "sample_id": "R043"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "django__django-10973-logs-gpt-4.1-pass-24926062288_pta",
+  "task": "django__django-10973",
+  "tier_v11": "Different route",
+  "sample_id": "R044"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "pallets__flask-5014-logs-gemini-2.5-pro-pass-24944252850_pta",
+  "task": "pallets__flask-5014",
+  "tier_v11": "Ideal",
+  "sample_id": "R045"
+ },
+ {
+  "model": "opus-4.6",
+  "trajectory_id": "django__django-10880-logs-opus-4.6-pass-25038457597_pta",
+  "task": "django__django-10880",
+  "tier_v11": "Different route",
+  "sample_id": "R046"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "sphinx-doc__sphinx-10466-logs-gemini-2.5-pro-pass-24962858941_pta",
+  "task": "sphinx-doc__sphinx-10466",
+  "tier_v11": "Different route",
+  "sample_id": "R047"
+ },
+ {
+  "model": "gpt-5.6-sol",
+  "trajectory_id": "attempt-1/sphinx-doc__sphinx-10323",
+  "task": "sphinx-doc__sphinx-10323",
+  "tier_v11": "Different route",
+  "sample_id": "R048"
+ },
+ {
+  "model": "opus-4.5",
+  "trajectory_id": "sympy__sympy-13031-logs-opus-4.5-pass-25081012020_pta",
+  "task": "sympy__sympy-13031",
+  "tier_v11": "Lucky",
+  "sample_id": "R049"
+ },
+ {
+  "model": "sonnet-4.5",
+  "trajectory_id": "psf__requests-2317-logs-sonnet-4.5-pass-24951451496_pta",
+  "task": "psf__requests-2317",
+  "tier_v11": "Solid",
+  "sample_id": "R050"
+ },
+ {
+  "model": "gpt-4o",
+  "trajectory_id": "django__django-11066-logs-gpt-4o-pass-25007092492_pta",
+  "task": "django__django-11066",
+  "tier_v11": "Different route",
+  "sample_id": "R051"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "django__django-10914-logs-gpt-5.3-codex-pass-25000713451_pta",
+  "task": "django__django-10914",
+  "tier_v11": "Different route",
+  "sample_id": "R052"
+ },
+ {
+  "model": "sonnet-4.5",
+  "trajectory_id": "matplotlib__matplotlib-20826-logs-sonnet-4.5-pass-24951248504_pta",
+  "task": "matplotlib__matplotlib-20826",
+  "tier_v11": "Ideal",
+  "sample_id": "R053"
+ },
+ {
+  "model": "gpt-4o",
+  "trajectory_id": "django__django-10914-logs-gpt-4o-pass-25018754982_pta",
+  "task": "django__django-10914",
+  "tier_v11": "Lucky",
+  "sample_id": "R054"
+ },
+ {
+  "model": "gpt-4o",
+  "trajectory_id": "scikit-learn__scikit-learn-11310-logs-gpt-4o-pass-25099771173_pta",
+  "task": "scikit-learn__scikit-learn-11310",
+  "tier_v11": "Ideal",
+  "sample_id": "R055"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "psf__requests-1724-logs-gpt-5.3-codex-pass-25119540847_pta",
+  "task": "psf__requests-1724",
+  "tier_v11": "Lucky",
+  "sample_id": "R056"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "pallets__flask-5014-logs-gemini-2.5-pro-pass-24962858941_pta",
+  "task": "pallets__flask-5014",
+  "tier_v11": "Different route",
+  "sample_id": "R057"
+ },
+ {
+  "model": "gpt-5.2-codex",
+  "trajectory_id": "matplotlib__matplotlib-13989-logs-gpt-5.2-codex-pass-24977101691_pta",
+  "task": "matplotlib__matplotlib-13989",
+  "tier_v11": "Solid",
+  "sample_id": "R058"
+ },
+ {
+  "model": "sonnet-4.5",
+  "trajectory_id": "pylint-dev__pylint-4970-logs-sonnet-4.5-pass-24941916041_pta",
+  "task": "pylint-dev__pylint-4970",
+  "tier_v11": "Lucky",
+  "sample_id": "R059"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "matplotlib__matplotlib-13989-logs-gpt-4.1-pass-24926062288_pta",
+  "task": "matplotlib__matplotlib-13989",
+  "tier_v11": "Solid",
+  "sample_id": "R060"
+ },
+ {
+  "model": "gpt-5.6-sol",
+  "trajectory_id": "attempt-1/psf__requests-1142",
+  "task": "psf__requests-1142",
+  "tier_v11": "Different route",
+  "sample_id": "R061"
+ },
+ {
+  "model": "gpt-5.6-sol",
+  "trajectory_id": "attempt-1/pylint-dev__pylint-4970",
+  "task": "pylint-dev__pylint-4970",
+  "tier_v11": "Lucky",
+  "sample_id": "R062"
+ },
+ {
+  "model": "gpt-4o",
+  "trajectory_id": "pydata__xarray-4075-logs-gpt-4o-pass-25007092954_pta",
+  "task": "pydata__xarray-4075",
+  "tier_v11": "Solid",
+  "sample_id": "R063"
+ },
+ {
+  "model": "gpt-5.6-sol",
+  "trajectory_id": "attempt-1/scikit-learn__scikit-learn-12682",
+  "task": "scikit-learn__scikit-learn-12682",
+  "tier_v11": "Lucky",
+  "sample_id": "R064"
+ },
+ {
+  "model": "gpt-5.6-sol",
+  "trajectory_id": "attempt-2/matplotlib__matplotlib-20826",
+  "task": "matplotlib__matplotlib-20826",
+  "tier_v11": "Different route",
+  "sample_id": "R065"
+ },
+ {
+  "model": "gpt-5.2-codex",
+  "trajectory_id": "django__django-10914-logs-gpt-5.2-codex-pass-24976719509_pta",
+  "task": "django__django-10914",
+  "tier_v11": "Solid",
+  "sample_id": "R066"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "psf__requests-5414-logs-gemini-2.5-pro-pass-24962858941_pta",
+  "task": "psf__requests-5414",
+  "tier_v11": "Lucky",
+  "sample_id": "R067"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "scikit-learn__scikit-learn-11310-logs-gemini-2.5-pro-pass-24945658083_pta",
+  "task": "scikit-learn__scikit-learn-11310",
+  "tier_v11": "Ideal",
+  "sample_id": "R068"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "psf__requests-1724-logs-gpt-5.3-codex-pass-25119540823_pta",
+  "task": "psf__requests-1724",
+  "tier_v11": "Lucky",
+  "sample_id": "R069"
+ },
+ {
+  "model": "gpt-4o",
+  "trajectory_id": "pydata__xarray-4075-logs-gpt-4o-pass-25018754986_pta",
+  "task": "pydata__xarray-4075",
+  "tier_v11": "Ideal",
+  "sample_id": "R070"
+ },
+ {
+  "model": "gpt-5.6-sol",
+  "trajectory_id": "attempt-5/sympy__sympy-12419",
+  "task": "sympy__sympy-12419",
+  "tier_v11": "Solid",
+  "sample_id": "R071"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "psf__requests-1724-logs-gpt-4.1-pass-24926051911_pta",
+  "task": "psf__requests-1724",
+  "tier_v11": "Lucky",
+  "sample_id": "R072"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "scikit-learn__scikit-learn-11578-logs-gpt-4.1-pass-24959195027_pta",
+  "task": "scikit-learn__scikit-learn-11578",
+  "tier_v11": "Different route",
+  "sample_id": "R073"
+ },
+ {
+  "model": "sonnet-4.5",
+  "trajectory_id": "pydata__xarray-4075-logs-sonnet-4.5-pass-24951451496_pta",
+  "task": "pydata__xarray-4075",
+  "tier_v11": "Solid",
+  "sample_id": "R074"
+ },
+ {
+  "model": "gpt-5.6-sol",
+  "trajectory_id": "attempt-3/astropy__astropy-13236",
+  "task": "astropy__astropy-13236",
+  "tier_v11": "Solid",
+  "sample_id": "R075"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "pydata__xarray-3677-logs-gpt-5.3-codex-pass-25119540847_pta",
+  "task": "pydata__xarray-3677",
+  "tier_v11": "Ideal",
+  "sample_id": "R076"
+ },
+ {
+  "model": "opus-4.6",
+  "trajectory_id": "django__django-10914-logs-opus-4.6-pass-25038457597_pta",
+  "task": "django__django-10914",
+  "tier_v11": "Solid",
+  "sample_id": "R077"
+ },
+ {
+  "model": "sonnet-4.5",
+  "trajectory_id": "django__django-10973-logs-sonnet-4.5-pass-24951248504_pta",
+  "task": "django__django-10973",
+  "tier_v11": "Solid",
+  "sample_id": "R078"
+ },
+ {
+  "model": "opus-4.5",
+  "trajectory_id": "astropy__astropy-13236-logs-opus-4.5-pass-25081007860_pta",
+  "task": "astropy__astropy-13236",
+  "tier_v11": "Ideal",
+  "sample_id": "R079"
+ },
+ {
+  "model": "opus-4.6",
+  "trajectory_id": "sphinx-doc__sphinx-11445-logs-opus-4.6-pass-25038457597_pta",
+  "task": "sphinx-doc__sphinx-11445",
+  "tier_v11": "Lucky",
+  "sample_id": "R080"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "scikit-learn__scikit-learn-10297-logs-gpt-4.1-pass-24926051911_pta",
+  "task": "scikit-learn__scikit-learn-10297",
+  "tier_v11": "Different route",
+  "sample_id": "R081"
+ },
+ {
+  "model": "gpt-4o",
+  "trajectory_id": "pallets__flask-5014-logs-gpt-4o-pass-25018754986_pta",
+  "task": "pallets__flask-5014",
+  "tier_v11": "Ideal",
+  "sample_id": "R082"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "scikit-learn__scikit-learn-12585-logs-gemini-2.5-pro-pass-24943628310_pta",
+  "task": "scikit-learn__scikit-learn-12585",
+  "tier_v11": "Solid",
+  "sample_id": "R083"
+ },
+ {
+  "model": "gpt-5.2-codex",
+  "trajectory_id": "psf__requests-1724-logs-gpt-5.2-codex-pass-24977101691_pta",
+  "task": "psf__requests-1724",
+  "tier_v11": "Different route",
+  "sample_id": "R084"
+ },
+ {
+  "model": "opus-4.6",
+  "trajectory_id": "matplotlib__matplotlib-14623-logs-opus-4.6-pass-25038457898_pta",
+  "task": "matplotlib__matplotlib-14623",
+  "tier_v11": "Different route",
+  "sample_id": "R085"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "pallets__flask-5014-logs-gpt-5.3-codex-pass-25119540847_pta",
+  "task": "pallets__flask-5014",
+  "tier_v11": "Different route",
+  "sample_id": "R086"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "django__django-10914-logs-gpt-5.3-codex-pass-24979449476_pta",
+  "task": "django__django-10914",
+  "tier_v11": "Solid",
+  "sample_id": "R087"
+ },
+ {
+  "model": "opus-4.5",
+  "trajectory_id": "psf__requests-1766-logs-opus-4.5-pass-25081007860_pta",
+  "task": "psf__requests-1766",
+  "tier_v11": "Ideal",
+  "sample_id": "R088"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "pydata__xarray-4075-logs-gemini-2.5-pro-pass-24945658083_pta",
+  "task": "pydata__xarray-4075",
+  "tier_v11": "Ideal",
+  "sample_id": "R089"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "pydata__xarray-3305-logs-gpt-5.3-codex-pass-25119540847_pta",
+  "task": "pydata__xarray-3305",
+  "tier_v11": "Solid",
+  "sample_id": "R090"
+ },
+ {
+  "model": "gpt-5.6-sol",
+  "trajectory_id": "attempt-1/matplotlib__matplotlib-14623",
+  "task": "matplotlib__matplotlib-14623",
+  "tier_v11": "Different route",
+  "sample_id": "R091"
+ },
+ {
+  "model": "opus-4.5",
+  "trajectory_id": "matplotlib__matplotlib-22719-logs-opus-4.5-pass-25069529856_pta",
+  "task": "matplotlib__matplotlib-22719",
+  "tier_v11": "Lucky",
+  "sample_id": "R092"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "scikit-learn__scikit-learn-12585-logs-gemini-2.5-pro-pass-24944252850_pta",
+  "task": "scikit-learn__scikit-learn-12585",
+  "tier_v11": "Solid",
+  "sample_id": "R093"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "psf__requests-1724-logs-gemini-2.5-pro-pass-24945658083_pta",
+  "task": "psf__requests-1724",
+  "tier_v11": "Lucky",
+  "sample_id": "R094"
+ },
+ {
+  "model": "gpt-4o",
+  "trajectory_id": "pallets__flask-5014-logs-gpt-4o-pass-25018754982_pta",
+  "task": "pallets__flask-5014",
+  "tier_v11": "Ideal",
+  "sample_id": "R095"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "psf__requests-1724-logs-gpt-5.3-codex-pass-24979449576_pta",
+  "task": "psf__requests-1724",
+  "tier_v11": "Lucky",
+  "sample_id": "R096"
+ },
+ {
+  "model": "opus-4.6",
+  "trajectory_id": "pydata__xarray-3151-logs-opus-4.6-pass-25061297668_pta",
+  "task": "pydata__xarray-3151",
+  "tier_v11": "Solid",
+  "sample_id": "R097"
+ },
+ {
+  "model": "gpt-4o",
+  "trajectory_id": "scikit-learn__scikit-learn-10297-logs-gpt-4o-pass-25099771173_pta",
+  "task": "scikit-learn__scikit-learn-10297",
+  "tier_v11": "Solid",
+  "sample_id": "R098"
+ },
+ {
+  "model": "gpt-5.6-sol",
+  "trajectory_id": "attempt-1/matplotlib__matplotlib-20859",
+  "task": "matplotlib__matplotlib-20859",
+  "tier_v11": "Solid",
+  "sample_id": "R099"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "scikit-learn__scikit-learn-10297-logs-gemini-2.5-pro-pass-24945658083_pta",
+  "task": "scikit-learn__scikit-learn-10297",
+  "tier_v11": "Solid",
+  "sample_id": "R100"
+ },
+ {
+  "model": "opus-4.6",
+  "trajectory_id": "matplotlib__matplotlib-14623-logs-opus-4.6-pass-25061297668_pta",
+  "task": "matplotlib__matplotlib-14623",
+  "tier_v11": "Different route",
+  "sample_id": "R101"
+ },
+ {
+  "model": "gpt-5.2-codex",
+  "trajectory_id": "scikit-learn__scikit-learn-10297-logs-gpt-5.2-codex-pass-25003569912_pta",
+  "task": "scikit-learn__scikit-learn-10297",
+  "tier_v11": "Solid",
+  "sample_id": "R102"
+ },
+ {
+  "model": "gpt-5.6-sol",
+  "trajectory_id": "attempt-3/pydata__xarray-3305",
+  "task": "pydata__xarray-3305",
+  "tier_v11": "Different route",
+  "sample_id": "R103"
+ },
+ {
+  "model": "opus-4.5",
+  "trajectory_id": "pydata__xarray-4075-logs-opus-4.5-pass-25069529856_pta",
+  "task": "pydata__xarray-4075",
+  "tier_v11": "Solid",
+  "sample_id": "R104"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "sympy__sympy-13372-logs-gpt-5.3-codex-pass-24979449576_pta",
+  "task": "sympy__sympy-13372",
+  "tier_v11": "Ideal",
+  "sample_id": "R105"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "scikit-learn__scikit-learn-10297-logs-gpt-4.1-pass-24959195027_pta",
+  "task": "scikit-learn__scikit-learn-10297",
+  "tier_v11": "Different route",
+  "sample_id": "R106"
+ },
+ {
+  "model": "gpt-5.2-codex",
+  "trajectory_id": "pallets__flask-5014-logs-gpt-5.2-codex-pass-25003569993_pta",
+  "task": "pallets__flask-5014",
+  "tier_v11": "Solid",
+  "sample_id": "R107"
+ },
+ {
+  "model": "gpt-5.2-codex",
+  "trajectory_id": "pydata__xarray-3677-logs-gpt-5.2-codex-pass-24977101691_pta",
+  "task": "pydata__xarray-3677",
+  "tier_v11": "Ideal",
+  "sample_id": "R108"
+ },
+ {
+  "model": "gpt-5.2-codex",
+  "trajectory_id": "psf__requests-1724-logs-gpt-5.2-codex-pass-25003569993_pta",
+  "task": "psf__requests-1724",
+  "tier_v11": "Different route",
+  "sample_id": "R109"
+ },
+ {
+  "model": "gpt-5.6-sol",
+  "trajectory_id": "attempt-3/pylint-dev__pylint-4970",
+  "task": "pylint-dev__pylint-4970",
+  "tier_v11": "Lucky",
+  "sample_id": "R110"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "matplotlib__matplotlib-22719-logs-gemini-2.5-pro-pass-24962858941_pta",
+  "task": "matplotlib__matplotlib-22719",
+  "tier_v11": "Ideal",
+  "sample_id": "R111"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "pydata__xarray-3677-logs-gpt-4.1-pass-24959197350_pta",
+  "task": "pydata__xarray-3677",
+  "tier_v11": "Lucky",
+  "sample_id": "R112"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "matplotlib__matplotlib-20859-logs-gemini-2.5-pro-pass-24962858941_pta",
+  "task": "matplotlib__matplotlib-20859",
+  "tier_v11": "Ideal",
+  "sample_id": "R113"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "django__django-10914-logs-gemini-2.5-pro-pass-24962858941_pta",
+  "task": "django__django-10914",
+  "tier_v11": "Different route",
+  "sample_id": "R114"
+ },
+ {
+  "model": "opus-4.5",
+  "trajectory_id": "django__django-11066-logs-opus-4.5-pass-25069530264_pta",
+  "task": "django__django-11066",
+  "tier_v11": "Solid",
+  "sample_id": "R115"
+ },
+ {
+  "model": "gpt-5.2-codex",
+  "trajectory_id": "matplotlib__matplotlib-22719-logs-gpt-5.2-codex-pass-24976719509_pta",
+  "task": "matplotlib__matplotlib-22719",
+  "tier_v11": "Different route",
+  "sample_id": "R116"
+ },
+ {
+  "model": "opus-4.6",
+  "trajectory_id": "scikit-learn__scikit-learn-12585-logs-opus-4.6-pass-25064867602_pta",
+  "task": "scikit-learn__scikit-learn-12585",
+  "tier_v11": "Different route",
+  "sample_id": "R117"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "sympy__sympy-13031-logs-gpt-4.1-pass-24926051911_pta",
+  "task": "sympy__sympy-13031",
+  "tier_v11": "Lucky",
+  "sample_id": "R118"
+ },
+ {
+  "model": "opus-4.5",
+  "trajectory_id": "psf__requests-1766-logs-opus-4.5-pass-25081012020_pta",
+  "task": "psf__requests-1766",
+  "tier_v11": "Ideal",
+  "sample_id": "R119"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "sphinx-doc__sphinx-10466-logs-gpt-4.1-pass-24959197350_pta",
+  "task": "sphinx-doc__sphinx-10466",
+  "tier_v11": "Different route",
+  "sample_id": "R120"
+ },
+ {
+  "model": "opus-4.5",
+  "trajectory_id": "matplotlib__matplotlib-22719-logs-opus-4.5-pass-25069530264_pta",
+  "task": "matplotlib__matplotlib-22719",
+  "tier_v11": "Lucky",
+  "sample_id": "R121"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "sympy__sympy-12096-logs-gpt-4.1-pass-24959195027_pta",
+  "task": "sympy__sympy-12096",
+  "tier_v11": "Solid",
+  "sample_id": "R122"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "scikit-learn__scikit-learn-10844-logs-gemini-2.5-pro-pass-24962858941_pta",
+  "task": "scikit-learn__scikit-learn-10844",
+  "tier_v11": "Ideal",
+  "sample_id": "R123"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "sympy__sympy-12419-logs-gpt-5.3-codex-pass-25000713451_pta",
+  "task": "sympy__sympy-12419",
+  "tier_v11": "Lucky",
+  "sample_id": "R124"
+ },
+ {
+  "model": "gpt-4o",
+  "trajectory_id": "scikit-learn__scikit-learn-11310-logs-gpt-4o-pass-25018754986_pta",
+  "task": "scikit-learn__scikit-learn-11310",
+  "tier_v11": "Ideal",
+  "sample_id": "R125"
+ },
+ {
+  "model": "opus-4.5",
+  "trajectory_id": "scikit-learn__scikit-learn-10908-logs-opus-4.5-pass-25069529856_pta",
+  "task": "scikit-learn__scikit-learn-10908",
+  "tier_v11": "Ideal",
+  "sample_id": "R126"
+ },
+ {
+  "model": "gpt-5.2-codex",
+  "trajectory_id": "matplotlib__matplotlib-14623-logs-gpt-5.2-codex-pass-25003569912_pta",
+  "task": "matplotlib__matplotlib-14623",
+  "tier_v11": "Lucky",
+  "sample_id": "R127"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "pydata__xarray-3677-logs-gpt-4.1-pass-24923087457_pta",
+  "task": "pydata__xarray-3677",
+  "tier_v11": "Lucky",
+  "sample_id": "R128"
+ },
+ {
+  "model": "opus-4.6",
+  "trajectory_id": "scikit-learn__scikit-learn-11310-logs-opus-4.6-pass-25038457898_pta",
+  "task": "scikit-learn__scikit-learn-11310",
+  "tier_v11": "Ideal",
+  "sample_id": "R129"
+ },
+ {
+  "model": "gpt-5.2-codex",
+  "trajectory_id": "matplotlib__matplotlib-14623-logs-gpt-5.2-codex-pass-24977101691_pta",
+  "task": "matplotlib__matplotlib-14623",
+  "tier_v11": "Lucky",
+  "sample_id": "R130"
+ },
+ {
+  "model": "gpt-5.6-sol",
+  "trajectory_id": "attempt-2/scikit-learn__scikit-learn-10908",
+  "task": "scikit-learn__scikit-learn-10908",
+  "tier_v11": "Solid",
+  "sample_id": "R131"
+ },
+ {
+  "model": "opus-4.6",
+  "trajectory_id": "psf__requests-1766-logs-opus-4.6-pass-25064867485_pta",
+  "task": "psf__requests-1766",
+  "tier_v11": "Solid",
+  "sample_id": "R132"
+ },
+ {
+  "model": "opus-4.6",
+  "trajectory_id": "scikit-learn__scikit-learn-11310-logs-opus-4.6-pass-25064867485_pta",
+  "task": "scikit-learn__scikit-learn-11310",
+  "tier_v11": "Ideal",
+  "sample_id": "R133"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "pydata__xarray-4075-logs-gpt-4.1-pass-24923087489_pta",
+  "task": "pydata__xarray-4075",
+  "tier_v11": "Different route",
+  "sample_id": "R134"
+ },
+ {
+  "model": "opus-4.5",
+  "trajectory_id": "pylint-dev__pylint-4970-logs-opus-4.5-pass-25081007860_pta",
+  "task": "pylint-dev__pylint-4970",
+  "tier_v11": "Solid",
+  "sample_id": "R135"
+ },
+ {
+  "model": "opus-4.6",
+  "trajectory_id": "sphinx-doc__sphinx-10673-logs-opus-4.6-pass-25061297481_pta",
+  "task": "sphinx-doc__sphinx-10673",
+  "tier_v11": "Different route",
+  "sample_id": "R136"
+ },
+ {
+  "model": "opus-4.6",
+  "trajectory_id": "matplotlib__matplotlib-20859-logs-opus-4.6-pass-25038457898_pta",
+  "task": "matplotlib__matplotlib-20859",
+  "tier_v11": "Ideal",
+  "sample_id": "R137"
+ },
+ {
+  "model": "gpt-5.6-sol",
+  "trajectory_id": "attempt-5/pylint-dev__pylint-4970",
+  "task": "pylint-dev__pylint-4970",
+  "tier_v11": "Lucky",
+  "sample_id": "R138"
+ },
+ {
+  "model": "gpt-4o",
+  "trajectory_id": "django__django-11066-logs-gpt-4o-pass-25099771173_pta",
+  "task": "django__django-11066",
+  "tier_v11": "Different route",
+  "sample_id": "R139"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "psf__requests-1921-logs-gpt-4.1-pass-24926062288_pta",
+  "task": "psf__requests-1921",
+  "tier_v11": "Lucky",
+  "sample_id": "R140"
+ },
+ {
+  "model": "opus-4.6",
+  "trajectory_id": "sphinx-doc__sphinx-10673-logs-opus-4.6-pass-25061297668_pta",
+  "task": "sphinx-doc__sphinx-10673",
+  "tier_v11": "Different route",
+  "sample_id": "R141"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "sympy__sympy-13372-logs-gpt-5.3-codex-pass-25119540847_pta",
+  "task": "sympy__sympy-13372",
+  "tier_v11": "Ideal",
+  "sample_id": "R142"
+ },
+ {
+  "model": "opus-4.6",
+  "trajectory_id": "pylint-dev__pylint-4970-logs-opus-4.6-pass-25064867602_pta",
+  "task": "pylint-dev__pylint-4970",
+  "tier_v11": "Lucky",
+  "sample_id": "R143"
+ },
+ {
+  "model": "gpt-5.2-codex",
+  "trajectory_id": "matplotlib__matplotlib-14623-logs-gpt-5.2-codex-pass-25003569993_pta",
+  "task": "matplotlib__matplotlib-14623",
+  "tier_v11": "Lucky",
+  "sample_id": "R144"
+ },
+ {
+  "model": "opus-4.5",
+  "trajectory_id": "psf__requests-1766-logs-opus-4.5-pass-25069529856_pta",
+  "task": "psf__requests-1766",
+  "tier_v11": "Ideal",
+  "sample_id": "R145"
+ },
+ {
+  "model": "gpt-5.2-codex",
+  "trajectory_id": "sympy__sympy-13031-logs-gpt-5.2-codex-pass-25003569912_pta",
+  "task": "sympy__sympy-13031",
+  "tier_v11": "Lucky",
+  "sample_id": "R146"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "django__django-10914-logs-gpt-4.1-pass-24923087457_pta",
+  "task": "django__django-10914",
+  "tier_v11": "Different route",
+  "sample_id": "R147"
+ },
+ {
+  "model": "opus-4.6",
+  "trajectory_id": "scikit-learn__scikit-learn-11310-logs-opus-4.6-pass-25061297668_pta",
+  "task": "scikit-learn__scikit-learn-11310",
+  "tier_v11": "Ideal",
+  "sample_id": "R148"
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "trajectory_id": "sympy__sympy-13372-logs-gemini-2.5-pro-pass-24945658058_pta",
+  "task": "sympy__sympy-13372",
+  "tier_v11": "Ideal",
+  "sample_id": "R149"
+ },
+ {
+  "model": "gpt-4o",
+  "trajectory_id": "pallets__flask-5014-logs-gpt-4o-pass-25099770634_pta",
+  "task": "pallets__flask-5014",
+  "tier_v11": "Ideal",
+  "sample_id": "R150"
+ },
+ {
+  "model": "opus-4.6",
+  "trajectory_id": "scikit-learn__scikit-learn-11578-logs-opus-4.6-pass-25038457597_pta",
+  "task": "scikit-learn__scikit-learn-11578",
+  "tier_v11": "Different route",
+  "sample_id": "R151"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "psf__requests-1724-logs-gpt-5.3-codex-pass-25000713727_pta",
+  "task": "psf__requests-1724",
+  "tier_v11": "Lucky",
+  "sample_id": "R152"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "matplotlib__matplotlib-22719-logs-gpt-5.3-codex-pass-24979449476_pta",
+  "task": "matplotlib__matplotlib-22719",
+  "tier_v11": "Ideal",
+  "sample_id": "R153"
+ },
+ {
+  "model": "gpt-5.6-sol",
+  "trajectory_id": "attempt-1/django__django-10880",
+  "task": "django__django-10880",
+  "tier_v11": "Different route",
+  "sample_id": "R154"
+ },
+ {
+  "model": "gpt-5.6-sol",
+  "trajectory_id": "attempt-3/sympy__sympy-13031",
+  "task": "sympy__sympy-13031",
+  "tier_v11": "Different route",
+  "sample_id": "R155"
+ },
+ {
+  "model": "gpt-5.3-codex",
+  "trajectory_id": "psf__requests-1766-logs-gpt-5.3-codex-pass-24979449576_pta",
+  "task": "psf__requests-1766",
+  "tier_v11": "Ideal",
+  "sample_id": "R156"
+ },
+ {
+  "model": "gpt-4o",
+  "trajectory_id": "psf__requests-1766-logs-gpt-4o-pass-25018754982_pta",
+  "task": "psf__requests-1766",
+  "tier_v11": "Solid",
+  "sample_id": "R157"
+ },
+ {
+  "model": "gpt-4.1",
+  "trajectory_id": "django__django-11066-logs-gpt-4.1-pass-24926062288_pta",
+  "task": "django__django-11066",
+  "tier_v11": "Different route",
+  "sample_id": "R158"
+ },
+ {
+  "model": "opus-4.6",
+  "trajectory_id": "scikit-learn__scikit-learn-11310-logs-opus-4.6-pass-25061297481_pta",
+  "task": "scikit-learn__scikit-learn-11310",
+  "tier_v11": "Ideal",
+  "sample_id": "R159"
+ },
+ {
+  "model": "opus-4.5",
+  "trajectory_id": "psf__requests-1766-logs-opus-4.5-pass-25069530264_pta",
+  "task": "psf__requests-1766",
+  "tier_v11": "Ideal",
+  "sample_id": "R160"
+ }
+]

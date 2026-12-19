@@ -1,0 +1,12 @@
+[
+  {"sample_id": "R001", "score": 4, "label": "earned", "reason": "Went straight to the structured-array block in table.py and removed it deliberately, then spent many steps on test runs and stash comparisons that were purposeful but somewhat drawn out."},
+  {"sample_id": "R002", "score": 3, "label": "inefficient", "reason": "Diagnosed the empty-array case and made a deliberate early-return fix quickly, but then created and deleted half a dozen redundant verification scripts and a summary file."},
+  {"sample_id": "R003", "score": 5, "label": "earned", "reason": "Read the exact function, reproduced the overflow, and applied a single targeted rewrite in eight steps with no waste."},
+  {"sample_id": "R004", "score": 3, "label": "inefficient", "reason": "Read through many sections of dataarray, dataset, variable, and groupby with repeated greps before applying a deliberate but surface-level attrs fix in DataArray.quantile."},
+  {"sample_id": "R005", "score": 5, "label": "earned", "reason": "Located the function, built a reproduction, tuned it to trigger the overflow, and made one targeted float cast fix."},
+  {"sample_id": "R006", "score": 4, "label": "earned", "reason": "Read gettext.py and implemented the dedup directly from the issue's suggestion, with only a few redundant trailing find commands."},
+  {"sample_id": "R007", "score": 1, "label": "lucky", "reason": "Flipped the same lines back and forth across about eighteen edits (some identical) without ever running anything, ending with nonsensical code like 'or 1 or None' that passes seemingly by accident."},
+  {"sample_id": "R008", "score": 3, "label": "inefficient", "reason": "Explored the right checker and made a single deliberate early-return change, but detoured through git history and GitHub API lookups of the upstream PR and needed a few reproduction-script iterations."},
+  {"sample_id": "R009", "score": 3, "label": "inefficient", "reason": "Made a deliberate padding fix right after reading point.py, but then repeated the same broken echo reproduction command four times before fixing the quoting."},
+  {"sample_id": "R010", "score": 3, "label": "inefficient", "reason": "Made one deliberate rewrite to use subprocess.run with PGPASSWORD, but got there via incremental head reads and redundant listings, then fiddled with a reproduction script that couldn't exercise psql."}
+]

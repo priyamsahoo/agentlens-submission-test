@@ -1,0 +1,6 @@
+{
+ "task": "sphinx-doc__sphinx-10323",
+ "path": "tests/test_agentlens_diff.py",
+ "command": "tox --current-env -epy39 -v -- tests/test_agentlens_diff.py",
+ "chars": 6568
+}

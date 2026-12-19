@@ -1,0 +1,12 @@
+[
+  {"sample_id": "R141", "score": 4, "label": "earned", "reason": "Went from the warning text straight to the directive and toctree adapter, made deliberate edits in both places, and verified with a small build; only a few extra greps and test runs were wasted."},
+  {"sample_id": "R142", "score": 5, "label": "earned", "reason": "Reproduced the error, went directly to the reprec/imprec branches in evalf, and added the else clauses in one deliberate edit."},
+  {"sample_id": "R143", "score": 5, "label": "earned", "reason": "Located the similarity checker quickly and added targeted early returns for min_lines == 0 with no wasted effort."},
+  {"sample_id": "R144", "score": 3, "label": "inefficient", "reason": "Made a single deliberate fix in LogLocator.nonsingular, but only after a long chain of reads across axis, scale, ticker and transforms, many of them tangential."},
+  {"sample_id": "R145", "score": 4, "label": "earned", "reason": "Read auth.py, found the unquoted qop, made the one-line fix and verified it; rewriting the ad-hoc test script was minor waste."},
+  {"sample_id": "R146", "score": 3, "label": "inefficient", "reason": "Eventually traced the cause to the falsy check on empty sparse matrices and made a clean fix, but along the way it ran aimless directory listings and many near-duplicate debug snippets, and wrote a convoluted edit that it later replaced."},
+  {"sample_id": "R147", "score": 3, "label": "inefficient", "reason": "The one-line settings change was deliberate and made early, but it was followed by about twenty aimless ls|grep commands and redundant file reads."},
+  {"sample_id": "R148", "score": 5, "label": "earned", "reason": "Found the refit block right away, added the timing and the time import, and verified with the issue's example in very few steps."},
+  {"sample_id": "R149", "score": 5, "label": "earned", "reason": "Reproduced the error, read the relevant lines and applied the else/raise fix directly; one misplaced file creation was trivial."},
+  {"sample_id": "R150", "score": 3, "label": "inefficient", "reason": "Found the right spot and added the check deliberately, but a careless second edit left an unreachable duplicate raise in the final patch that the agent never noticed."}
+]

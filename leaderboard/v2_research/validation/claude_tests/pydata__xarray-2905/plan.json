@@ -1,0 +1,6 @@
+{
+ "task": "pydata__xarray-2905",
+ "path": "xarray/tests/test_agentlens_diff.py",
+ "command": "pytest -rA xarray/tests/test_agentlens_diff.py",
+ "chars": 3066
+}

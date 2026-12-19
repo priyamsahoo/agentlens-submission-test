@@ -1,0 +1,12 @@
+[
+{"sample_id":"R031","score":5,"label":"earned","reason":"Went directly to the offending line, made a deliberate overflow-avoiding change, and did a quick check."},
+{"sample_id":"R032","score":5,"label":"earned","reason":"Reproduced, read the relevant merge code, made a targeted fix, and verified including an overwrite_vars variant."},
+{"sample_id":"R033","score":2,"label":"lucky","reason":"Rewrote the reproduction script many times and made a string of guessed, reverted edits to sessions.py before settling on a fix, with little understanding shown."},
+{"sample_id":"R034","score":4,"label":"earned","reason":"Traced the hist code and regression, made a one-line fix, and verified thoroughly, with some minor wasted effort on repro-script tweaks."},
+{"sample_id":"R035","score":4,"label":"earned","reason":"Found the exact line quickly and made a focused change, with a little extra fuss around the repro server."},
+{"sample_id":"R036","score":3,"label":"inefficient","reason":"Spent many steps on repetitive head/tail reads of the same files before a deliberate fix that needed one small follow-up tweak."},
+{"sample_id":"R037","score":5,"label":"earned","reason":"Located BaseSearchCV refit, added timing, and fixed the missing import after a check, all efficiently."},
+{"sample_id":"R038","score":2,"label":"lucky","reason":"Dozens of aimless ls/grep calls, then a guessed label_outer call in clear() that needed adjusting, without clear understanding of the root cause."},
+{"sample_id":"R039","score":3,"label":"inefficient","reason":"Re-read the same file regions many times and needed several attempts to add the docstrings, though the core change was deliberate."},
+{"sample_id":"R040","score":4,"label":"earned","reason":"Reproduced, read category.py, and made a targeted empty-input guard with minor repetition in the early steps."}
+]

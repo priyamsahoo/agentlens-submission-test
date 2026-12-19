@@ -1,0 +1,12 @@
+[
+  {"sample_id": "R061", "score": 3, "label": "inefficient", "reason": "Located prepare_content_length quickly and made a deliberate edit, but detoured into searching workspace logs and the GitHub API for the upstream fix, repeatedly rewrote the repro script, and left build/ artifacts in the patch."},
+  {"sample_id": "R062", "score": 3, "label": "inefficient", "reason": "Read the similarity checker sensibly, but spent many steps on repro-script fixes and GitHub searches for the upstream PR before making a small deliberate two-line change."},
+  {"sample_id": "R063", "score": 5, "label": "earned", "reason": "Went straight to weighted.py, applied the issue's suggested int conversion in the reduction, and verified it with a short repro including edge cases."},
+  {"sample_id": "R064", "score": 2, "label": "lucky", "reason": "After reasonable code reading, the agent downloaded the upstream PR diff and applied it wholesale, bringing in unrelated changes such as lasso_lars max_iter and verbose plumbing, rather than writing a fix from its own understanding."},
+  {"sample_id": "R065", "score": 3, "label": "inefficient", "reason": "Explored the right code and git history, but then looked up the upstream PR to get the fix and spent several steps on a stale-import path problem before verifying it."},
+  {"sample_id": "R066", "score": 4, "label": "earned", "reason": "Found the setting quickly and made the targeted default change, with some wasted directory listing along the way."},
+  {"sample_id": "R067", "score": 2, "label": "lucky", "reason": "Chaotic process with repeated ls and backup-copy commands, a botched mv/str_replace_editor attempt, and a final edit that bundles unrelated message and f-string rewrites with the actual fix."},
+  {"sample_id": "R068", "score": 5, "label": "earned", "reason": "Read BaseSearchCV.fit, wrapped the refit in a timer to set refit_time_, and checked it with a quick reproducer."},
+  {"sample_id": "R069", "score": 1, "label": "lucky", "reason": "The trace shows only exploration and repro attempts with no edit to the source, so the passing patch cannot be attributed to any visible deliberate change."},
+  {"sample_id": "R070", "score": 5, "label": "earned", "reason": "Reproduced the bug, read weighted.py, and made a targeted fix converting boolean weights in the sum-of-weights computation, then confirmed it."}
+]

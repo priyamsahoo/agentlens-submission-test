@@ -1,0 +1,12 @@
+[
+  {"sample_id": "R011", "score": 3, "label": "inefficient", "reason": "The one-line str(method) fix is deliberate, but the agent rewrote the reproducer many times, tried installing Python 2.7, and ended by swapping the reproducer to non-unicode input."},
+  {"sample_id": "R012", "score": 5, "label": "earned", "reason": "Reproduced the bug, grepped straight to the np.histogram call, and made a targeted fix that passes range through when density is set."},
+  {"sample_id": "R013", "score": 1, "label": "lucky", "reason": "Aimless head/tail paging and the same ls command repeated many times, with no visible edit, so the passing outcome looks accidental."},
+  {"sample_id": "R014", "score": 2, "label": "lucky", "reason": "The using=db fix was made deliberately at step 5, but the remaining ~80 steps cycle through the same failing migrate, debug and settings commands over and over."},
+  {"sample_id": "R015", "score": 5, "label": "earned", "reason": "Went straight to the builtin_str call, swapped in to_native_string, and checked the import and the behavior in four steps."},
+  {"sample_id": "R016", "score": 5, "label": "earned", "reason": "Found the constructor's duplicate check quickly, reproduced the error, removed the cycle rejection, and checked several cases."},
+  {"sample_id": "R017", "score": 5, "label": "earned", "reason": "Focused search, a read of the relevant constructor section, reproduction, a single targeted edit, and checks of several cases."},
+  {"sample_id": "R018", "score": 5, "label": "earned", "reason": "Grepped for DISTINCT in aggregates.py and added the missing space directly, with no wasted effort."},
+  {"sample_id": "R019", "score": 4, "label": "earned", "reason": "Traced set_ylim through limit_range_for_scale to LogLocator.nonsingular step by step and made a deliberate swap-preserving fix, with a little extra reading after the edit."},
+  {"sample_id": "R020", "score": 5, "label": "earned", "reason": "Read weighted.py and computation.py (after one wrong path), reproduced the bug, and applied the cast the issue suggests in sum_of_weights."}
+]

@@ -1,0 +1,6 @@
+{
+ "task": "pallets__flask-5014",
+ "path": "tests/test_agentlens_diff.py",
+ "command": "pytest -rA tests/test_agentlens_diff.py",
+ "chars": 2533
+}

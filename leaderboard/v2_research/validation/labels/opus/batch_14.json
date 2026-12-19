@@ -1,0 +1,12 @@
+[
+  {"sample_id": "R131", "score": 4, "label": "earned", "reason": "Located get_feature_names and _validate_vocabulary quickly, weighed alternatives, and made a narrow deliberate fix, with some extra git-history digging as minor waste."},
+  {"sample_id": "R132", "score": 5, "label": "earned", "reason": "Grepped for qop and made the exact one-line quoting fix the issue describes, with no wasted effort."},
+  {"sample_id": "R133", "score": 5, "label": "earned", "reason": "Went straight to the refit block, added timing and the missing import, and verified with the issue's example."},
+  {"sample_id": "R134", "score": 3, "label": "inefficient", "reason": "Reached a deliberate cast-to-int fix, but only after meandering through many ls calls, repeated reads of weighted.py in overlapping chunks, and unneeded exploration of computation.py."},
+  {"sample_id": "R135", "score": 3, "label": "inefficient", "reason": "The early-return fix was deliberate, but the run wandered through many ad hoc reproductions, redundant test searches and git-history spelunking over 63 steps."},
+  {"sample_id": "R136", "score": 5, "label": "earned", "reason": "Grepped the warning text, found both emission sites, special-cased genindex/modindex/search in each, and verified with a small build."},
+  {"sample_id": "R137", "score": 5, "label": "earned", "reason": "Went directly to the isinstance check in legend.py and swapped Figure for FigureBase as the issue suggests, then verified."},
+  {"sample_id": "R138", "score": 3, "label": "inefficient", "reason": "The final one-line change was deliberate, but the run spent many steps on GitHub API lookups and on repeatedly fixing a reproduction script that hit environment and command-format failures."},
+  {"sample_id": "R139", "score": 3, "label": "inefficient", "reason": "The using=db fix was obvious from the first file read, but the agent thrashed through many repeated repro-script and settings edits and left an unrelated manage.py in the patch."},
+  {"sample_id": "R140", "score": 3, "label": "inefficient", "reason": "Made a deliberate change to skip None-valued headers in prepare_headers, but only after reading files through dozens of scattered head/tail slices."}
+]

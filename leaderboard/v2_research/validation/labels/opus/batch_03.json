@@ -1,0 +1,12 @@
+[
+  {"sample_id": "R021", "score": 3, "label": "inefficient", "reason": "Found and made the correct one-line fix by step 8, then spent about 30 steps repeating near-identical ls/grep commands looking for how to run tests."},
+  {"sample_id": "R022", "score": 4, "label": "earned", "reason": "Reproduced the error, traced it to the exception handling in adapters.py, checked the exception hierarchy, and made one targeted edit, with only some redundant pytest runs."},
+  {"sample_id": "R023", "score": 5, "label": "earned", "reason": "Went straight to BaseSearchCV's refit block and added timing around the fit in two deliberate edits, with almost no wasted effort."},
+  {"sample_id": "R024", "score": 4, "label": "earned", "reason": "Short, targeted run that grepped directly for method.upper() and read the relevant models/sessions code; the edit itself is not recorded, but nothing in the process suggests guessing."},
+  {"sample_id": "R025", "score": 3, "label": "inefficient", "reason": "Explored the right plot/scale code, but then dug through git history and fetched the upstream issue and merged PR from GitHub before implementing, so the change rests more on the reference fix than on its own analysis."},
+  {"sample_id": "R026", "score": 3, "label": "inefficient", "reason": "Fumbled the first searches (rg missing, grep without -E several times), re-read the same line ranges, and needed a second edit in ticker.py after the first scale.py change was not enough, though both edits were reasoned."},
+  {"sample_id": "R027", "score": 3, "label": "inefficient", "reason": "After broad reasonable exploration it fetched the upstream PR and applied its approach across three files, then spent several cycles fixing import-path problems in its repro script."},
+  {"sample_id": "R028", "score": 5, "label": "earned", "reason": "Located prepare_content_length quickly, reproduced the header behavior, rewrote it in one deliberate edit, and checked it across several methods."},
+  {"sample_id": "R029", "score": 3, "label": "inefficient", "reason": "Meandered with repeated head/awk reads of the same file and irrelevant ls greps before making a single deliberate edit to as_compatible_data."},
+  {"sample_id": "R030", "score": 5, "label": "earned", "reason": "Read the relevant methods, saw that transform validates the vocabulary but get_feature_names does not, reproduced the bug, and made one targeted fix confirmed by tests."}
+]

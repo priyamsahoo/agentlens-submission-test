@@ -1,0 +1,12 @@
+[
+  {"sample_id": "R091", "score": 5, "label": "earned", "reason": "Traced the regression to the commit that added nonsingular to set_*lim, identified LogLocator.nonsingular sorting the bounds, and made a minimal order-preserving fix; the only waste was one rejected multi-command call and one repro run against the wrong import path."},
+  {"sample_id": "R092", "score": 4, "label": "earned", "reason": "Went straight to units/category conversion code and made a targeted fix, then refined it deliberately after a test exposed the empty datetime array case, confirming the cause with git stash."},
+  {"sample_id": "R093", "score": 4, "label": "earned", "reason": "Short, direct run that reproduced the error, read the clone function and applied the change the issue suggested, with only a duplicated file creation as waste."},
+  {"sample_id": "R094", "score": 1, "label": "lucky", "reason": "The agent never edited library source, only wandered through directory listings and created scratch test scripts repeatedly, so the passing result looks accidental."},
+  {"sample_id": "R095", "score": 4, "label": "earned", "reason": "Found the Blueprint constructor and added the empty-name check deliberately, though it re-read the same file in chunks after already reading it whole."},
+  {"sample_id": "R096", "score": 4, "label": "earned", "reason": "After some environment discovery it located the method.upper() call in sessions.py and made a deliberate str() coercion fix, with slightly overlapping grep/sed steps."},
+  {"sample_id": "R097", "score": 5, "label": "earned", "reason": "Went directly to the monotonicity check in combine.py, restricted it to concat_dims, and verified with the issue example in five steps."},
+  {"sample_id": "R098", "score": 4, "label": "earned", "reason": "Located RidgeClassifierCV.__init__, added and forwarded store_cv_values deliberately, and adjusted the repro to use classification labels after reasoning about the failure."},
+  {"sample_id": "R099", "score": 4, "label": "earned", "reason": "Methodically found the Figure isinstance check in Legend and changed it to FigureBase, then verified with repro and tests; minor waste from a rejected command, file-identity checks and a site-packages probe."},
+  {"sample_id": "R100", "score": 2, "label": "lucky", "reason": "Thrashed through about twenty near-identical replace attempts that kept reshuffling the constructor signature, then changed unrelated raise-to-warn behavior in _BaseRidgeCV.fit just to make its repro pass."}
+]

@@ -1,0 +1,12 @@
+[
+{"sample_id":"R151","score":5,"label":"earned","reason":"Grepped the exact line, applied the one-line fix from the issue, and verified with a quick run."},
+{"sample_id":"R152","score":3,"label":"inefficient","reason":"Spent several steps locating the workspace and re-grepping method.upper before a repro, with no visible edit, so the process is hard to credit as directed."},
+{"sample_id":"R153","score":4,"label":"earned","reason":"Reproduced, inspected the converter source (one duplicated command), made a targeted size guard, and verified."},
+{"sample_id":"R154","score":3,"label":"inefficient","reason":"The fix was a one-character change located correctly, but there was a lot of unneeded doc reading, environment path debugging, and broad test runs around it."},
+{"sample_id":"R155","score":4,"label":"earned","reason":"Traced the regression through git history to the sparse join methods, reproduced, fixed deliberately, and verified, with some excess history digging and one failed multi-command call."},
+{"sample_id":"R156","score":5,"label":"earned","reason":"Grepped for qop, read the code, reproduced, and made the exact one-line quoting change."},
+{"sample_id":"R157","score":4,"label":"earned","reason":"Read the file and made the correct edit directly, then spent a few extra steps on a mock server for verification."},
+{"sample_id":"R158","score":2,"label":"lucky","reason":"The correct fix was made in the first few steps, but the agent then wasted about 90 steps repeating near-identical ls/grep commands in a loop."},
+{"sample_id":"R159","score":5,"label":"earned","reason":"Located the refit code, added timing, noticed and fixed the missing time import, and verified."},
+{"sample_id":"R160","score":4,"label":"earned","reason":"Read the auth code, reproduced, applied the one-line fix, and ran tests, with minor extra test-file exploration."}
+]

@@ -1,0 +1,6 @@
+{
+ "task": "scikit-learn__scikit-learn-12682",
+ "path": "sklearn/decomposition/tests/test_agentlens_diff.py",
+ "command": "pytest -rA sklearn/decomposition/tests/test_agentlens_diff.py",
+ "chars": 7131
+}

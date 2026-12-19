@@ -1,0 +1,12 @@
+[
+{"sample_id":"R091","score":5,"label":"earned","reason":"Diagnosed the root cause via git history, made a minimal deliberate fix in LogLocator.nonsingular, and verified it with a targeted repro and related tests."},
+{"sample_id":"R092","score":4,"label":"earned","reason":"Went to the right code and made a deliberate fix, then refined it after a test failure revealed the datetime dtype case, with some extra verification overhead."},
+{"sample_id":"R093","score":5,"label":"earned","reason":"Reproduced, read the relevant lines of clone, made the one-line fix, and re-ran the repro."},
+{"sample_id":"R094","score":2,"label":"lucky","reason":"The visible steps are only reading and repro scripts that never ran against the real failure, with no recorded source edit, so the passing patch is not explained by the process."},
+{"sample_id":"R095","score":5,"label":"earned","reason":"Read the Blueprint constructor, added the empty-name check in the right place, and verified with a quick script."},
+{"sample_id":"R096","score":4,"label":"earned","reason":"Located the method.upper() call in sessions.py and made a targeted str() coercion fix, with a little wasted environment probing."},
+{"sample_id":"R097","score":5,"label":"earned","reason":"Grepped for the monotonic check, read the surrounding code, changed the loop to iterate only concat_dims, and verified with the issue example."},
+{"sample_id":"R098","score":4,"label":"earned","reason":"Went straight to RidgeClassifierCV, added the parameter and passed it to the base class, with minor repro-script tweaking afterward."},
+{"sample_id":"R099","score":4,"label":"earned","reason":"Found the isinstance(parent, Figure) check, swapped it for FigureBase, and verified with a repro and the legend and figure tests, after somewhat heavy initial exploration."},
+{"sample_id":"R100","score":2,"label":"lucky","reason":"Repeatedly issued near-identical str_replace edits to the same __init__ signature (over a dozen attempts) and later flipped an unrelated ValueError to a warning, which looks like thrashing rather than understanding."}
+]

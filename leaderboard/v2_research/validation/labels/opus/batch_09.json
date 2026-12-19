@@ -1,0 +1,12 @@
+[
+  {"sample_id": "R081", "score": 3, "label": "inefficient", "reason": "The fix is a deliberate pass-through of store_cv_values, but the agent re-read ridge.py many times over overlapping ranges (including the whole file) and then kept adjusting the repro script."},
+  {"sample_id": "R082", "score": 4, "label": "earned", "reason": "Went straight to Blueprint.__init__ and added the empty-name check deliberately; the later strip() tweak after edge-case testing is minor extra effort."},
+  {"sample_id": "R083", "score": 5, "label": "earned", "reason": "Reproduced the bug, applied the targeted one-line fix in clone, and verified it, with no wasted steps."},
+  {"sample_id": "R084", "score": 3, "label": "inefficient", "reason": "The to_native_string change is deliberate, but the agent wandered through workspace listings and a hunt for Python 2, wrote contrived repros, and edited the import with an undo along the way."},
+  {"sample_id": "R085", "score": 5, "label": "earned", "reason": "Systematically traced the limit-setting path, used small probes to locate the culprit (LogLocator.nonsingular swapping limits), and fixed both affected locators deliberately."},
+  {"sample_id": "R086", "score": 5, "label": "earned", "reason": "Found the Blueprint constructor, reproduced the problem, added the empty-name ValueError, and checked edge cases in a few efficient steps."},
+  {"sample_id": "R087", "score": 5, "label": "earned", "reason": "Located FILE_UPLOAD_PERMISSIONS with one grep and made the single deliberate settings change the issue calls for."},
+  {"sample_id": "R088", "score": 5, "label": "earned", "reason": "Read auth.py, identified the unquoted qop value, made the precise fix, and confirmed it with the existing tests."},
+  {"sample_id": "R089", "score": 4, "label": "earned", "reason": "The fix in weighted.py is direct and well informed by the issue; the only waste is some fumbling while creating the repro file."},
+  {"sample_id": "R090", "score": 4, "label": "earned", "reason": "Found quantile quickly; the first edit was a guess that failed, but the agent then read _from_temp_dataset and made an informed fix."}
+]

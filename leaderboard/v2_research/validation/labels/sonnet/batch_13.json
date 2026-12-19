@@ -1,0 +1,12 @@
+[
+{"sample_id":"R121","score":3,"label":"inefficient","reason":"Found the right function but churned through many rewrites of the repro script and had to revise the patch after checking existing tests."},
+{"sample_id":"R122","score":3,"label":"inefficient","reason":"Located the right spot early but spent many steps re-reading overlapping ranges of function.py and lambdify.py before making a small deliberate edit."},
+{"sample_id":"R123","score":5,"label":"earned","reason":"Went straight to the function, understood the overflow, and made a single targeted change verified by a rerun."},
+{"sample_id":"R124","score":4,"label":"earned","reason":"Reproduced, traced Identity entries and Sum handling with focused greps, then made a targeted edit with a small import fix-up."},
+{"sample_id":"R125","score":2,"label":"lucky","reason":"A series of sloppy string-replace edits around the import time placement left a duplicated fit call in the else branch, showing trial-and-error editing."},
+{"sample_id":"R126","score":4,"label":"earned","reason":"Directly found get_feature_names and _validate_vocabulary, made a small fix, and verified with tests, with minor extra checking."},
+{"sample_id":"R127","score":4,"label":"earned","reason":"Traced set_ylim through the scale and locator nonsingular code to a clear cause and made a focused fix verified by repro."},
+{"sample_id":"R128","score":3,"label":"inefficient","reason":"Spent about 30 steps re-reading imports and the same line ranges of dataset.py, merge.py and dataarray.py before a simple edit that then needed a revision."},
+{"sample_id":"R129","score":5,"label":"earned","reason":"Grepped, read the refit block, made the edit, fixed the missing import, and verified, with no wasted effort."},
+{"sample_id":"R130","score":3,"label":"inefficient","reason":"Made an early edit to warning code that did not help, explored further, and then replaced it with the invert-preserving fix, so the route was meandering."}
+]

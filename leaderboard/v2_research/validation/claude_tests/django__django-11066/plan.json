@@ -1,0 +1,6 @@
+{
+ "task": "django__django-11066",
+ "path": "tests/contenttypes_tests/test_agentlens_diff.py",
+ "command": "./tests/runtests.py --verbosity 2 --settings=test_sqlite --parallel 1 contenttypes_tests.test_agentlens_diff",
+ "chars": 7800
+}

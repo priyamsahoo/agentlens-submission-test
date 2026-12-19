@@ -1,0 +1,6 @@
+{
+ "task": "matplotlib__matplotlib-13989",
+ "path": "lib/matplotlib/tests/test_agentlens_diff.py",
+ "command": "pytest -rA lib/matplotlib/tests/test_agentlens_diff.py",
+ "chars": 3746
+}

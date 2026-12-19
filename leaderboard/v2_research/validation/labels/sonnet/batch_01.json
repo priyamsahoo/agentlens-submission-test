@@ -1,0 +1,12 @@
+[
+{"sample_id":"R001","score":3,"label":"inefficient","reason":"The deliberate removal of the auto-view block was reached, but through a long wander of stash/pop checks, repeated test-file reads and unrelated test chasing."},
+{"sample_id":"R002","score":3,"label":"inefficient","reason":"The fix in category.py was targeted, but the run spent many steps creating and deleting throwaway scripts, probing unrelated date tests and writing a summary file."},
+{"sample_id":"R003","score":5,"label":"earned","reason":"Went straight to the offending line, reproduced once, made a deliberate overflow-avoiding change and verified it."},
+{"sample_id":"R004","score":4,"label":"earned","reason":"Traced quantile through DataArray, Dataset and Variable to find the dropped attrs, then made a focused fix and checked edge cases, with some excess reading."},
+{"sample_id":"R005","score":4,"label":"earned","reason":"Located the line quickly and made a clean float cast, with minor waste on script path confusion and resizing the repro."},
+{"sample_id":"R006","score":4,"label":"earned","reason":"Read the file and made a deliberate dedupe change, though it never ran a test and ended with aimless find commands."},
+{"sample_id":"R007","score":1,"label":"lucky","reason":"A flurry of blind, contradictory edits applied and reverted with no testing, ending in a messy patch (`or 1 or None`) that looks accidental."},
+{"sample_id":"R008","score":4,"label":"earned","reason":"Understood the similarity checker and made a minimal fix verified by a repro and tests, with some waste on git history, GitHub lookups and PYTHONPATH fumbling."},
+{"sample_id":"R009","score":4,"label":"earned","reason":"Read the code and made the fix directly, but then repeated the same broken echo repro command five times."},
+{"sample_id":"R010","score":3,"label":"inefficient","reason":"The final change was deliberate, but the run used many redundant ls/head calls of the same files and fiddled with its repro script and git commit."}
+]

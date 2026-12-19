@@ -1,0 +1,12 @@
+[
+  {"sample_id": "R041", "score": 5, "label": "earned", "reason": "Greps for the relevant InvalidURL code, reproduces, reads the host-validation block and makes one targeted edit that it verifies."},
+  {"sample_id": "R042", "score": 4, "label": "earned", "reason": "Goes straight to autodoc typehints, builds a reproduction and makes a deliberate one-condition fix, with only a couple of wasted directory listings."},
+  {"sample_id": "R043", "score": 4, "label": "earned", "reason": "Traces header merging to merge_setting through mostly purposeful reads, reproduces and makes a deliberate fix; some greps are redundant."},
+  {"sample_id": "R044", "score": 3, "label": "inefficient", "reason": "The PGPASSWORD/subprocess.run edit is deliberate, but the run reads the same file several times in growing chunks and then spends about 30 steps on aimless ls/cat of test and tox files."},
+  {"sample_id": "R045", "score": 5, "label": "earned", "reason": "Finds the Blueprint class, reproduces, adds the empty-name check next to the existing dot check and verifies, with almost no waste."},
+  {"sample_id": "R046", "score": 5, "label": "earned", "reason": "Goes straight to the DISTINCT template in aggregates.py and adds the missing space in a minimal, deliberate change."},
+  {"sample_id": "R047", "score": 4, "label": "earned", "reason": "Applies the deduplication the issue points to directly in Message.__init__, purposefully though without reading the file, and adds an unrequested uuid dedupe."},
+  {"sample_id": "R048", "score": 3, "label": "inefficient", "reason": "The filter reorder is deliberate, but the run wanders through docutils internals, GitHub API lookups of the upstream fix, a full test suite and baseline worktrees, and also leaves an unrelated tox.ini change."},
+  {"sample_id": "R049", "score": 4, "label": "earned", "reason": "After some git-history digging, it correctly sees that the dense hstack already works and that SparseMatrix row_join/col_join are at fault, then makes a deliberate fix with heavy but reasonable verification."},
+  {"sample_id": "R050", "score": 3, "label": "inefficient", "reason": "The to_native_string change is deliberate, but the run sprawls over 77 steps with many throwaway test scripts, interrupted test runs, a summary file and demo scripts."}
+]

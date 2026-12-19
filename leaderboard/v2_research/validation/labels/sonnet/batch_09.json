@@ -1,0 +1,12 @@
+[
+{"sample_id":"R081","score":3,"label":"inefficient","reason":"Deliberate fix, but it re-read overlapping ranges of ridge.py about ten times (including the whole file) and then fiddled with the repro script after the edit."},
+{"sample_id":"R082","score":4,"label":"earned","reason":"Direct path from repro to edit, with a small amount of extra edge-case validation and a strip() refinement."},
+{"sample_id":"R083","score":5,"label":"earned","reason":"Reproduced, applied the one-line fix suggested in the issue, verified, and cleaned up."},
+{"sample_id":"R084","score":3,"label":"inefficient","reason":"Long meandering exploration (hunting for python2, rereading models.py and sessions.py) and an import edit that was undone and redone, though the final one-line fix is deliberate."},
+{"sample_id":"R085","score":4,"label":"earned","reason":"Traced the problem to the log locator's nonsingular, fixed it in both locators, and verified, with only a little extra grep and sed reading."},
+{"sample_id":"R086","score":5,"label":"earned","reason":"Located the Blueprint __init__, reproduced, made a precise edit, and verified in six steps."},
+{"sample_id":"R087","score":5,"label":"earned","reason":"Quickly found the setting, wrote a repro, changed the default, and verified."},
+{"sample_id":"R088","score":5,"label":"earned","reason":"Read auth.py, made the one-line quoting fix, and ran the targeted and full tests."},
+{"sample_id":"R089","score":4,"label":"earned","reason":"Reproduced, read weighted.py, and made a targeted bool-to-int conversion, with a minor duplicate repro file creation."},
+{"sample_id":"R090","score":4,"label":"earned","reason":"Investigated the quantile path, tried one wrong fix, then read _from_temp_dataset and made the correct change."}
+]

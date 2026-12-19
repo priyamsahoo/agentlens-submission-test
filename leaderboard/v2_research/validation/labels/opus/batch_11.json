@@ -1,0 +1,12 @@
+[
+  {"sample_id": "R101", "score": 5, "label": "earned", "reason": "Traced set_ylim through limit_range_for_scale to LogLocator.nonsingular, confirmed the swap with a targeted probe, fixed it, and deliberately applied the same fix to LogitLocator."},
+  {"sample_id": "R102", "score": 5, "label": "earned", "reason": "Went straight to RidgeClassifierCV and _BaseRidgeCV, made a single targeted constructor change, and verified with a corrected reproduction."},
+  {"sample_id": "R103", "score": 4, "label": "earned", "reason": "Heavy but relevant exploration of quantile across Variable/Dataset/DataArray, with a few commands lost to tool restrictions, then a deliberate fix threading keep_attrs through Variable.quantile."},
+  {"sample_id": "R104", "score": 5, "label": "earned", "reason": "Read weighted.py, reproduced the bug, and made one targeted dtype conversion in _sum_of_weights that worked first time."},
+  {"sample_id": "R105", "score": 5, "label": "earned", "reason": "Located the reprec/imprec branches directly, reproduced, and applied the else-raise fix in one edit."},
+  {"sample_id": "R106", "score": 3, "label": "inefficient", "reason": "Reached the right one-line constructor change but meandered through many overlapping head/tail reads and re-reads of ridge.py and a wrong-file search in base.py."},
+  {"sample_id": "R107", "score": 5, "label": "earned", "reason": "Found the Blueprint constructor quickly and added the empty-name check in a single deliberate edit."},
+  {"sample_id": "R108", "score": 5, "label": "earned", "reason": "Reproduced, followed the traceback to dataset_merge_method, and added a DataArray-to-Dataset conversion in one edit."},
+  {"sample_id": "R109", "score": 3, "label": "inefficient", "reason": "The method-conversion fix was deliberate, but the run spent many steps hunting for a Python 2 interpreter and reading loosely related files before editing."},
+  {"sample_id": "R110", "score": 3, "label": "inefficient", "reason": "The single early-return edit was deliberate, but the run wasted effort on repeated failing GitHub API calls to look up the upstream fix and on unrelated git history checks."}
+]

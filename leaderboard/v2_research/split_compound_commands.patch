@@ -1,0 +1,229 @@
+diff --git a/leaderboard/scoring.py b/leaderboard/scoring.py
+index 93983d4..52f64e2 100644
+--- a/leaderboard/scoring.py
++++ b/leaderboard/scoring.py
+@@ -39,8 +39,10 @@ from collections import defaultdict
+ from dataclasses import dataclass, field
+ 
+ from swe_trace_sdk import match, trace as trace_api
++from swe_trace_sdk._generator import TraceGenerator
+ from swe_trace_sdk.equivalence import StateEquivalence
+-from swe_trace_sdk.models import Trace, Transition
++from swe_trace_sdk.intent import label_trace_intents
++from swe_trace_sdk.models import LogEntry, Trace, Transition
+ 
+ import edits
+ 
+@@ -100,6 +102,193 @@ def normalize_terminal_labels(tr: Trace) -> Trace:
+     return out
+ 
+ 
++# ── Compound terminal commands ────────────────────────────────────────────
++
++# Setup and headers that are not actions of their own: changing directory, environment setup, and printed headers
++_SETUP_SEGMENT = re.compile(r"^(?:cd|pushd|popd|source|\.|export|set|unset|clear|true|:)(?:\s|$)|^conda\s+activate\b")
++_HEADER_SEGMENT = re.compile(r"^(?:printf|echo)(?:\s|$)")
++
++
++def split_command(cmd: str) -> list[str] | None:
++    """The actions of a shell command, split at top-level &&, ||, ; and line breaks (quotes, $(...) and
++    backslash line continuations respected; a pipeline stays one action). None if it must stay whole (a heredoc)."""
++    parts, buf, i, n = [], [], 0, len(cmd)
++    quote, depth = "", 0
++    while i < n:
++        c = cmd[i]
++        if quote:
++            buf.append(c)
++            if c == "\\" and quote == '"' and i + 1 < n:
++                buf.append(cmd[i + 1]); i += 2; continue
++            if c == quote:
++                quote = ""
++            i += 1; continue
++        if c == "\\" and i + 1 < n:
++            if cmd[i + 1] == "\n":
++                i += 2; continue                       # line continuation
++            buf.append(c); buf.append(cmd[i + 1]); i += 2; continue
++        if c in "'\"`":
++            quote = c; buf.append(c); i += 1; continue
++        if cmd.startswith("$(", i):
++            depth += 1; buf.append("$("); i += 2; continue
++        if c == "(" and depth:
++            depth += 1
++        elif c == ")" and depth:
++            depth -= 1
++        if depth == 0:
++            if cmd.startswith("<<", i):
++                return None
++            two = cmd[i:i + 2]
++            if two in ("&&", "||"):
++                parts.append("".join(buf)); buf = []; i += 2; continue
++            if c in ";\n":
++                parts.append("".join(buf)); buf = []; i += 1; continue
++        buf.append(c); i += 1
++    parts.append("".join(buf))
++    return [p.strip() for p in parts if p.strip()]
++
++
++def _is_header(segment: str) -> bool:
++    """printf/echo that only prints (no redirection or pipe outside quotes)."""
++    if not _HEADER_SEGMENT.match(segment):
++        return False
++    unquoted = re.sub(r"'[^']*'|\"(?:\\.|[^\"\\])*\"", "", segment)
++    return not re.search(r"[>|]", unquoted)
++
++
++def _header_text(segment: str) -> str:
++    """The text a header segment prints (its last quoted or bare argument, without format specifiers)."""
++    args = re.findall(r"'([^']*)'|\"((?:\\.|[^\"\\])*)\"|(\S+)", segment)[1:]
++    texts = [a or b or c for a, b, c in args if (a or b) or (c and not re.match(r"^-[A-Za-z]+$", c))]
++    texts = [t for t in texts if t not in ("%s", "%s\\n", "%s\n")]
++    return texts[-1].replace("\\n", "").strip() if texts else ""
++
++
++def _split_actions(cmd: str, output) -> list[tuple[str, object]] | None:
++    """[(action, its output)] for a compound command, or None if it is a single action."""
++    segments = split_command(cmd)
++    if not segments:
++        return None
++    actions, headers = [], []
++    pending_header = ""
++    for seg in segments:
++        if _SETUP_SEGMENT.match(seg):
++            continue
++        if _is_header(seg):
++            pending_header = _header_text(seg)
++            continue
++        actions.append(seg)
++        headers.append(pending_header)
++        pending_header = ""
++    if len(actions) < 2:
++        return None
++    # The output: split at the printed headers where the agent printed them, else all of it with the last action
++    text = output if isinstance(output, str) else None
++    outputs: list = [""] * len(actions)
++    if text is not None and all(headers[1:]) and all(h and h in text for h in headers[1:]):
++        rest, cut = text, []
++        for h in headers[1:]:
++            k = rest.find(h)
++            cut.append(rest[:k]); rest = rest[k:]
++        cut.append(rest)
++        outputs = cut
++    else:
++        outputs[-1] = output
++    return list(zip(actions, outputs))
++
++
++_VIEW_FILE = r"(?P<file>[\"']?[\w./-]+\.\w+[\"']?)"
++_FILE_VIEWS = [
++    re.compile(rf"^cat(?:\s+-[A-Za-z]+)*\s+{_VIEW_FILE}$"),
++    re.compile(rf"^sed\s+-n\s+[\"']?(?P<a>\d+),(?P<b>\d+)\s*p[\"']?\s+{_VIEW_FILE}$"),
++    re.compile(rf"^head(?:\s+-n)?\s+-?(?P<b>\d+)\s+{_VIEW_FILE}$"),
++    re.compile(rf"^(?:cat\s+-n|nl\s+-ba)\s+{_VIEW_FILE}\s*\|\s*sed\s+-n\s+[\"']?(?P<a>\d+),(?P<b>\d+)\s*p[\"']?$"),
++    re.compile(rf"^(?:cat(?:\s+-n)?|nl\s+-ba)\s+{_VIEW_FILE}\s*\|\s*head(?:\s+-n)?\s+-?(?P<b>\d+)$"),
++    re.compile(rf"^tail(?:\s+-n)?(?:\s+-?\d+)?\s+{_VIEW_FILE}$"),
++]
++
++
++def file_view(cmd: str) -> dict | None:
++    """read_file arguments for a terminal command that only shows (part of) one repository file, else None."""
++    cmd = _CMD_PREFIX.sub("", cmd).strip()
++    for rx in _FILE_VIEWS:
++        m = rx.match(cmd)
++        if not m:
++            continue
++        path = m.group("file").strip("\"'")
++        if path.startswith("/"):
++            if not path.startswith("/testbed/"):
++                return None                     # outside the repository (/tmp, /opt, ...)
++            path = path[len("/testbed/"):]
++        path = path[2:] if path.startswith("./") else path
++        args = {"filePath": "/" + path}
++        g = m.groupdict()
++        if g.get("b"):
++            args.update(startLine=int(g.get("a") or 1), endLine=int(g["b"]))
++        return args
++    return None
++
++
++def split_compound_commands(tr: Trace) -> Trace:
++    """Copy of a trace in which each terminal command that runs several actions becomes one step per action.
++
++    An agent that runs "sed -n '1,200p' a.py && grep -n x b.py && pytest -q" in one command does three
++    things that other agents do as three steps; matching them as one step would leave the reference's
++    separate steps unmatched. Setup (cd, source, export, conda activate) and printed headers are dropped,
++    each action keeps its part of the output where the agent printed headers between them, and intent
++    stages are labelled again. A trace without compound commands is returned unchanged.
++    """
++    states = sorted((s for s in tr.states.values() if s.log_entry), key=lambda s: s.step)
++    plan, changed = [], False
++    for s in states:
++        e = s.log_entry
++        actions = None
++        if e.tool == "run_in_terminal" and e.kind == "toolCall":
++            command = (e.args or {}).get("command", "") or ""
++            actions = _split_actions(command, e.response)
++            if actions is None and file_view(command):
++                actions = [(command, e.response)]       # a single file view, read as read_file below
++        plan.append((s, actions))
++        changed |= actions is not None
++    if not changed:
++        return tr
++    gen = TraceGenerator()
++    out = Trace(metadata={k: v for k, v in tr.metadata.items() if k != "real_terminal_ids"})
++    init = tr.states.get(tr.initial_state)
++    prev = trace_api._copy_state(init, init.state_id) if init else gen._make_initial_state()
++    prev.step = 0
++    out.add_state(prev)
++    out.initial_state = prev.state_id
++    step = 0
++    for s, actions in plan:
++        if actions is None:
++            items = [(s, None)]
++        else:
++            e = s.log_entry
++            items = []
++            for k, (cmd, output) in enumerate(actions):
++                view = file_view(cmd)        # showing a file in the terminal is reading it
++                items.append((None, LogEntry(id=f"{e.id}#{k}", kind=e.kind, raw_data=e.raw_data, index=e.index,
++                                             tool="read_file" if view else e.tool,
++                                             args=view if view else {**(e.args or {}), "command": cmd}, response=output)))
++        for orig, entry in items:
++            step += 1
++            if orig is not None:
++                new = trace_api._copy_state(orig, f"{orig.state_id}")
++            else:
++                new = gen._state_from_entry(entry, prev, False)
++                new.state_id = f"{s.state_id}.{entry.id.rsplit('#', 1)[1]}"
++            new.step = step
++            new.metadata = {k: v for k, v in (new.metadata or {}).items() if k != "is_terminal"}
++            out.add_state(new)
++            out.add_transition(Transition(f"t{step:05d}", prev.state_id, new.state_id,
++                                          new.log_entry.tool if new.log_entry else "unknown_tool", {}, step))
++            prev = new
++    prev.metadata["is_terminal"] = True
++    label_trace_intents(out)
++    return out
++
++
+ def merge_donors(donors: list[Trace]) -> Trace:
+     """The merged reference PTA (v1), with each state's donors recorded."""
+     return trace_api.merge([tag_donor(d, f"d{i}") for i, d in enumerate(donors)], use_llm=False)
+@@ -190,7 +379,7 @@ def build_reference(version: str, donors: list[Trace], task: str | None = None)
+     if version == "v1":
+         return Reference(merged=merge_donors(donors))
+     if version == "v1.1":
+-        normalized = {f"d{i}": normalize_terminal_labels(d) for i, d in enumerate(donors)}
++        normalized = {f"d{i}": normalize_terminal_labels(split_compound_commands(d)) for i, d in enumerate(donors)}
+         merged = trace_api.merge([tag_donor(d, tag) for tag, d in normalized.items()], use_llm=False)
+         core, info = core_reference(merged, normalized)
+         footprints = [edits.edit_loci(trace_states(d), task) for d in donors]
+@@ -207,7 +396,8 @@ def reference_score(version: str, candidate: Trace, ref: Reference, passed: bool
+         result = match.run(candidate, ref.merged, use_llm=False)
+         return float(match.quality_assessment(result, candidate, ref.merged, passed=passed).quality_score)
+     if version == "v1.1":
+-        m = match.run(normalize_terminal_labels(candidate), ref.core, use_llm=False, max_paths=CORE_MAX_PATHS).metrics
++        m = match.run(normalize_terminal_labels(split_compound_commands(candidate)), ref.core, use_llm=False,
++                      max_paths=CORE_MAX_PATHS).metrics
+         free = (0.25 * m.coverage_percent + 25 * m.coherence_score + 18 * m.stage_completeness
+                 + 12 * m.workflow_similarity + 0.10 * m.f1_score) / 0.9
+         return round(max(0.0, min(100.0, free)), 1)
