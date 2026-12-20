@@ -1,0 +1,28 @@
+name: Fork test - open a submission pull request as the bot
+
+# FORK TEST ONLY. Opens a pull request authored by github-actions, so the repository owner can approve it
+# (GitHub does not let anyone approve their own pull request).
+
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: "the submission branch"
+        required: true
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  open:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ inputs.branch }}
+        run: |
+          gh pr create --repo "$REPO" --base import-e2e --head "$BRANCH" \
+            --title "Leaderboard submission: Import E2E agent 3 (opened by the bot)" \
+            --body "Fork test of the approval gate. Opened by github-actions so the repository owner can approve it."
