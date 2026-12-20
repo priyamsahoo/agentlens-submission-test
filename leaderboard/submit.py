@@ -186,6 +186,19 @@ def _find_trajectory(attempt: Path, task: str) -> Path | None:
     return None
 
 
+def _provenance(attempt: Path, task: str) -> dict:
+    """The run's provenance.json (written by import: the platform's run id and start time), if any."""
+    for folder in _task_dirs(attempt, task):
+        path = folder / "provenance.json"
+        if path.is_file():
+            try:
+                data = json.loads(path.read_text(encoding="utf-8"))
+            except ValueError:
+                return {}
+            return {k: str(v) for k, v in data.items() if k in ("started", "platform_run_id") and v}
+    return {}
+
+
 def discover_runs(root: Path, tasks: list[str]) -> list[dict]:
     """Runs from a folder of attempts (see the module docstring)."""
     def report_in(folder: Path) -> tuple[Path, set[str]] | None:
@@ -206,9 +219,11 @@ def discover_runs(root: Path, tasks: list[str]) -> list[dict]:
             traj = _find_trajectory(attempt, task)
             if traj is not None:
                 patch = _find_patch(attempt, task)
+                prov = _provenance(attempt, task)
                 runs.append({"task_id": task, "trajectory": str(traj.resolve()), "resolved": task in resolved,
                              "run_id": f"{task}#{len(runs)}", "attempt": attempt.name,
-                             "patch": str(patch.resolve()) if patch else ""})
+                             "patch": str(patch.resolve()) if patch else "",
+                             "started": prov.get("started", ""), "source_run_id": prov.get("platform_run_id", "")})
     return runs
 
 
@@ -562,6 +577,18 @@ def check_runs(source: Path, fmt: str = "auto", tasks: set[str] | None = None, l
         if no_patch:
             res.errors.append(f"{len(no_patch)} run(s) have no patch file, e.g. {no_patch[:3]}; "
                               "package the runs again with the latest submit.py (it includes the patches)")
+    platform_ids = Counter(r.get("source_run_id") for r in runs if r.get("source_run_id"))
+    reused = [i for i, n in platform_ids.items() if n > 1]
+    if reused:
+        res.errors.append(f"{len(reused)} platform run id(s) appear more than once, e.g. {reused[:3]}; each run counts once")
+    import importer
+    by_task: dict[str, list[dict]] = defaultdict(list)
+    for r in runs:
+        by_task[r["task_id"]].append(r)
+    for task, task_runs in by_task.items():
+        times = [importer.when(r["started"]) for r in task_runs if r.get("started")]
+        if len(times) == len(task_runs) and times != sorted(times):
+            res.errors.append(f"{task}: the attempts are not in the order the runs started; attempt 1 must be the first run")
     dupes = [ids for ids in hashes.values() if len(ids) > 1]
     if dupes:
         res.errors.append(f"{len(dupes)} trajectory file(s) are listed more than once, e.g. {dupes[0][:3]}")
@@ -606,8 +633,9 @@ def check_runs(source: Path, fmt: str = "auto", tasks: set[str] | None = None, l
             res.warnings += [f"{r['run_id']}: {m}" for m in warns]
         n, sig = integrity.step_signature(states)
         signatures[r["run_id"]] = (r["task_id"], n, sig)
-        if (model := integrity.trajectory_model(t)) is not None:
+        if (model := integrity.trajectory_model(t, r["trajectory"])) is not None:
             res.models.add(model)
+        res.errors += [f"{r['run_id']}: {m}" for m in integrity.step_budget(r["trajectory"])]
         journals = t.metadata.get("journal_files") or []
         if t.metadata.get("journal_incomplete") or len(journals) > 1:
             # The archive holds one file per run, so a session log split over several files would be
@@ -642,9 +670,10 @@ def build_archive(runs: list[dict], archive: Path) -> str:
 
     csv_buf = io.StringIO()
     w = csv.writer(csv_buf, lineterminator="\n")
-    w.writerow(["task_id", "trajectory", "resolved", "patch"])
+    w.writerow(["task_id", "trajectory", "resolved", "patch", "started", "source_run_id"])
     for name, _, r, patch in entries:
-        w.writerow([r["task_id"], name, "true" if r["resolved"] else "false", patch])
+        w.writerow([r["task_id"], name, "true" if r["resolved"] else "false", patch, r.get("started") or "",
+                    r.get("source_run_id") or ""])
 
     def add(tar: tarfile.TarFile, name: str, data: bytes) -> None:
         info = tarfile.TarInfo(name)

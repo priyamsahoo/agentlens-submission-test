@@ -258,6 +258,11 @@ def verify_one(sub: Path, archive: Path | None, max_mb: int, log=print, tasks: s
                 if not res.ok:
                     raise Failed("; ".join(res.errors[:5]))
                 rep["models"] = sorted(res.models)
+                import importer
+                started = sorted((r["started"] for r in runs if r.get("started")), key=importer.when)
+                if started:
+                    rep["provenance"] = {"first": started[0], "last": started[-1], "with_time": len(started),
+                                         "with_id": sum(bool(r.get("source_run_id")) for r in runs), "runs": len(runs)}
                 root = (tmp / "x").resolve()
                 for r in runs:
                     r["patch_key"] = Path(r["patch"]).resolve().relative_to(root).as_posix()
@@ -383,6 +388,10 @@ def markdown(reports: list[dict], rejection: str = "") -> str:
             s, m = rep["summary"], rep["meta"]
             lines += [f"**{clean(m['name'])}** ({clean(m['model'])}, {clean(m['agent'])}): {s['runs']} runs on {s['tasks']} tasks, "
                       f"{submit.summary_text(s)}.", ""]
+        if rep.get("provenance"):
+            p = rep["provenance"]
+            lines += [f"Provenance: {p['with_time']} of {p['runs']} runs record when they started "
+                      f"({clean(p['first'], 40)} to {clean(p['last'], 40)}); {p['with_id']} carry the platform's run id.", ""]
         if rep.get("rank"):
             r = rep["rank"]
             lines += [f"Preview: rank {r['rank']} of {r['of']} on the leaderboard (by clean pass rate); "
@@ -392,7 +401,7 @@ def markdown(reports: list[dict], rejection: str = "") -> str:
             lines.append(f"- ⚠️ {clean(w, 400)}")
         if rep["ok"] and rep.get("evaluated"):
             lines += ["", "Scores reproduce exactly, and every patch passed or failed in CI's own SWE-bench run "
-                      "exactly as submitted. This submission is merged automatically."]
+                      "exactly as submitted. **It merges automatically once a maintainer approves this commit.**"]
         elif rep["ok"]:
             lines += ["", "Scores reproduce exactly. Pass/fail was not evaluated here (a local check)."]
         lines.append("")

@@ -8,8 +8,8 @@ Submission tools only; scores, rankings and the scoring rule are unchanged.
 
 - **Import runs you already have.** `submit.py import` reads exports from an evaluation platform (one zip per run; GitHub Copilot CLI or OpenHands), lists what is missing, and writes the runs layout. `submit.py start` asks whether you have logs or need to run your agent, and walks you through to the pull request.
 - **CI evaluates every patch itself.** The archive now carries each run's patch, and CI runs the official SWE-bench Verified harness on all of them (one job per task). Pass/fail is no longer self-reported: it must match CI's result.
-- **More integrity checks** ([`integrity.py`](integrity.py)): a patch must change only files the trajectory edits; the trajectories must name the declared model; no two runs, and no run and a reference run, may take the same steps.
-- **Verified submissions merge automatically** (`leaderboard-merge.yml`), and the page is rebuilt. A pull request may only add one new submission folder; deleting or changing an existing one is rejected.
+- **More integrity checks** ([`integrity.py`](integrity.py)): a patch must change only files the trajectory edits; the trajectories, OpenHands histories included, must name the declared model; an OpenHands run's step budget may not exceed the references' 100; no two runs, and no run and a reference run, may take the same steps; imported runs carry the platform's run id and start time, each platform run counts once, and attempts follow the order the runs started.
+- **One approval, then automatic.** Once CI has verified a pull request's current commit and a maintainer has approved it, it merges by itself (`merge_gate.py`, `leaderboard-merge.yml`) and the page is rebuilt. A pull request may only add one new submission folder; deleting or changing an existing one is rejected.
 
 ## Version 1.1.1 (current)
 

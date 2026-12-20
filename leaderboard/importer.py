@@ -10,8 +10,9 @@ are read:
 
 `submit.py import` reads every export, puts each run's trajectory and patch into the runs/ layout the rest
 of submit.py uses (runs/attempt-<n>/<task_id>/), writes each attempt's report.json from the platform's
-results, and lists what is missing. Only the trajectory and the patch are copied: the platform's metadata
-and logs, which can hold user names and internal links, stay behind.
+results, and lists what is missing. Only the trajectory and the patch are copied, with the platform's run id and start time (provenance.json),
+so each run can be traced; the rest of the platform's metadata and logs, which can hold user names and
+internal links, stays behind.
 
 The runs of each task become attempts 1, 2, ... in the order they started. A task with more runs than the
 leaderboard takes keeps the earliest ones, so the runs kept never depend on which of them passed.
@@ -56,6 +57,7 @@ class Export:
     harness: str | None = None
     harness_version: str | None = None
     started: str = ""                    # ISO time, for ordering
+    run_id: str | None = None            # the platform's id for the run (opaque; kept so the run can be traced)
     trajectory: tuple[str, bytes] | None = None   # (file name in the run folder, content)
     patch: str | None = None
     resolved: bool | None = None
@@ -266,6 +268,7 @@ def read_export(source: Path, work: Path) -> Export:
         tags = meta.get("tags") or {}
         exp.harness_version = tags.get("harness") if isinstance(tags, dict) else None
         exp.started = _started(meta)
+        exp.run_id = str(meta["runId"]) if meta.get("runId") else None
     out = find_output(root, work)
     if out is None:
         exp.errors.append("no agent output found (copilot-cli.jsonl or output.jsonl)")
@@ -400,6 +403,9 @@ def write_runs(res: ImportResult, root: Path) -> None:
             out.mkdir(parents=True, exist_ok=True)
             (out / e.trajectory[0]).write_bytes(e.trajectory[1])
             (out / "patch.diff").write_text(e.patch or "", encoding="utf-8")
+            prov = {k: v for k, v in (("platform_run_id", e.run_id), ("started", e.started)) if v}
+            if prov:
+                (out / "provenance.json").write_text(json.dumps(prov, indent=2) + "\n", encoding="utf-8")
         if all(e.resolved is not None for e in runs.values()):
             report = {"resolved_ids": sorted(t for t, e in runs.items() if e.resolved),
                       "submitted_ids": sorted(runs), "source": "platform"}

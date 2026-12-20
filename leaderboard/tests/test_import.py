@@ -28,6 +28,7 @@ sys.path.insert(0, str(HERE))
 
 import importer  # noqa: E402
 import integrity  # noqa: E402
+import merge_gate  # noqa: E402
 import protocol  # noqa: E402
 import score_submission as sc  # noqa: E402
 import submit  # noqa: E402
@@ -218,7 +219,10 @@ class ImporterTests(unittest.TestCase):
         importer.write_runs(res, runs)
         files = sorted(p.relative_to(runs).as_posix() for p in runs.rglob("*") if p.is_file())
         self.assertEqual(files, ["agentlens-run.json", "attempt-1/django__django-10880/events.jsonl",
-                                 "attempt-1/django__django-10880/patch.diff", "attempt-1/report.json"])
+                                 "attempt-1/django__django-10880/patch.diff",
+                                 "attempt-1/django__django-10880/provenance.json", "attempt-1/report.json"])
+        self.assertEqual(json.loads((runs / "attempt-1" / TASK / "provenance.json").read_text()),
+                         {"platform_run_id": "2026-12-19T180000Z", "started": "2026-12-19T18:00:00Z"})
         for p in runs.rglob("*"):
             if p.is_file():
                 text = p.read_text(encoding="utf-8")
@@ -396,7 +400,7 @@ class CiEvaluationTests(unittest.TestCase):
         key = f"patches/{TASK}/run1.diff"
         rep = self.verify({key: True})
         self.assertTrue(rep["ok"], rep["checks"])
-        self.assertIn("merged automatically", vs.markdown([rep]))
+        self.assertIn("once a maintainer approves", vs.markdown([rep]))
         rep = self.verify({key: False})
         self.assertFalse(rep["ok"])
         self.assertIn("submitted pass, CI fail", rep["checks"][-1][2])
@@ -445,6 +449,130 @@ class CiEvaluationTests(unittest.TestCase):
                 vs.main()
             self.assertEqual(done.exception.code, 0)
             self.assertEqual(verdict.read_text().strip(), expected)
+
+
+def oh_history(model="anthropic/claude-opus-5.5", budget=100, actions=3) -> list:
+    state = {"kind": "ConversationStateUpdateEvent", "key": "full_state",
+             "value": {"agent": {"kind": "Agent", "llm": {"model": model}}, "max_iterations": budget}}
+    return [state] + [{"kind": "ActionEvent", "id": str(i)} for i in range(actions)]
+
+
+class OpenHandsChecksTests(unittest.TestCase):
+    """OpenHands histories name their model and step budget in their state events."""
+
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def write(self, events):
+        path = self.tmp / "trajectory.json"
+        path.write_text(json.dumps(events), encoding="utf-8")
+        return path
+
+    def test_model_and_budget_are_read(self):
+        path = self.write(oh_history())
+        self.assertEqual(integrity._openhands_state(path),
+                         {"actions": 3, "model": "anthropic/claude-opus-5.5", "max_iterations": 100})
+        self.assertEqual(integrity.trajectory_model(mock.Mock(metadata={}), path), "anthropic/claude-opus-5.5")
+        self.assertEqual(integrity.step_budget(path), [])
+
+    def test_budget_limits(self):
+        self.assertIn("at most 100", integrity.step_budget(self.write(oh_history(budget=150)))[0])
+        self.assertIn("more than its budget", integrity.step_budget(self.write(oh_history(budget=2, actions=5)))[0])
+
+    def test_other_files_say_nothing(self):
+        self.assertEqual(integrity._openhands_state(copilot_journal(self.tmp / "events.jsonl")), {})
+        self.assertEqual(integrity.step_budget(self.write({"states": {}})), [])
+        self.assertIsNone(integrity.trajectory_model(mock.Mock(metadata={}), self.write([{"kind": "MessageEvent"}])))
+
+
+class ProvenanceTests(unittest.TestCase):
+    """The platform's run ids and start times travel with the runs, and are checked."""
+
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def runs(self, starts, ids):
+        root = self.tmp / "runs"
+        for k, (start, rid) in enumerate(zip(starts, ids), 1):
+            folder = root / f"attempt-{k}" / TASK
+            copilot_journal(folder / "events.jsonl", root=f"/testbed{k}")   # different paths, different steps
+            (folder / "patch.diff").write_text(PATCH, encoding="utf-8")
+            (folder / "provenance.json").write_text(json.dumps({"platform_run_id": rid, "started": start}), encoding="utf-8")
+            (root / f"attempt-{k}" / "report.json").write_text(json.dumps({"resolved_ids": [TASK]}), encoding="utf-8")
+        return root
+
+    def test_in_order_and_distinct_runs_pass_and_travel_in_the_archive(self):
+        root = self.runs(["2026-12-19T09:00:00Z", "2026-12-19T10:00:00Z"], ["a1", "a2"])
+        res, runs = submit.check_runs(root, tasks={TASK}, runs_per_task=0)
+        self.assertTrue(res.ok, res.errors)
+        archive = self.tmp / "t.tar.gz"
+        submit.build_archive(runs, archive)
+        with tarfile.open(archive, "r:gz") as tar:
+            rows = list(csv.DictReader(io.StringIO(tar.extractfile("runs.csv").read().decode())))
+        self.assertEqual([(r["started"], r["source_run_id"]) for r in rows],
+                         [("2026-12-19T09:00:00Z", "a1"), ("2026-12-19T10:00:00Z", "a2")])
+
+    def test_out_of_order_attempts_are_rejected(self):
+        root = self.runs(["2026-12-19T10:00:00Z", "2026-12-19T09:00:00Z"], ["a1", "a2"])
+        res, _ = submit.check_runs(root, tasks={TASK}, runs_per_task=0)
+        self.assertTrue(any("not in the order the runs started" in e for e in res.errors), res.errors)
+
+    def test_a_platform_run_counts_once(self):
+        root = self.runs(["2026-12-19T09:00:00Z", "2026-12-19T10:00:00Z"], ["same", "same"])
+        res, _ = submit.check_runs(root, tasks={TASK}, runs_per_task=0)
+        self.assertTrue(any("platform run id" in e for e in res.errors), res.errors)
+
+
+class MergeGateTests(unittest.TestCase):
+    """A submission merges only when CI verified its current commit and a maintainer approved that commit."""
+
+    HEAD, OLD = "h" * 40, "o" * 40
+    PERMS = {"maint": "write", "admin1": "admin", "outsider": "read", "author": "admin"}
+
+    def review(self, who, state, commit=HEAD):
+        return {"user": {"login": who}, "state": state, "commit_id": commit}
+
+    def gate(self, reviews):
+        return merge_gate.approval_problem(reviews, self.HEAD, "author", lambda u: self.PERMS.get(u, "none"))
+
+    def test_approval(self):
+        self.assertIsNone(self.gate([self.review("maint", "APPROVED")]))
+        self.assertEqual(self.gate([]), "waiting for a maintainer's approval")
+        self.assertEqual(self.gate([self.review("outsider", "APPROVED")]), "waiting for a maintainer's approval")
+        self.assertEqual(self.gate([self.review("author", "APPROVED")]), "waiting for a maintainer's approval")
+        self.assertIn("earlier commit", self.gate([self.review("maint", "APPROVED", self.OLD)]))
+        self.assertIn("asked for changes", self.gate([self.review("maint", "APPROVED"), self.review("admin1", "CHANGES_REQUESTED")]))
+        # a reviewer's latest decision counts: approving after asking for changes clears it
+        self.assertIsNone(self.gate([self.review("maint", "CHANGES_REQUESTED"), self.review("maint", "APPROVED")]))
+        self.assertEqual(self.gate([self.review("maint", "APPROVED"), self.review("maint", "DISMISSED")]),
+                         "waiting for a maintainer's approval")
+
+    def test_files(self):
+        ok = [{"status": "added", "filename": "leaderboard/submissions/a/metadata.json"},
+              {"status": "added", "filename": "leaderboard/submissions/a/scores.csv"}]
+        self.assertIsNone(merge_gate.files_problem(ok))
+        for bad in ([{"status": "modified", "filename": "leaderboard/submissions/a/metadata.json"}],
+                    ok + [{"status": "added", "filename": ".github/workflows/x.yml"}],
+                    ok + [{"status": "added", "filename": "leaderboard/submissions/b/metadata.json"}],
+                    [{"status": "removed", "filename": "leaderboard/submissions/a/metadata.json"}], []):
+            self.assertIsNotNone(merge_gate.files_problem(bad), bad)
+
+    def test_verification(self):
+        done = {"status": "completed", "conclusion": "success"}
+        report = {"verdict": "verified", "pr_number": "7"}
+        self.assertIsNone(merge_gate.verification_problem([done], report, 7))
+        self.assertIn("not checked", merge_gate.verification_problem([], report, 7))
+        self.assertIn("still checking", merge_gate.verification_problem([{"status": "in_progress"}], report, 7))
+        self.assertIn("failed", merge_gate.verification_problem([{**done, "conclusion": "failure"}], report, 7))
+        self.assertIn("does not say", merge_gate.verification_problem([done], {**report, "verdict": "not verified"}, 7))
+        self.assertIn("does not say", merge_gate.verification_problem([done], {**report, "pr_number": "8"}, 7))
+        self.assertIn("does not say", merge_gate.verification_problem([done], None, 7))
 
 
 class SelectTests(unittest.TestCase):

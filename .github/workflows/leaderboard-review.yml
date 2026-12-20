@@ -1,0 +1,26 @@
+name: Leaderboard submission review
+
+# Runs when someone reviews a pull request, so that leaderboard-merge.yml (which has write access) can check
+# whether a submission may now merge. It only records the pull request's number; merge_gate.py checks
+# everything else through GitHub's API. No access, no secrets, no code from the pull request.
+
+on:
+  pull_request_review:
+    types: [submitted, dismissed]
+
+permissions: {}
+
+jobs:
+  note:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Record the pull request
+        env:
+          PR: ${{ github.event.pull_request.number }}
+        run: mkdir -p review && echo "$PR" > review/pr_number
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: review
+          path: review/
+          retention-days: 1

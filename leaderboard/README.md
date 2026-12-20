@@ -37,7 +37,7 @@ There are two ways in, and both end in the same pull request and the same checks
 - **You haven't run the benchmark yet:** `run` runs your agent on the 47 tasks (step 2).
 - **You already have the runs,** for example exports from an evaluation platform: `import` reads them and tells you exactly what is missing (step 2b).
 
-`python leaderboard/submit.py start` asks which one you need and walks you through to the pull request. Nobody has to send runs to a maintainer: CI checks every submission, re-runs every patch with the SWE-bench harness, and merges it when everything passes.
+`python leaderboard/submit.py start` asks which one you need and walks you through to the pull request. Nobody has to send runs to a maintainer: CI checks every submission and re-runs every patch with the SWE-bench harness. A maintainer then approves the pull request, and it merges and appears on the leaderboard by itself.
 
 **You need:**
 - Python 3.10–3.12
@@ -132,7 +132,7 @@ Two harnesses are read: **GitHub Copilot CLI** (the session's `copilot-cli.jsonl
 4. When everything is there, writes the runs in the layout above: the runs of each task become attempts 1 to 5 in the order they started. A task with more than 5 runs keeps the earliest 5, so which runs count never depends on which of them passed.
 5. Checks and scores the runs, as `run` does.
 
-Only each run's trajectory and patch are copied. The platform's metadata and logs, which can hold user names and internal links, are not.
+Only each run's trajectory and patch are copied, with the platform's run id and start time (`provenance.json`), so every run can be traced back to the platform. The rest of the platform's metadata and logs, which can hold user names and internal links, is not.
 
 `--tasks <id>` tries the import on a few tasks first; it is not a submission. Then publish as below. The model and the harness come from the import, so `--model` and `--agent` are not needed.
 
@@ -160,11 +160,14 @@ python leaderboard/submit.py publish \
 1. Downloads the archive and confirms its SHA-256.
 2. **Checks the runs** (`check_runs`, [`integrity.py`](integrity.py)): every task, 5 runs each, every run with its patch, and:
    - **the patch matches the trajectory:** every source file the patch changes was edited during the run;
-   - **the declared model:** every trajectory that names its model (Copilot sessions and ATIF do) names the one in `metadata.json`;
-   - **no copies:** no two runs, and no run and a reference run, take exactly the same steps (8 or more).
+   - **the declared model:** every trajectory names the model in `metadata.json` (Copilot sessions in their start event, OpenHands histories in their state events, ATIF in its header);
+   - **the step budget:** an OpenHands run may not have a budget larger than the reference runs' 100 steps, nor take more steps than its budget;
+   - **no copies:** no two runs, and no run and a reference run, take exactly the same steps (8 or more);
+   - **provenance:** imported runs carry the platform's run id and start time; a platform run may appear only once, and each task's attempts must be in the order they started (attempt 1 first). The report shows when the runs started.
 3. **Evaluates every patch itself** with the official SWE-bench Verified harness, one job per task. Every run's pass/fail must equal CI's result; a disagreement is evaluated once more, for flaky tests.
 4. Re-scores the runs and requires an exact match with your `scores.csv`.
-5. Comments with the result and a rank preview, and **merges the pull request** when every check passes. The leaderboard page is rebuilt right after.
+5. Comments with the result and a rank preview.
+6. **A maintainer approves the pull request.** Once CI has verified the current commit and a maintainer (anyone with write access, other than the author) has approved that same commit, the pull request merges by itself and the leaderboard page is rebuilt. An approval of an earlier commit does not count, and a maintainer who asks for changes blocks the merge.
 
 **What CI rejects:**
 - a pull request that does anything but add one new folder under `leaderboard/submissions/` (deleting, renaming or changing an existing submission included; submit new runs under a new name)
@@ -172,11 +175,13 @@ python leaderboard/submit.py publish \
 - runs without a patch (archives from older versions of `submit.py`: package them again)
 - a patch that changes a file the trajectory never touches
 - trajectories that ran another model than the declared one, or different models
+- an OpenHands run with a step budget over 100, or that took more steps than its budget
+- a platform run listed twice, or attempts out of the order they started
 - the same trajectory listed twice, copies of the reference runs, and runs that repeat each other's steps
 - pass/fail that CI's own SWE-bench evaluation does not reproduce
 - scores that do not reproduce
 
-**What CI cannot check:** that the 5 runs per task are the only ones you made, and the model of an OpenHands run, whose history does not name it. Every merged submission's runs are public, so anyone can look.
+**What CI cannot check:** that the 5 runs of a task are the only ones you made. CI requires exactly 5, in the order they started, each a different platform run, and the report shows when they ran, so the approving maintainer can compare with the platform. But no file can prove that no other runs exist. Every merged submission's runs are public, so anyone can look.
 
 **Running CI's checks yourself** before opening the pull request:
 
@@ -241,12 +246,13 @@ All scripts run from the repository root.
 |---|---|---|
 | `leaderboard-verify.yml` | on pull requests that touch `leaderboard/submissions/` | verifies the submission with the base branch's scripts, evaluates every patch with the SWE-bench harness (one job per task) and uploads a report and a verdict |
 | `leaderboard-comment.yml` | after each verification run | posts the report on the pull request, without running code from the pull request |
-| `leaderboard-merge.yml` | after each verification run | merges a verified pull request, if it only adds one new submission folder and is still at the verified commit, then rebuilds the page; it never runs code from the pull request |
+| `leaderboard-review.yml` | on every pull request review | records the pull request, so the merge workflow checks it again; no access |
+| `leaderboard-merge.yml` | after each verification and each review | runs `merge_gate.py` from the default branch: merges a pull request that only adds one new submission folder, whose current commit CI verified and a maintainer approved, then rebuilds the page; it never runs code from the pull request |
 | `pages.yml` | on pushes to `main` that touch `website/` or `leaderboard/` | runs `build.py` before deploying, so merged submissions appear without a manual rebuild |
 | `leaderboard-tests.yml` | on changes to the leaderboard scripts or the SDK | runs the tests and a test build of the page |
 
-**Submissions merge themselves.** There is nothing to review: a submission that passes every check is merged by `leaderboard-merge.yml`, and one that fails gets a comment saying why. This needs three repository settings:
-- **Branch protection:** `main` must not require an approving review for pull requests, or its ruleset must let GitHub Actions bypass that rule. Otherwise the merge fails and the pull request waits.
+**Reviewing a submission: approve it.** CI does the checking and comments with the result. A maintainer reads the comment (and, if they want, the provenance line against the platform) and approves the pull request; `leaderboard-merge.yml` then merges it and rebuilds the page. A failed submission gets a comment saying why, and is never merged. The rules are in [`merge_gate.py`](merge_gate.py). This needs three repository settings:
+- **Branch protection:** require one approving review on `main`, as a second guard. The merge workflow only merges approved pull requests, so it satisfies the rule.
 - **Workflow permissions** (Settings → Actions → General): leave the `GITHUB_TOKEN` able to write; `leaderboard-merge.yml` asks for `contents`, `pull-requests` and `actions` write.
 - **Fork pull requests** (Settings → Actions → General → approval for running workflows from forks): choose "Require approval for first-time contributors who are new to GitHub", the least strict option. GitHub always asks a maintainer to approve the first workflow run of a brand-new GitHub account; every other contributor's checks start by themselves. The verify workflow has no secrets and no write access, so running it on any pull request is safe.
 
