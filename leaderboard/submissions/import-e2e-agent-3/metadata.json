@@ -1,0 +1,19 @@
+{
+  "name": "Import E2E agent 3",
+  "model": "test-model",
+  "agent": "GitHub Copilot CLI",
+  "org": "fork test",
+  "trajectories_url": "https://github.com/priyamsahoo/agentlens-submission-test/releases/download/agentlens-import-e2e-agent-3/import-e2e-agent-3-trajectories.tar.gz",
+  "format": "copilot",
+  "reference_version": "v1",
+  "leaderboard_version": "v1.1",
+  "date": "2026-12-19",
+  "trajectories_sha256": "3e8e411a45903a24b5262f0275ac0419368dfb2991865e64cad90e978ca9922e",
+  "evaluation_logs_url": "",
+  "runs": 1,
+  "run": {
+    "harness": "GitHub Copilot CLI",
+    "model": "test-model",
+    "source": "imported"
+  }
+}
