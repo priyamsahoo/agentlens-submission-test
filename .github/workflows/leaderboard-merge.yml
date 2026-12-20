@@ -37,6 +37,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           VERIFIED_SHA: ${{ github.event.workflow_run.head_sha }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           pr=$(cat report/pr_number)
           [[ "$pr" =~ ^[0-9]+$ ]] || { echo "Invalid pull request number"; exit 1; }
@@ -46,7 +47,7 @@ jobs:
           fi
           read -r state head base < <(gh pr view "$pr" --repo "$REPO" --json state,headRefOid,baseRefName \
             --jq '"\(.state) \(.headRefOid) \(.baseRefName)"')
-          if [ "$state" != OPEN ] || [ "$head" != "$VERIFIED_SHA" ] || [ "$base" != main ]; then
+          if [ "$state" != OPEN ] || [ "$head" != "$VERIFIED_SHA" ] || [ "$base" != "$DEFAULT_BRANCH" ]; then
             echo "Pull request #$pr is $state at $head (base $base); the verified commit was $VERIFIED_SHA. Not merging."
             exit 0
           fi
@@ -62,4 +63,4 @@ jobs:
           gh pr merge "$pr" --repo "$REPO" --squash --match-head-commit "$VERIFIED_SHA"
           gh pr comment "$pr" --repo "$REPO" --body "Verified and merged automatically. The leaderboard page is being rebuilt."
           # a merge made with this workflow's token does not trigger pages.yml by itself
-          gh workflow run pages.yml --repo "$REPO" --ref main || echo "Could not start the page rebuild"
+          gh workflow run pages.yml --repo "$REPO" --ref "$DEFAULT_BRANCH" || echo "Could not start the page rebuild"
