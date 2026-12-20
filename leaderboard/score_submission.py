@@ -69,6 +69,7 @@ def read_runs(path: Path) -> list[dict]:
         if value not in TRUE | FALSE:
             raise SystemExit(f"{path}, row {i + 2}: resolved must be true or false, got {r['resolved']!r}")
         r["trajectory"] = str((path.parent / r["trajectory"]).resolve())
+        r["patch"] = str((path.parent / r["patch"]).resolve()) if (r.get("patch") or "").strip() else ""
         r["resolved"] = value in TRUE
         r["run_id"] = f"{r['task_id']}#{i}"
     return rows

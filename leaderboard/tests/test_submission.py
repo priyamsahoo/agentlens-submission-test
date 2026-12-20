@@ -33,14 +33,25 @@ submit.RUNS_PER_TASK = 0
 BENCH = protocol.ROOT / "agentlens-bench"
 
 
+def not_a_copy(d: dict, marker: str = "1") -> dict:
+    """Mark a benchmark trace as a test copy, in its first step too: a run that takes exactly the steps of a
+    reference run is rejected as a copy (integrity.py), and so are two runs that take the same steps."""
+    d.setdefault("metadata", {})["test_copy"] = True
+    for s in d["states"].values():
+        e = s.get("log_entry")
+        if isinstance(e, dict) and isinstance(e.get("args"), dict):
+            e["args"]["test_copy"] = marker
+            break
+    return d
+
+
 def make_runs(root: Path, per_task: int = 2) -> Path:
     """A runs.csv with altered copies of benchmark traces for TASKS."""
     rows = [r for r in protocol.load_annotations() if r["task_id"] in TASKS]
     out = []
     for task in TASKS:
         for r in [r for r in rows if r["task_id"] == task][:per_task]:
-            d = json.loads((BENCH / "trajectories" / task / f"{r['trajectory_id']}.json").read_text(encoding="utf-8"))
-            d.setdefault("metadata", {})["test_copy"] = True
+            d = not_a_copy(json.loads((BENCH / "trajectories" / task / f"{r['trajectory_id']}.json").read_text(encoding="utf-8")))
             dst = root / "runs" / task / f"{r['trajectory_id']}.json"
             dst.parent.mkdir(parents=True, exist_ok=True)
             dst.write_text(json.dumps(d), encoding="utf-8")
@@ -120,8 +131,7 @@ def make_attempts(root: Path) -> tuple[Path, dict]:
         resolved = []
         for task in TASKS:
             r = [r for r in rows if r["task_id"] == task][k]
-            d = json.loads((BENCH / "trajectories" / task / f"{r['trajectory_id']}.json").read_text(encoding="utf-8"))
-            d.setdefault("metadata", {})["test_copy"] = True
+            d = not_a_copy(json.loads((BENCH / "trajectories" / task / f"{r['trajectory_id']}.json").read_text(encoding="utf-8")))
             if k == 0:  # flat: <task_id>.json
                 (folder / f"{task}.json").write_text(json.dumps(d), encoding="utf-8")
             else:  # nested, as OpenHands writes: <task_id>-logs/output/trajectories/trajectory.json
@@ -346,6 +356,10 @@ import json, pathlib, sys
 task, out, attempt, source = sys.argv[1:5]
 d = json.loads(pathlib.Path(source, task + ".json").read_text())
 d.setdefault("metadata", {})["attempt"] = attempt
+for s in d["states"].values():   # each attempt takes slightly different steps, as real attempts do
+    if isinstance(s.get("log_entry"), dict) and isinstance(s["log_entry"].get("args"), dict):
+        s["log_entry"]["args"]["attempt"] = attempt
+        break
 pathlib.Path(out, "trajectory.json").write_text(json.dumps(d))
 pathlib.Path(out, "patch.diff").write_text("diff FIX" if task.startswith("psf") else "diff nope")
 """

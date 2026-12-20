@@ -2,6 +2,8 @@
 
   run       run your agent on every task, evaluate its patches with the official
             SWE-bench Verified harness, and score the runs with AgentLens
+  import    import runs you already have (exports from an evaluation platform)
+  start     a guided submission: import or run, then publish
   publish   upload the runs and open the leaderboard pull request
 
 Agents run in the OpenHands harness, as the reference runs did:
@@ -30,6 +32,13 @@ scores, which publish reuses.
 
 Already ran your agent? Put the runs in that layout (or pass a predictions.jsonl
 per attempt) and call run without a command to evaluate and score them.
+
+Have exports from an evaluation platform (one zip per run, Copilot CLI or OpenHands)?
+
+    python leaderboard/submit.py import exports/
+
+reads them, lists anything missing, and writes the runs layout (see importer.py).
+start asks which of the two you need and walks you through to the pull request.
 
 Other commands, for doing one step at a time:
   tasks     print the 47 task ids (SWE-bench Verified instance ids)
@@ -81,6 +90,7 @@ TRAJECTORY_NAMES = ("trajectory_openhands.json", "trajectory.json", "events.json
 class CheckResult:
     errors: list[str] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
+    models: set[str] = field(default_factory=set)   # the models the trajectories name (those that name one)
 
     @property
     def ok(self) -> bool:
@@ -195,8 +205,10 @@ def discover_runs(root: Path, tasks: list[str]) -> list[dict]:
         for task in tasks:
             traj = _find_trajectory(attempt, task)
             if traj is not None:
+                patch = _find_patch(attempt, task)
                 runs.append({"task_id": task, "trajectory": str(traj.resolve()), "resolved": task in resolved,
-                             "run_id": f"{task}#{len(runs)}", "attempt": attempt.name})
+                             "run_id": f"{task}#{len(runs)}", "attempt": attempt.name,
+                             "patch": str(patch.resolve()) if patch else ""})
     return runs
 
 
@@ -505,10 +517,12 @@ def score_cached(runs: list[dict], fmt: str, cache_dir: Path | None) -> list[dic
 # ── Checking ──────────────────────────────────────────────────────────────
 
 def check_runs(source: Path, fmt: str = "auto", tasks: set[str] | None = None, load: bool = True,
-               runs_per_task: int | None = None) -> tuple[CheckResult, list[dict]]:
+               runs_per_task: int | None = None, require_patches: bool = False) -> tuple[CheckResult, list[dict]]:
     """Validate runs. Returns the result and the runs (each with its detected "format").
 
     runs_per_task overrides the required runs per task (RUNS_PER_TASK); 0 skips the rule.
+    require_patches: every run must come with its patch (CI; archives made by this version always have them).
+    When the runs are loaded, the integrity checks (integrity.py) run too.
     """
     required = RUNS_PER_TASK if runs_per_task is None else runs_per_task
     res = CheckResult()
@@ -543,6 +557,11 @@ def check_runs(source: Path, fmt: str = "auto", tasks: set[str] | None = None, l
             res.errors.append(f"{r['run_id']}: file not found: {path}")
             continue
         hashes[sha256_file(path)].append(r["run_id"])
+    if require_patches:
+        no_patch = [r["run_id"] for r in runs if not r.get("patch") or not Path(r["patch"]).is_file()]
+        if no_patch:
+            res.errors.append(f"{len(no_patch)} run(s) have no patch file, e.g. {no_patch[:3]}; "
+                              "package the runs again with the latest submit.py (it includes the patches)")
     dupes = [ids for ids in hashes.values() if len(ids) > 1]
     if dupes:
         res.errors.append(f"{len(dupes)} trajectory file(s) are listed more than once, e.g. {dupes[0][:3]}")
@@ -567,6 +586,10 @@ def check_runs(source: Path, fmt: str = "auto", tasks: set[str] | None = None, l
 
     from swe_trace_sdk import trace as trace_api
 
+    import integrity
+    import scoring
+
+    signatures: dict[str, tuple[str, int, str]] = {}
     for r in runs:
         try:
             t = trace_api.load(r["trajectory"], format=r["format"])
@@ -575,6 +598,16 @@ def check_runs(source: Path, fmt: str = "auto", tasks: set[str] | None = None, l
             continue
         if len(t.states) < 2:
             res.warnings.append(f"{r['run_id']}: trajectory has no tool calls")
+        states = scoring.trace_states(t)
+        if r.get("patch") and Path(r["patch"]).is_file():
+            errs, warns = integrity.patch_agreement(Path(r["patch"]).read_text(encoding="utf-8", errors="replace"),
+                                                    states, r["task_id"])
+            res.errors += [f"{r['run_id']}: {m}" for m in errs]
+            res.warnings += [f"{r['run_id']}: {m}" for m in warns]
+        n, sig = integrity.step_signature(states)
+        signatures[r["run_id"]] = (r["task_id"], n, sig)
+        if (model := integrity.trajectory_model(t)) is not None:
+            res.models.add(model)
         journals = t.metadata.get("journal_files") or []
         if t.metadata.get("journal_incomplete") or len(journals) > 1:
             # The archive holds one file per run, so a session log split over several files would be
@@ -582,25 +615,36 @@ def check_runs(source: Path, fmt: str = "auto", tasks: set[str] | None = None, l
             res.errors.append(f"{r['run_id']}: the Copilot session log is split over several files ({', '.join(journals)})"
                               + (" and an earlier one is missing" if t.metadata.get("journal_incomplete") else "")
                               + "; rerun without COPILOT_SESSION_EVENT_LOG_ROTATION_BYTES")
+    errs, warns = integrity.copies(signatures)
+    res.errors += errs
+    res.warnings += warns
+    import importer
+    distinct = {importer.norm_model(m): m for m in res.models}
+    if len(distinct) > 1:
+        res.errors.append(f"the trajectories ran different models ({', '.join(sorted(distinct.values()))}); "
+                          "a submission is one model")
     return res, runs
 
 
 # ── Packaging and upload ─────────────────────────────────────────────────
 
 def build_archive(runs: list[dict], archive: Path) -> str:
-    """Write a reproducible .tar.gz with runs.csv and the trajectories; return its SHA-256."""
+    """Write a reproducible .tar.gz with runs.csv, the trajectories and the patches; return its SHA-256.
+    CI evaluates the patches itself, so a run without a patch file gets an empty one (it cannot pass)."""
     entries, counters = [], Counter()
     for r in runs:
         counters[r["task_id"]] += 1
         ext = ".jsonl" if Path(r["trajectory"]).suffix == ".jsonl" else ".json"
-        name = f"trajectories/{r['task_id']}/run{counters[r['task_id']]}{ext}"
-        entries.append((name, Path(r["trajectory"]), r))
+        k = counters[r["task_id"]]
+        name = f"trajectories/{r['task_id']}/run{k}{ext}"
+        patch = f"patches/{r['task_id']}/run{k}.diff"
+        entries.append((name, Path(r["trajectory"]), r, patch))
 
     csv_buf = io.StringIO()
     w = csv.writer(csv_buf, lineterminator="\n")
-    w.writerow(["task_id", "trajectory", "resolved"])
-    for name, _, r in entries:
-        w.writerow([r["task_id"], name, "true" if r["resolved"] else "false"])
+    w.writerow(["task_id", "trajectory", "resolved", "patch"])
+    for name, _, r, patch in entries:
+        w.writerow([r["task_id"], name, "true" if r["resolved"] else "false", patch])
 
     def add(tar: tarfile.TarFile, name: str, data: bytes) -> None:
         info = tarfile.TarInfo(name)
@@ -613,8 +657,10 @@ def build_archive(runs: list[dict], archive: Path) -> str:
     with archive.open("wb") as raw, gzip.GzipFile(filename="", mode="wb", fileobj=raw, mtime=0) as gz, \
             tarfile.open(fileobj=gz, mode="w", format=tarfile.PAX_FORMAT) as tar:
         add(tar, "runs.csv", csv_buf.getvalue().encode("utf-8"))
-        for name, path, _ in entries:
+        for name, path, r, patch in entries:
             add(tar, name, path.read_bytes())
+            src = Path(r["patch"]) if r.get("patch") else None
+            add(tar, patch, src.read_bytes() if src is not None and src.is_file() else b"")
     return sha256_file(archive)
 
 
@@ -691,12 +737,20 @@ def cmd_prepare(args: argparse.Namespace) -> int:
     info_path = args.runs / "agentlens-run.json" if args.runs.is_dir() else None
     run_info = json.loads(info_path.read_text(encoding="utf-8")) if info_path is not None and info_path.is_file() else {}
     args.agent = args.agent or run_info.get("harness")
+    args.model = args.model or run_info.get("model")
     if not args.agent:
         print("error: pass --agent (the harness your agent ran in)", file=sys.stderr)
+        return 1
+    if not args.model:
+        print("error: pass --model (the model your agent ran)", file=sys.stderr)
         return 1
     res, runs = check_runs(args.runs, args.format)
     print_result(res)
     if not res.ok:
+        return 1
+    import importer
+    if res.models and not any(importer.same_model(args.model, m) for m in res.models):
+        print(f"error: --model is {args.model!r} but the trajectories ran {', '.join(sorted(res.models))}", file=sys.stderr)
         return 1
     fmt = runs[0]["format"]
 
@@ -794,6 +848,96 @@ def cmd_run(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_import(args: argparse.Namespace) -> int:
+    """Import runs you already have (exports from an evaluation platform), check them, evaluate and score."""
+    import tempfile
+
+    import importer
+
+    subset = select_tasks(args.tasks)          # a smoke test on a few tasks; not a submission
+    tasks = subset or all_tasks()
+    required = 0 if subset else RUNS_PER_TASK
+    with tempfile.TemporaryDirectory(prefix="agentlens-import-") as work:
+        res = importer.collect(args.exports, tasks, required, Path(work), model=args.model, harness=args.harness)
+    print(importer.report_text(res, tasks, required or RUNS_PER_TASK))
+    usable = res.complete if not subset else (not res.errors and bool(res.runs))
+    if not usable:
+        print(f"\nNothing was written. Fix what is listed above and run import again; a submission needs all "
+              f"{len(all_tasks())} tasks with {RUNS_PER_TASK} runs each.", file=sys.stderr)
+        return 1
+    importer.write_runs(res, args.runs)
+    print(f"\nWrote {sum(len(r) for r in res.runs.values())} runs to {args.runs}/")
+    pending = [a for a in attempt_folders(args.runs, tasks) if not (a / "report.json").is_file()]
+    if pending:
+        print(f"{len(pending)} attempt(s) have no test results from the platform; evaluating them with the SWE-bench harness")
+        evaluate(args.runs, workers=args.workers, modal=args.modal, tasks=tasks)
+    check, runs = check_runs(args.runs, tasks=set(tasks), runs_per_task=0 if subset else None)
+    print_result(check)
+    if not check.ok:
+        return 1
+    s = sc.summarize(score_cached(runs, runs[0]["format"], args.runs))
+    print(f"\n{res.model} in {res.harness}: {s['runs']} runs on {s['tasks']} tasks · {summary_text(s)}")
+    if subset:
+        print(f"\nSmoke test on {len(subset)} task(s): the import works end to end. This is not a submission.")
+        return 0
+    print(f'\nTo submit: python leaderboard/submit.py publish --runs {args.runs} --name "My Agent" '
+          f"--upload hf:<your-name>/agentlens-runs   (the model and harness come from the import)")
+    return 0
+
+
+def _ask(prompt: str, default: str = "") -> str:
+    answer = input(prompt).strip()
+    return answer or default
+
+
+def cmd_start(args: argparse.Namespace) -> int:
+    """A guided submission: import the logs you have, or run your agent; then publish."""
+    print("AgentLens-Bench leaderboard submission\n")
+    runs = Path(_ask("Folder for your runs [runs]: ", "runs"))
+    have = _ask("Do you already have logs of your agent's runs, for example exports from an evaluation platform "
+                "(one zip per run)? [y/N] ").lower() in ("y", "yes")
+    if have:
+        where = _ask("Where are they? A folder of export zips, or the zip files (separated by spaces): ")
+        if not where:
+            print("No logs given.", file=sys.stderr)
+            return 1
+        ns = argparse.Namespace(exports=[Path(w) for w in where.split()], runs=runs, tasks=None, model=None,
+                                harness=None, workers=args.workers, modal=args.modal)
+        if cmd_import(ns) != 0:
+            return 1
+    else:
+        kind = _ask("Run OpenHands with your model (o), or your own agent with a command (c)? [o/c] ").lower()
+        ns = argparse.Namespace(runs=runs, tasks=None, attempts=RUNS_PER_TASK, jobs=args.jobs, openhands=False,
+                                llm_config=None, workspace="docker", max_iterations=MAX_ITERATIONS, openhands_dir=None,
+                                from_openhands=None, workers=args.workers, modal=args.modal, cmd=[])
+        if kind.startswith("o"):
+            ns.openhands, ns.llm_config = True, Path(_ask("Your OpenHands LLM config (JSON with model and api_key) [llm.json]: ",
+                                                          "llm.json"))
+        else:
+            cmd = _ask("The command that runs your agent on one task ({task_id} and {output_dir} are filled in): ")
+            if not cmd:
+                print("No command given.", file=sys.stderr)
+                return 1
+            import shlex
+            ns.cmd = shlex.split(cmd)
+        if cmd_run(ns) != 0:
+            return 1
+    if _ask("\nPublish these runs to the leaderboard now? [y/N] ").lower() not in ("y", "yes"):
+        print(f"When ready: python leaderboard/submit.py publish --runs {runs} --name \"My Agent\" --upload hf:<you>/agentlens-runs")
+        return 0
+    info = json.loads((runs / "agentlens-run.json").read_text(encoding="utf-8")) if (runs / "agentlens-run.json").is_file() else {}
+    ns = argparse.Namespace(runs=runs, format="auto", name=_ask("Name on the leaderboard: "),
+                            model=_ask(f"Model [{info.get('model', '')}]: ", info.get("model", "")) or None,
+                            agent=_ask(f"Harness [{info.get('harness', '')}]: ", info.get("harness", "")) or None,
+                            org=_ask("Organization (optional): "),
+                            upload=_ask("Upload the archive to (hf:<namespace>/<dataset> or gh:<owner>/<repo>): ") or None,
+                            trajectories_url="", logs_url="", out=None, archive=None, yes=False, repo=UPSTREAM)
+    if not ns.name:
+        print("A name is needed.", file=sys.stderr)
+        return 1
+    return cmd_publish(ns)
+
+
 def cmd_publish(args: argparse.Namespace) -> int:
     tasks = all_tasks()
     attempts = attempt_folders(args.runs, tasks) if args.runs.is_dir() else []
@@ -855,7 +999,8 @@ def cmd_open_pr(args: argparse.Namespace) -> int:
     body = (f"Leaderboard submission: **{meta['name']}** ({meta['model']}, {meta['agent']}).\n\n"
             f"- Trajectories: {meta['trajectories_url']}\n"
             f"- Harness logs: {meta.get('evaluation_logs_url') or 'not linked'}\n\n"
-            "Prepared with `leaderboard/submit.py`. CI re-scores the archive and comments with the result.")
+            "Prepared with `leaderboard/submit.py`. CI checks the runs, evaluates every patch with the SWE-bench "
+            "harness, re-scores the archive, comments with the result and merges the pull request if everything passes.")
     run(["gh", "pr", "create", "--repo", target, "--head", head, "--base", "main",
          "--title", f"Leaderboard submission: {meta['name']}", "--body", body], dry)
     return 0
@@ -876,7 +1021,7 @@ def main() -> None:
             p.add_argument("runs", type=Path, help="runs folder or CSV")
         p.add_argument("--format", default="auto", choices=("auto",) + sc.FORMATS, help=fmt_help)
         p.add_argument("--name", required=True, help="display name on the leaderboard")
-        p.add_argument("--model", required=True, help="model name and version")
+        p.add_argument("--model", help="model name and version (default: the model the import found)")
         p.add_argument("--agent", help="agent harness (default: the harness run used, e.g. OpenHands)")
         p.add_argument("--org", default="", help="organization (optional)")
         p.add_argument("--upload", help="upload the archive: hf:<namespace>/<dataset> or gh:<owner>/<repo>")
@@ -909,6 +1054,16 @@ def main() -> None:
     submission_args(pub, out_required=False, runs_option=True)
     pub.add_argument("--yes", action="store_true", help="open the pull request without asking")
     pub.add_argument("--repo", default=UPSTREAM, help=f"repository to open the pull request on (default: {UPSTREAM}; e.g. your fork, to test)")
+    im = sub.add_parser("import", help="import runs you already have (evaluation platform exports), check and score them")
+    im.add_argument("exports", type=Path, nargs="+", help="export zips or folders, or a folder that holds them")
+    im.add_argument("--runs", type=Path, default=Path("runs"), help="where to write the runs (default: runs; must be empty)")
+    im.add_argument("--model", help="import only this model's runs")
+    im.add_argument("--harness", help="import only this harness's runs (e.g. openhands, github)")
+    im.add_argument("--tasks", help="smoke test: comma-separated task ids, or N for the first N tasks (not a submission)")
+    eval_args(im)
+    st = sub.add_parser("start", help="guided submission: import your logs or run your agent, then publish")
+    st.add_argument("--jobs", type=int, default=1, help="agent runs in parallel, if you run your agent")
+    eval_args(st)
     e = sub.add_parser("evaluate", help="run the SWE-bench Verified harness on each attempt")
     e.add_argument("runs", type=Path, help="runs folder")
     eval_args(e)
@@ -920,7 +1075,8 @@ def main() -> None:
     o.add_argument("--repo", default=UPSTREAM, help=f"repository to open the pull request on (default: {UPSTREAM}; e.g. your fork, to test)")
     args = ap.parse_args()
     handlers = {"tasks": cmd_tasks, "check": cmd_check, "prepare": cmd_prepare, "open-pr": cmd_open_pr,
-                "evaluate": cmd_evaluate, "publish": cmd_publish, "run": cmd_run}
+                "evaluate": cmd_evaluate, "publish": cmd_publish, "run": cmd_run, "import": cmd_import,
+                "start": cmd_start}
     sys.exit(handlers[args.command](args))
 
 

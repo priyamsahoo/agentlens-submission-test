@@ -1,0 +1,65 @@
+name: Merge verified leaderboard submission
+
+# Merges a submission pull request once leaderboard-verify.yml has verified it, then rebuilds the page.
+# This runs in the base repository with write access, so it never checks out or runs code from the pull
+# request. Because a pull request runs its own copy of the verify workflow, the report alone is not
+# trusted: before merging, this checks again that the pull request only adds files inside one new
+# submission folder, and merges only the exact commit that was verified.
+
+on:
+  workflow_run:
+    workflows: ["Verify leaderboard submission"]
+    types: [completed]
+
+permissions:
+  actions: write          # read the report artifact, start the page rebuild
+  contents: write         # merge
+  pull-requests: write
+
+concurrency:
+  group: leaderboard-merge
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    if: github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download the report
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+        run: gh run download "$RUN_ID" --repo "$REPO" --name submission-report --dir report
+
+      - name: Merge if verified
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          VERIFIED_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          pr=$(cat report/pr_number)
+          [[ "$pr" =~ ^[0-9]+$ ]] || { echo "Invalid pull request number"; exit 1; }
+          if ! grep -qx verified report/verdict 2>/dev/null; then
+            echo "Not verified; nothing to merge."
+            exit 0
+          fi
+          read -r state head base < <(gh pr view "$pr" --repo "$REPO" --json state,headRefOid,baseRefName \
+            --jq '"\(.state) \(.headRefOid) \(.baseRefName)"')
+          if [ "$state" != OPEN ] || [ "$head" != "$VERIFIED_SHA" ] || [ "$base" != main ]; then
+            echo "Pull request #$pr is $state at $head (base $base); the verified commit was $VERIFIED_SHA. Not merging."
+            exit 0
+          fi
+          gh api "repos/$REPO/pulls/$pr/files" --paginate --jq '.[] | "\(.status)\t\(.filename)"' > files.txt
+          cat files.txt
+          folders=$(cut -f2 files.txt | cut -d/ -f3 | sort -u | wc -l)
+          if [ "$folders" -ne 1 ] || ! awk -F'\t' '
+              $1 != "added" || $2 !~ /^leaderboard\/submissions\/[a-z0-9][a-z0-9._-]*\/(metadata\.json|scores\.csv|README\.md)$/ { bad = 1 }
+              END { exit bad }' files.txt; then
+            echo "Pull request #$pr does more than add one submission folder. Not merging."
+            exit 1
+          fi
+          gh pr merge "$pr" --repo "$REPO" --squash --match-head-commit "$VERIFIED_SHA"
+          gh pr comment "$pr" --repo "$REPO" --body "Verified and merged automatically. The leaderboard page is being rebuilt."
+          # a merge made with this workflow's token does not trigger pages.yml by itself
+          gh workflow run pages.yml --repo "$REPO" --ref main || echo "Could not start the page rebuild"
