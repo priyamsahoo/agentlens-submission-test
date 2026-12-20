@@ -36,15 +36,19 @@ from test_submission import copilot_journal, not_a_copy, v1_history  # noqa: E40
 
 TASK = "django__django-10880"
 PATCH = """diff --git a/django/db/models/aggregates.py b/django/db/models/aggregates.py
-index ac0b62d0bf..ea88c54b0d 100644
+index ac0b62d..ea88c54 100644
 --- a/django/db/models/aggregates.py
 +++ b/django/db/models/aggregates.py
 @@ -68,7 +68,7 @@ class Aggregate(Func):
+         return []
+ 
      def as_sql(self, compiler, connection, **extra_context):
 -        extra_context['distinct'] = 'DISTINCT' if self.distinct else ''
 +        extra_context['distinct'] = 'DISTINCT ' if self.distinct else ''
          if self.filter:
-"""
+             if connection.features.supports_aggregate_filter_clause:
+                 filter_sql, filter_params = self.filter.as_sql(compiler, connection)
+"""   # the known fix, made with git diff from the base-commit source
 PRIVATE = ("jane.doe@corp.example", "janedoe", "internal.corp.example")   # in the platform metadata only
 
 
