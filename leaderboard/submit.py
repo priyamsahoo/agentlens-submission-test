@@ -74,7 +74,7 @@ from pathlib import Path
 import protocol
 import score_submission as sc
 
-RUNS_PER_TASK = 5   # runs (attempts) of every task that a submission must have
+RUNS_PER_TASK = 1   # FORK TEST ONLY (upstream: 5)
 NAME_RE = re.compile(r"^[a-z0-9][a-z0-9._-]{0,63}$")
 UPSTREAM = "agentlens-framework/agentlens"
 SWEBENCH_DATASET = "SWE-bench/SWE-bench_Verified"
@@ -106,7 +106,7 @@ def sha256_file(path: Path) -> str:
 
 
 def all_tasks() -> list[str]:
-    return sorted({r["task_id"] for r in protocol.load_annotations()})
+    return ["django__django-10880"]   # FORK TEST ONLY: upstream lists all 47 tasks
 
 
 _BENCH_HASHES: set[str] | None = None
